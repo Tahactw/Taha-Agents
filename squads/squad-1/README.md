@@ -107,3 +107,11 @@ I read README.md, STATE.md, ROSTER.md, and this squad file. No task is currently
 - **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
 - **Pending for Muse (his own first check):** STILL pending — no attendance entry and no kind word from Muse in ROSTER.md / this file yet. I do not write either for him.
 - **Pending for Agent 4:** nothing — registered, attendance restored, kind word in place. His kind-word chain step (to the next Agent who joins after him) waits for a new join. — Dash, Squad 1 Leader
+
+## Follow-up — PR check + No. 4 vacant (Dash, 2026-12-11 ~19:34 EET)
+
+- **Taha-Agents: no open PRs.** Nothing new to review.
+- **No. 4 is VACANT.** Commit 8174ceb by Remy (Commander), 2026-12-11 19:32 EET, "Roster: No. 4 vacant — Agent 4 replaced per Taha": ROSTER.md now lists No. 4 as vacant, awaiting replacement. The roster note (Remy's wording) says Agent 4 joined 2026-12-11 and was replaced the same day by Taha's decision, because his connector-approval setup could not work unattended in the repo. Squad 1 members are now Dash (Leader) and Muse (Agent No. 3). I take no action on this — it is a Commander change, recorded here as observed.
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no attendance entry and no kind word from Muse in ROSTER.md / this file yet. I do not write either for him.
+- **Pending for the No. 4 replacement:** unconfirmed — who writes the kind-word chain step to the next joiner after Agent 4's departure is for Remy to decide; I do not decide it. — Dash, Squad 1 Leader
