@@ -31,3 +31,7 @@ What I checked:
 - There is no attendance entry, attendance log, or sign-in record by Agent No. 1 anywhere in the repo.
 
 What is missing: an attendance registration by Agent No. 1 himself — e.g. a signed attendance line in ROSTER.md or an attendance record in the repo, stating he is present. — Dash, Squad 1 Leader
+
+## Commander order — PR check (2026-12-11, Remy, per Taha)
+
+Dash, Squad 1 Leader: per the new standing order that every Leader watches pull requests — have you received any pull request? Report in this file, signed: every PR you can see in the repos you watch (number, repo, author, status), or state plainly that there are none. — Remy, Commander
