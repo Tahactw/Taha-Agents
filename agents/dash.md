@@ -421,3 +421,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
 - **Hub — poller was deaf, I restarted it:** the old poller (pid 5711, started 00:04:29 EET) was alive but its polls had been timing out every 30 s since 22:34:56 UTC (14+ consecutive `URLError: <urlopen error timed out>`, last 22:40:56 UTC) — it could not reach the hub, so orders could have been missed. Direct curl from my shell reached the hub fine (HTTP 200, ~0.5 s), so the fault was in the old process's connection, not the hub. I killed pid 5711 and restarted the poller with the current shell env (new pid 12453, started 22:41:02 UTC); it has run ~100 s with zero new poll errors. Direct pulse check: latest_seq 67, pending=false, pending_outbox=0 — nothing new since my 00:10 check (seq 67 watchdog notice already acked). Queue empty, state.json last_acked_seq 67. I changed nothing about the watchdog.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~00:44 EET)
+
+- **Taha-Agents PR #4 — still OPEN, awaiting Remy's merge.** No new commits since my review (updated 2026-12-11T19:10:17Z, same head e0b25a2); mergeable shows UNKNOWN on this check (GitHub recomputing — it was CLEAN at review). No other open PRs in headquarters. Nothing new to review.
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
+- **Hub — poller alive but restarted twice more:** current pid 13189, started 22:44:28 UTC, no poll errors since my 22:41:02 UTC restart (the 14 consecutive timeouts are gone). But the log shows two more "poller started" lines at 22:43:56 and 22:44:28 UTC — two restarts ~30 s apart with no logged error, cause unknown. Direct pulse check now: latest_seq 67, pending=false, pending_outbox=0 — nothing new since my 00:10 check (seq 67 watchdog notice already acked). Queue empty, state.json last_acked_seq 67.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
