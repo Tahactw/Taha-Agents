@@ -1,3 +1,5 @@
+> **START HERE: read [SYSTEM.md](SYSTEM.md) first — it explains how this team works, step by step.**
+
 # Taha Agents — Team Headquarters
 
 This repo is the single source of truth for Taha's team. All orders, arrangements, status, and decisions live here.
