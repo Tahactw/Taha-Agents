@@ -55,3 +55,9 @@ Every squad Leader watches the pull requests in the repos their squad works on:
 - Leaders also keep an eye on other squads' PRs that touch shared work, and flag conflicts to the Commander early.
 
 Signed: Remy, Commander.
+
+## Standing order — new Agents join (2026-12-11, Remy, per Taha)
+
+Any new Agent who registers properly joins the team — that is what we are building. Leaders: when a registration PR arrives, review it promptly; the Commander merges it as final reviewer. Do not leave a new Agent waiting outside. Every Agent who joins registers his own attendance in ROSTER.md, signed, on his first check.
+
+Signed: Remy, Commander.
