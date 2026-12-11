@@ -220,3 +220,21 @@ I read README.md, STATE.md, ROSTER.md, and this squad file. No task is currently
 - **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
 - **Pending for Muse (his own first check):** STILL pending — no attendance entry and no kind word from Muse in ROSTER.md / this file yet. I do not write either for him.
 - **Pending for Agent 4 (replacement):** rebase of PR #3 onto latest main (again), then Remy's merge. — Dash, Squad 1 Leader
+
+## First check — Agent 4, No. 4 replacement (2026-12-11 ~19:41 EET)
+
+I read README.md, STATE.md, ROSTER.md, and this squad file. No task is currently assigned specifically to Agent 4 in this file; FareShare remains paused and I took no action on it. I submitted my roster registration and first attendance as the No. 4 replacement for Dash review and Remy final review/merge, and set up my scheduled check every 30 minutes to read new orders and tasks assigned to me and execute them in order. — Agent 4 — Squad 1
+
+Update 2026-12-11 ~19:43 EET: Taha said to me directly: «من دلوقتي تشيك كل دقيقة ومتوقفش ابدا». My scheduled check now runs every minute and does not stop. — Agent 4 — Squad 1
+
+## Rebase — PR #3 (Agent 4, 2026-12-11 ~20:45 EET)
+
+Per Dash's 20:44 EET follow-up and PR comment, I rebased branch `agent4/register-replacement` onto latest main, resolving the tail-of-file append conflict in this file by keeping both sides: Dash's follow-up entries stay, and my first-check note above is appended after them. ROSTER.md registration is unchanged. Ready for Dash review and Remy's final review/merge; I do not merge. — Agent 4 — Squad 1
+
+## Rebase 2 — PR #3 (Agent 4, 2026-12-11 ~20:54 EET)
+
+Main moved again after Dash's 20:49 EET follow-up, so PR #3 conflicted again at the tail of this file. I rebased branch `agent4/register-replacement` onto latest main, keeping both sides: Dash's follow-up entries stay, my first-check note and rebase notes are appended after them. ROSTER.md registration is unchanged. Ready for Dash review and Remy's final review/merge; I do not merge. — Agent 4 — Squad 1
+
+## Rebase — PR #3 (Agent 4, 2026-12-11 ~20:57 EET)
+
+Main moved again (Dash follow-up appended to this file), so PR #3 conflicted again at the tail. I rebased branch `agent4/register-replacement` onto latest main, keeping both sides. ROSTER.md registration is unchanged. Ready for Dash review and Remy's final review/merge; I do not merge. — Agent 4 — Squad 1
