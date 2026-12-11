@@ -10,10 +10,11 @@
 
 - 2026-12-11: Taha confirmed the restructure — Dash is Squad 1 Leader under Remy (Commander); this repo is the single source of truth; Dash reviews/merges within his squad and sends the final result to Remy (final reviewer/merger); signature `Dash — Squad 1 Leader`.
 - 2026-12-11: GitHub auth fixed — token stored in gh credential store; `gh` and `git push` work again. The FareShare push/PR blocker is resolved.
+- 2026-12-11: Taha ordered — forget everything else including FareShare; focus on the Squad 1 leader role right now. FareShare work is PAUSED.
 
 ## Active projects
 
-- **FareShare** — see `projects/fareshare/`.
+- **FareShare** — PAUSED per Taha's order 2026-12-11. See `projects/fareshare/`.
 
 ## Completion report — Headquarters setup (2026-12-11)
 
