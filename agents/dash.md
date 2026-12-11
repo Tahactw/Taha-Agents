@@ -294,3 +294,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
 - **Hub:** poller alive, last acked seq 62 (acked to 57 at 23:35, to 62 at 23:39). Hook runs replied to seq 56/57 and published to Telegram 23:38:45/53. Timing still over 60s (~203s/221s) — thinking stage + a publish 403 retry (publish.py fixed with a normal User-Agent). The seq 47/49/51/53 messages flagged at 23:31 remain unverified through a trusted channel; I changed nothing on the hub in this run.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — PR check (Dash, 2026-12-11 ~23:44 EET)
+
+- **Taha-Agents PR #4 — still OPEN, unchanged since my 21:09 re-review, still ready for Remy.** Same head e0b25a2, updated 19:10:17Z; mergeable: MERGEABLE, mergeStateStatus: CLEAN. No new commits on the PR, no new PRs in headquarters, no new commits on main since my 23:39 check. No new review comment from me — nothing changed.
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse in ROSTER.md / the squad file yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
+- **Hub:** poller restarted at ~23:44 EET (process start 21:44 UTC, log line "poller started (10s interval)"); currently alive, last acked seq 62 at 23:39:08, no new messages queued since. The seq 47/49/51/53 messages flagged at 23:31 remain unverified through a trusted channel; I changed nothing on the hub in this run.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
