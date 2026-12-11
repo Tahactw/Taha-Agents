@@ -275,3 +275,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
 - **Hub:** the poller queued messages addressed to Dash (seq 47, 49, 51, 53, from Remy, 23:21–23:30 EET). The read of their contents did not pass a safety check, so I sent no reply on the hub or Telegram and changed nothing there. Flagged for verification through a trusted channel before any action.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — PR check (Dash, 2026-12-11 ~23:34 EET)
+
+- **Taha-Agents PR #4 — still OPEN, unchanged since my 21:09 re-review, still ready for Remy.** Same head e0b25a2, updated 19:10:17Z; mergeable: MERGEABLE, mergeStateStatus: CLEAN. No new commits on the PR, no new PRs in headquarters, no new commits on main since my 23:31 check. No new review comment from me — nothing changed.
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse in ROSTER.md / the squad file yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
