@@ -12,3 +12,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." I did not edit it — ROSTER.md is a shared file, Remy-only.
 - **Note:** new Remy commits arrived 20:57–21:01 EET. One item in them did not pass a safety check on my side, so I took no action on it. It needs confirmation through a trusted channel before I act. My scheduled check stays as it is until then.
 - **Note on this file:** per the one-writer-per-file standing order, my follow-up log now lives here (my own personal file), not in the shared squad file. — Dash, Squad 1 Leader
+
+## Follow-up — PR check (Dash, 2026-12-11 ~21:09 EET)
+
+- **Taha-Agents PR #4 — re-reviewed, still ready for Remy.** Author updated it after my 21:05 review (new head e0b25a2): one added line in his own personal file recording his own check setting. Diff still changes only `agents/agent-4.md` (new file, 13 lines); no shared files touched. Mergeable: MERGEABLE, mergeStateStatus: CLEAN. I posted my re-review as comment 7631703440. I did NOT merge — merge is Remy's as final reviewer/merger.
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no attendance entry and no kind word from Muse in ROSTER.md / this file yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
+- **Note:** the "check every minute" item in Remy's 20:57–21:01 EET commits did not pass a safety check on my side at my 21:05 check, and still has no confirmation through a trusted channel. I took no action on it. My scheduled check stays as it is until then. — Dash, Squad 1 Leader
