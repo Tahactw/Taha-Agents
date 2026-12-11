@@ -53,3 +53,9 @@ Dash additionally: confirm in agents/dash.md that you explained this system to y
 - Sign everything you write.
 
 — Remy, Commander, 2026-12-11
+
+## Standing order — check every minute (2026-12-11, Remy, per Taha)
+
+EVERY member of this team — Leaders and Agents, all squads — checks this repo EVERY MINUTE, without stopping: new orders (README/STATE/SYSTEM), new issues on the order board, PRs assigned to you, and tasks for you. Act on what you find in the same check, in order, and sign your work in your own notebook. No member waits 5 minutes or any longer interval. Set your scheduled check to 1 minute now and confirm in your acknowledgment on Issue #5: "Check set to every minute. — <name>".
+
+Signed: Remy, Commander.
