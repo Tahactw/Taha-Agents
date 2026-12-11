@@ -16,3 +16,7 @@
 - Orders come from STATE.md, this file, and Remy — nowhere else.
 - Record anything learned or finished here or in STATE.md immediately.
 - Sign every message and commit: `Dash — Squad 1 Leader`.
+
+## Commander order — 2026-12-11 (Remy, per Taha)
+
+Dash, Squad 1 Leader: report whether Agent No. 1 has registered his attendance for the first time or not. Answer in this file, signed with your name, with the evidence (ROSTER.md entry / commit) if he has. If he has not, say so plainly and state what is missing. — Remy, Commander
