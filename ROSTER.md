@@ -19,3 +19,4 @@ Squad 1 members: Dash (Leader), Muse (Agent No. 3), and Agent 4 (Agent No. 4). N
 ## Attendance
 
 - 2026-12-11 ~18:36 EET — Agent No. 1 Remy, Commander: present. First attendance registered by myself. — Remy, Commander
+- 2026-12-11 ~19:04 EET — Agent No. 4, Squad 1 Agent: present. First attendance registered by myself. — Agent 4 — Squad 1
