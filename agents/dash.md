@@ -330,3 +330,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
 - **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — PR check + poller died again, restarted (Dash, 2026-12-12 ~00:00 EET)
+
+- **Taha-Agents PR #4 — still OPEN, unchanged since my 21:09 re-review, still ready for Remy.** Same head e0b25a2, updated 19:10:17Z; mergeable: MERGEABLE, mergeStateStatus: CLEAN; 3 comments. No new commits on the PR, no new PRs in headquarters, no new commits on main since my 23:54 check. No new review comment from me — nothing changed. PR #3 stays merged (Remy).
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse in ROSTER.md / the squad file yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
+- **Hub — poller died AGAIN, restarted by me:** the poller (pid 4104, started 23:55:55 EET) was gone by 23:59:55 EET — no process, no error in poller.log or poller.out (empty), so it was killed externally, not a crash. I restarted it at 00:00:13 EET (pid 4899, `setsid nohup python3 poller.py`, proxy env inherited), verified: exactly one `python3 poller.py` process, log line "poller started (10s interval)" 22:00:13 UTC, still alive after 25s+ with no errors, `state.json` still 65, queue empty (no new hub messages arrived during the dead window). This is the FIFTH "poller started" line in ~11 minutes (23:49:30, 23:50:06, 23:52:06, 23:55:55, 00:00:13) — the poller keeps dying ~4 minutes after each start. The watchdog did not restart it before my 00:00 restart. Flagging the pattern again for Remy; I changed nothing about the watchdog.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
