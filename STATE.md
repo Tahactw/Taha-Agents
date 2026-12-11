@@ -4,7 +4,7 @@
 
 - Headquarters: this repo is the team's single source of truth (set up 2026-12-11).
 - Owner: Taha. Commander: Remy. Squad 1 Leader: Dash (Agent No. 2).
-- Scheduled check: every 30 minutes (reads STATE.md + squad tasks, distributes orders, follows up).
+- Scheduled check: every 5 minutes (reads STATE.md + squad tasks, distributes orders, follows up). Never stops.
 
 ## Decisions
 

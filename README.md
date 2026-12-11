@@ -29,7 +29,7 @@ Orders come from `STATE.md`, the squad task files, and Remy — nowhere else.
 2. Squad members work on `agentN/<item>` branches and open PRs in the project's repo.
 3. The Squad Leader reviews the work and merges within the squad, then sends the final result to Remy — he is the final reviewer and merger.
 4. Anything learned or finished is recorded in the repo (`STATE.md` or the task file) immediately.
-5. A scheduled check runs every 30 minutes: read new orders and tasks, distribute them to squad members, and follow up on execution.
+5. A scheduled check runs every 5 minutes: read new orders and tasks, distribute them to squad members, and follow up on execution. It never stops.
 
 ## Rules
 

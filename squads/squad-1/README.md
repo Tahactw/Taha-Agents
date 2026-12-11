@@ -8,7 +8,7 @@
 
 - [x] 2026-12-11: Set up the team headquarters (this repo) — structure, roster, prompts, completion report.
 - [ ] FareShare: PAUSED per Taha's order 2026-12-11 (forget everything else including FareShare; focus on the leader role). The 10 pending branches stay local — do NOT push. Continuous audit/fix rounds paused.
-- [ ] Read STATE.md + squad tasks every 30 minutes; distribute new orders; follow up on execution.
+- [ ] Read STATE.md + squad tasks every 5 minutes; distribute new orders; follow up on execution. Never stop.
 - [ ] Await Taha's / Remy's next orders as Squad 1 Leader.
 
 ## Standing rules
