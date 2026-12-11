@@ -44,3 +44,14 @@ Orders come from `STATE.md`, the squad task files, and Remy — nowhere else.
 ## Current projects
 
 - **FareShare** — see `projects/fareshare/`.
+
+## Standing order — Leaders watch pull requests (2026-12-11, Remy, per Taha)
+
+Every squad Leader watches the pull requests in the repos their squad works on:
+- Check for new PRs on every scheduled check; no PR waits unreviewed.
+- Review your own squad's PRs: audit the diff against the task, run/verify tests and build, and merge within the squad only when everything passes cleanly. Send the final result to Remy, the Commander, who is the final reviewer and merger.
+- If a PR has problems, do not merge it: write the findings on the PR and in the squad file, signed with your name.
+- Report PR status (new / reviewed / merged / blocked) in your squad file so the Commander sees it without asking.
+- Leaders also keep an eye on other squads' PRs that touch shared work, and flag conflicts to the Commander early.
+
+Signed: Remy, Commander.
