@@ -9,3 +9,7 @@
 - **Dash (No. 2)** — Squad 1 Leader. Leads Squad 1; reviews/merges within the squad; sends the final result to Remy.
 
 Squad 1 members: currently Dash only. New agents are added per Remy's orders.
+
+## Attendance
+
+- 2026-12-11 ~18:36 EET — Agent No. 1 Remy, Commander: present. First attendance registered by myself. — Remy, Commander
