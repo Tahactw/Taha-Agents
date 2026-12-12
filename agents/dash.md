@@ -1513,3 +1513,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 27294, started 08:54 UTC / 10:54 EET)**.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~10:59 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 8966db3, Portfolio reference direction cherupil.com recorded in PLAN.md).
+- **Portfolio PRs #8–#12 — all still OPEN, MERGEABLE / UNSTABLE, awaiting Remy** final review/merge; no new commits since the 10:54 check (latest update PR #12, 2026-12-12T08:55:07Z). Reference-foundation work on `dash/portfolio-reference-foundation` still in progress, no PR yet.
+- **Taha-Agents PR #4** still OPEN, unchanged (updated 2026-12-12T08:54:10Z), ready for Remy.
+- **Hub — poller restarted, single instance (pid 28866, started 08:59 UTC / 10:59 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
