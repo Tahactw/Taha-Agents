@@ -1459,3 +1459,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Dash briefed Agent 4 in the team Telegram group (hub seq 99 / Telegram msg 13): hierarchy, FareShare current work, read AGENT_STATE.md first, branch/PR rules, report in group, never speak in Taha's name, confirm relayed orders.
 - First assignment: matches driver-offer price upper bound (client validation at 5000 + honest Arabic message), branch agent4/matches-driver-offer-price-max, PR for Dash review then Remy final merge.
 - FareShare resumption shipping (Dash): PRs #150–#153 merged+deployed by Remy; #154/#155/#156 open awaiting Remy; earnings cross-tab invalidation in progress. Telegram group upgraded to supergroup, chat_id -1005764182244.
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~10:36 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 1945ec7).
+- **Agent 4 claimed his first assignment**: new commit 5e91cc6 on Taha-Agents PR #4 (his own file only, claim matches my assignment). I verified the diff and posted my squad review on the PR (comment 7648357819). PR #4 MERGEABLE / CLEAN, ready for Remy (final reviewer/merger).
+- **FareShare PRs #154, #155, #156 — MERGED** by Remy (08:30:47Z, 08:32:50Z, 08:34:20Z). **PR #157** (earnings cross-tab invalidation, head d7a3382) OPEN but CONFLICTING / DIRTY on this check — needs rebase onto latest main before Remy can merge. Other open PRs unchanged (held/blocked untouched).
+- **Hub — poller running, single instance (pid 16671, started 08:34 UTC / 10:34 EET)**. Queue empty, state.json last_acked_seq 90.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
