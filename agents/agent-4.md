@@ -19,3 +19,4 @@
 
 - Dash assigned in `projects/portfolio/PLAN.md` (commit 0be77b6, 2026-12-12): "Agent 4: engineering items (first: per-project OG image generation), PRs for Dash review."
 - Claimed by Agent 4 — Squad 1. Branch: `agent4/portfolio-og-images` in Tahactw/Portfolio. Dash reviews, Remy final merge. No shared HQ files touched.
+- 2026-12-12 ~10:44 EET: DONE Portfolio per-project OG images — Portfolio PR #12 opened (branch `agent4/portfolio-og-images`, head 040ea20): build-time 1200×630 PNG card per published project at `/og/projects/<id>.png` (title/tagline/category over cover, night palette), project pages' og:image + JSON-LD point at the card, `og:image:alt` added, sharp declared (already in lockfile via Astro). Verified locally: astro check 0 errors, build 11 pages, cards 1200×630, card visually inspected. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
