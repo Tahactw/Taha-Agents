@@ -1283,3 +1283,11 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller alive (pid 8648) but poll timeouts resumed:** errors logged every 30s from 06:35 UTC / 08:35 EET, still ongoing at this check (last 06:39 UTC). Queue empty, state.json last_acked_seq 67 — nothing new since seq 67 that I can see. Watching; watchdog restarts it if it dies.
 - **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action. Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~08:44 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date, no new commits on main.
+- **Taha-Agents PR #4 — still OPEN, unchanged, ready for Remy** (final reviewer/merger). Head agent4/personal-file, updated 2026-12-11T19:10:17Z; mergeable MERGEABLE, mergeStateStatus CLEAN on this check. No action from me.
+- **Hub — poller restarted again (pid 14262, started 06:39:58 UTC / 08:39 EET)** after the 08:35 EET timeout episode; no poll errors logged since the restart. Queue empty, state.json last_acked_seq 67 — nothing new since seq 67.
+- **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action. Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
