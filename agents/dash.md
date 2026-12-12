@@ -671,3 +671,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check (no commits on main since, so unchanged). I did not edit it — ROSTER.md is a shared file, Remy-only.
 - **Hub — poller restarted AGAIN, silently.** The instance I launched at 00:40:27 UTC (pid 32444) died after ~4 min with NO error lines in the log — no timeouts, no traceback, just a new "poller started" line at 00:44:29 UTC (pid 33098, alive at check, 23s elapsed). Something relaunched it (watchdog cron, most likely). Direct pulse check: HTTP 200 in 0.4s, latest_seq 67, pending=false, pending_outbox=0 — nothing new since my 00:10 check (seq 67 watchdog notice already acked). Queue empty, state.json last_acked_seq 67. Pattern so far: poller instances live ~4–35 min then die; the 00:34 timeout episode was poller-side (hub fine), this death was silent. Worth watching whether the watchdog keeps covering the gaps.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~02:49 EET)
+
+- **Taha-Agents PR #4 — still OPEN, unchanged since my 21:09 re-review, still ready for Remy.** Same head e0b25a2, updated 19:10:17Z; mergeable status CLEAN again on this check (was UNKNOWN at 02:29–02:39, CLEAN at 02:44 — the transient GitHub recompute flip, now resolved again). No new PRs in headquarters, no new commits on main since my 02:44 check. No new review comment from me — nothing changed. PR #3 stays merged (Remy).
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check (no commits on main since, so unchanged). I did not edit it — ROSTER.md is a shared file, Remy-only.
+- **Hub — poller alive ~5.5 min, nothing new:** pid 33098 (started 00:44:29 UTC) still running, no new log lines since its start (no errors). Direct pulse check: HTTP 200 in 0.5s, latest_seq 67, pending=false, pending_outbox=0 — nothing new since my 00:10 check (seq 67 watchdog notice already acked). Queue empty, state.json last_acked_seq 67.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
