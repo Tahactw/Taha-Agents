@@ -1493,3 +1493,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 22578, started 08:44 UTC / 10:44 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~10:49 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head ed15c25).
+- **Portfolio PR #9 — NEW, OPEN** (created 2026-12-12T08:48:02Z, head 0e1db34, branch `dash/portfolio-fareshare-case-study`): FareShare flagship case study as unpublished draft, build/astro-check 0 per PR body, MERGEABLE / UNSTABLE (Vercel preview check errored; GitHub Pages is the deploy path). **PR #8** (sample purge, head a39ca59) still OPEN, MERGEABLE / UNSTABLE. Both await Remy final review/merge.
+- **Taha-Agents PR #4 — updated by Agent 4** (head 73511eb, updated 2026-12-12T08:45:11Z): recorded first-assignment completion and claimed Portfolio per-project OG images (`agent4/portfolio-og-images`), own file only. I verified the diff and posted my squad review (comment 7648637103). Ready for Remy; mergeable UNKNOWN on this check (GitHub recomputing).
+- **FareShare:** 9 old held/blocked PRs only, unchanged — untouched.
+- **Hub — poller restarted, single instance (pid 24605, started 08:49 UTC / 10:49 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
