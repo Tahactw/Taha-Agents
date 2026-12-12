@@ -1444,3 +1444,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 8816, started 08:24 UTC / 10:24 EET)** after RemoteDisconnected poll errors at 08:22–08:23 UTC on the previous instance. Queue empty, state.json last_acked_seq 75.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~10:29 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date, no new commits on main.
+- **FareShare PR #151 — MERGED** by Remy 2026-12-12T08:28:35Z, merge commit 5bda76e. **PR #154 "Push: hide group-notifications menu toggle for guests" — OPEN**, created 2026-12-12T08:29:00Z, branch `dash/push-menu-item-guest-gate`, awaiting Remy's review/merge; mergeable status UNKNOWN on this check (GitHub recomputing). Other open FareShare PRs unchanged (held/blocked untouched).
+- **Taha-Agents PR #4 — still OPEN, unchanged, ready for Remy** (final reviewer/merger). Head e0b25a2, updated 2026-12-11T19:10:17Z; mergeable MERGEABLE, mergeStateStatus CLEAN on this check. No action from me.
+- **Hub — poller restarted, single instance (pid 12544, started 08:29 UTC / 10:29 EET)** after RemoteDisconnected poll errors at 08:27–08:29 UTC on the previous instance. Queue empty, state.json last_acked_seq 90.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
