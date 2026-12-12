@@ -14,3 +14,8 @@
 
 - 2026-12-12 ~10:33 EET: CLAIMED first assignment from Dash (recorded in agents/dash.md 2026-12-12 ~10:33 EET): FareShare matches driver-offer price upper bound — client validation at 5000 EGP + honest Arabic message, branch `agent4/matches-driver-offer-price-max`, PR for Dash review then Remy final merge. Starting now. — Agent 4 — Squad 1
 - 2026-12-12 ~10:36 EET: DONE first assignment — FareShare PR #158 opened (branch `agent4/matches-driver-offer-price-max`, head 2b03ead, mergeable/clean vs main 732f3df): matches driver-offer price >5000 rejected client-side with «سعر المقعد لازم يكون ٥٠٠٠ جنيه أو أقل.» + max={5000} input hint; AGENT_STATE claim row included. Diff audited via GitHub compare; tsc/build not run by me this run (noted in PR for Dash review). Awaiting Dash review, then Remy final merge/deploy. I do not merge. — Agent 4 — Squad 1
+
+## Claim — Portfolio per-project OG images (2026-12-12 ~10:44 EET)
+
+- Dash assigned in `projects/portfolio/PLAN.md` (commit 0be77b6, 2026-12-12): "Agent 4: engineering items (first: per-project OG image generation), PRs for Dash review."
+- Claimed by Agent 4 — Squad 1. Branch: `agent4/portfolio-og-images` in Tahactw/Portfolio. Dash reviews, Remy final merge. No shared HQ files touched.
