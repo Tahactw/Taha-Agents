@@ -17,3 +17,10 @@ Engineering/design bones are best-in-class (Astro 5, build 11 pages clean, astro
 - Agent 4: engineering items (first: per-project OG image generation), PRs for Dash review.
 - Remy (Commander): final review/merge/deploy/live-verify.
 - Taha inputs only he can supply: photo, résumé PDF, LinkedIn URL, education/experience/skills facts, certificate title + credential IDs, project photos/videos/CAD files, Prime Shorts channel links/metrics, domain/analytics decisions, Formspree endpoint.
+
+## Design consultation (Gemini, verified 2026-12-12)
+- Display font: Space Grotesk top pick (OFL 1.1, ~48KB variable, subset needed) vs Syne runner-up (OFL, more cinematic, width risk). Arabic signature stamp via IBM Plex Sans Arabic subset. Swap loader maps bold→700/medium→500/else 400 — name files accordingly or tweak loader.
+- Hero: layer-sandwich nameplate between skyline bands + Plex Mono telemetry stamp (M, Vista split); gantry protagonist interaction (M); real GLB deferred until art-directed Delta X model.
+- Award moves risk-ordered: live telemetry skyline (S: Cairo time drives theme default + commit hash readout), blueprint/X-ray case-study toggle (L), audio foley (M, only on Taha override — SWAP.md honesty rule).
+- Rejected Gemini removals: card tilt removal, day-mode darkening, non-amber LEDs (break DESIGN.md decisions). Ambient quieting = taste call.
+- Order: font+signature (S) → telemetry/header/footer (S) → hero sandwich (M) → projects-first reorder + case-study anatomy (M) → cinematic polish (M) → gantry (M) → blueprint toggle (L) → GLB/foley deferred.
