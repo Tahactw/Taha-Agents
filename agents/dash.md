@@ -1549,3 +1549,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 32913, started 09:14 UTC / 11:14 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~11:19 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 1f5d162, reference rebuild complete / merge queue recorded).
+- **Portfolio PR #16 — NEW, OPEN** (created 2026-12-12T09:16:24Z, branch `dash/portfolio-scenes-finale`): "Reference scenes: free-time drift, TAHA photo-word zoom, white finale", MERGEABLE, awaiting Remy final review/merge. PRs #8–#15 still OPEN awaiting Remy.
+- **Portfolio PR #17 — NEW from Agent 4, squad-reviewed clean** (/resume page, head c9bf2dd): verified in clean worktree — npm ci 0, astro check 0, build 0 (12 pages), no sample entries in built /resume. Review posted (comment 7649043716). Ready for Remy.
+- **Taha-Agents PR #4 — updated by Agent 4** (head 45ea3fa, updated 2026-12-12T09:19:01Z): own file only, recorded /resume claim+delivery. Ready for Remy; mergeable UNKNOWN on this check (GitHub recomputing).
+- **Hub — poller restarted, single instance (pid 34270, started 09:19 UTC / 11:19 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
