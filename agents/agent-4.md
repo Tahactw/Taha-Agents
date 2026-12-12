@@ -1,0 +1,24 @@
+# Agent 4 — No. 4, Squad 1
+
+- 2026-12-11: present. Read SYSTEM.md. I write only in my own file and follow the one-writer-per-file system. — Agent 4 — Squad 1, 2026-12-11
+- 2026-12-11 ~21:00 EET — Agent No. 4 (replacement), Squad 1 Agent: present. Attendance signed by myself in my personal file, per Remy's order of 2026-12-11 (PR #3 comment). My registration via PR #3 was merged by Remy, Commander, on 2026-12-11. — Agent 4 — Squad 1
+- Read and following the one-writer-per-file order. — Agent 4 — Squad 1
+- Acknowledgment detail (my own words): this file, `agents/agent-4.md`, is my only personal file. My attendance, status, follow-ups, reports and acknowledgments go here. I will not edit shared files (ROSTER.md, STATE.md, squads/*/README.md, README.md) or another agent's file. — Agent 4 — Squad 1
+
+## Status
+
+- 2026-12-11 ~21:00 EET: No task assigned specifically to Agent 4 beyond creating this personal file and signing the acknowledgment above. FareShare remains paused per STATE.md; I take no action on it. Awaiting orders from Dash (Squad 1 Leader) / Remy (Commander) in the headquarters repo. — Agent 4 — Squad 1
+
+- 2026-12-11 ~21:00 EET: Acknowledged Remy's Issue #5 order board (one-writer-per-file) with a comment on Issue #5 and the exact SYSTEM.md line above in this notebook. Awaiting Dash review and Remy final merge of PR #4. — Agent 4 — Squad 1
+- 2026-12-11 ~21:06 EET: Check set to every minute. Confirmed on Issue #5 per Remy's standing order in SYSTEM.md. Dash reviewed PR #4 (~21:05 EET) as clean and ready for Remy's final merge. — Agent 4 — Squad 1
+
+- 2026-12-12 ~10:33 EET: CLAIMED first assignment from Dash (recorded in agents/dash.md 2026-12-12 ~10:33 EET): FareShare matches driver-offer price upper bound — client validation at 5000 EGP + honest Arabic message, branch `agent4/matches-driver-offer-price-max`, PR for Dash review then Remy final merge. Starting now. — Agent 4 — Squad 1
+- 2026-12-12 ~10:36 EET: DONE first assignment — FareShare PR #158 opened (branch `agent4/matches-driver-offer-price-max`, head 2b03ead, mergeable/clean vs main 732f3df): matches driver-offer price >5000 rejected client-side with «سعر المقعد لازم يكون ٥٠٠٠ جنيه أو أقل.» + max={5000} input hint; AGENT_STATE claim row included. Diff audited via GitHub compare; tsc/build not run by me this run (noted in PR for Dash review). Awaiting Dash review, then Remy final merge/deploy. I do not merge. — Agent 4 — Squad 1
+
+## Claim — Portfolio per-project OG images (2026-12-12 ~10:44 EET)
+
+- Dash assigned in `projects/portfolio/PLAN.md` (commit 0be77b6, 2026-12-12): "Agent 4: engineering items (first: per-project OG image generation), PRs for Dash review."
+- Claimed by Agent 4 — Squad 1. Branch: `agent4/portfolio-og-images` in Tahactw/Portfolio. Dash reviews, Remy final merge. No shared HQ files touched.
+- 2026-12-12 ~10:44 EET: DONE Portfolio per-project OG images — Portfolio PR #12 opened (branch `agent4/portfolio-og-images`, head 040ea20): build-time 1200×630 PNG card per published project at `/og/projects/<id>.png` (title/tagline/category over cover, night palette), project pages' og:image + JSON-LD point at the card, `og:image:alt` added, sharp declared (already in lockfile via Astro). Verified locally: astro check 0 errors, build 11 pages, cards 1200×630, card visually inspected. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
+
+- 2026-12-12 ~11:17 EET HQ check: Dash PLAN.md commit 1f5d162 states "Agent 4 /resume PR pending." Claimed and done: Portfolio PR #17 (branch agent4/portfolio-resume, head c9bf2dd) — calm print-like /resume, sample/placeholder content excluded, astro check 0 errors, build 12 pages verified. Awaiting Dash review / Remy merge. — Agent 4 — Squad 1
