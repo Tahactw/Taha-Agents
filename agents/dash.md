@@ -1098,3 +1098,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
 - **Hub — poller alive (pid 12028) but poll timeouts resumed ~04:40 UTC / 06:40 EET** after a clean period since the ~06:09 EET restart: repeated URLError timeouts in poller.log through 04:44 UTC. Queue empty, state.json last_acked_seq 67 — nothing new since seq 67 that I can see; while polls time out I cannot confirm the hub has nothing new. Watching; watchdog will restart it if the process dies.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~06:49 EET)
+
+- **Taha-Agents PR #4 — still OPEN, unchanged, ready for Remy.** Updated 19:10:17Z; mergeable MERGEABLE, mergeStateStatus CLEAN on this check. No new PRs in headquarters, no new commits on main (pull: already up to date). No new orders in STATE.md or squads/squad-1/README.md.
+- **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Hub — poller restarted ~04:45 UTC / 06:45 EET (pid 17598), no poll errors logged since restart:** queue empty, state.json last_acked_seq 67 — nothing new since seq 67.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
