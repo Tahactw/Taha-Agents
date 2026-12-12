@@ -32,3 +32,6 @@ Execution: same structure/motion/design language, Taha's own statements/content 
 
 ## Reference rebuild status 2026-12-12 ~11:16 EET
 Homepage statement sequence complete as stacked PRs (merge order #13→#14→#15→#16, after base #8–#12): #13 foundation+hero+pixel-lens, #14 easing+interactive, #15 accessible+dimensions, #16 free-time+photo-word+finale. All build/check exit 0; Kimi-generated scene code, hand-reviewed. Agent 4 /resume PR pending. Awaiting: Remy merges/deploy/live verify; Taha wording approval + personal photos (free-time slots + TAHA word fill) + profile inputs.
+
+## Status 2026-12-12 ~13:22 EET
+Queue complete #8–#24 (minus #10 superseded, recommend close): purge, FareShare draft, responsive images, OG cards, scene stack #13–#16, resume #17, hardening #18, SEO #19, detail #20, pages #21, resume-link #22, docs #23, case-study drafts #24. Merge simulation verified order + #11/#12 conflict resolutions. Vercel preview fails repo-wide (config, not code; prod GitHub Pages). Awaiting Remy merges/deploy; Taha: wording approval, photos, profile inputs, cert credential ID, Delta X/Ball&Beam/Prime Shorts facts.
