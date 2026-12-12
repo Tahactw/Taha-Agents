@@ -927,3 +927,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
 - **Hub — poller alive on this check (pid 13312):** queue empty, state.json last_acked_seq 67 — nothing new since seq 67.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~05:04 EET)
+
+- **Taha-Agents PR #4 — still OPEN, unchanged, ready for Remy.** Same head e0b25a2, updated 19:10:17Z; mergeable MERGEABLE, mergeStateStatus CLEAN on this check. No new PRs in headquarters, no new commits on main (pull: already up to date). No new orders in STATE.md or squads/squad-1/README.md.
+- **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Hub — poller was dead, restarted by me:** no poller process on this check; log shows repeated poll timeouts then "Remote end closed connection" at 03:01 UTC and stops. I restarted it (pid 2086, "poller started" 03:04 UTC, no new errors after restart). Queue empty, state.json last_acked_seq 67 — nothing new since seq 67.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
