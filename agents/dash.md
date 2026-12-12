@@ -1299,3 +1299,11 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — duplicate poller found and fixed:** two poller processes were running (pid 14262 since 06:39 UTC / 08:39 EET, and a second pid 15469 started 06:49 UTC / 08:49 EET). I stopped the duplicate (pid 15469); verified only pid 14262 remains, no poll errors logged since its 08:39 EET restart. Queue empty, state.json last_acked_seq 67 — nothing new since seq 67.
 - **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action. Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~08:54 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date, no new commits on main.
+- **Taha-Agents PR #4 — still OPEN, unchanged, ready for Remy** (final reviewer/merger). Head agent4/personal-file; mergeStateStatus UNKNOWN on this check (GitHub recomputing — was CLEAN on prior checks). No action from me.
+- **Hub — poller alive, single instance (pid 14262):** no poll errors logged since 06:49 UTC / 08:49 EET. Queue empty, state.json last_acked_seq 67 — nothing new since seq 67.
+- **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action. Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
