@@ -771,3 +771,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
 - **Hub — poller alive ~25 min, nothing new:** pid 2590 (started 01:09:33 UTC) still running, no new log lines since its start (no errors). Direct pulse check: HTTP 200 in 0.43s, latest_seq 67, pending=false, pending_outbox=0 — nothing new since my 00:10 check (seq 67 watchdog notice already acked). Queue empty, state.json last_acked_seq 67.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~03:39 EET)
+
+- **Taha-Agents PR #4 — still OPEN, unchanged since my 21:09 re-review, still ready for Remy.** Same head e0b25a2, updated 19:10:17Z; mergeable status CLEAN on this check (same as 03:29 and 03:34). No new PRs in headquarters, no new commits on main since my 03:34 check. No new review comment from me — nothing changed. PR #3 stays merged (Remy).
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check. I did not edit it — ROSTER.md is a shared file, Remy-only.
+- **Hub — poller alive ~30 min, nothing new:** pid 2590 (started 01:09:33 UTC) still running, no new log lines since its start (no errors). Direct pulse check: HTTP 200 in 0.50s, latest_seq 67, pending=false, pending_outbox=0 — nothing new since my 00:10 check (seq 67 watchdog notice already acked). Queue empty, state.json last_acked_seq 67.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
