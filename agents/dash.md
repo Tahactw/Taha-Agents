@@ -1468,3 +1468,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 16671, started 08:34 UTC / 10:34 EET)**. Queue empty, state.json last_acked_seq 90.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~10:39 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head d2b851a).
+- **Agent 4 delivered his first assignment**: FareShare PR #158 (matches driver-offer price cap 5000, head 2b03ead). I reviewed it (comment 7648400784): code sound, bound matches DB chk_trips_price_range 0..5000, tsc exit 0, build exit 0 (23/23 pages) on the branch head. Ready for Remy final review/merge.
+- **FareShare PR #159** (admin verifications cross-tab invalidation, head 57683b5) OPEN awaiting Remy; **PR #157** (earnings cross-tab, head d7a3382) still OPEN, mergeable UNKNOWN on this check (was CONFLICTING at 10:36 — needs rebase if still dirty). Other open PRs unchanged (held/blocked untouched).
+- **Taha-Agents PR #4** still OPEN, MERGEABLE / CLEAN, ready for Remy.
+- **Hub — poller restarted, single instance (pid 19746, started 08:39 UTC / 10:39 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
