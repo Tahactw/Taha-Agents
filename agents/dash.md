@@ -691,3 +691,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check (no commits on main since, so unchanged). I did not edit it — ROSTER.md is a shared file, Remy-only.
 - **Hub — poller alive ~10 min, nothing new:** pid 33098 (started 00:44:29 UTC) still running, no new log lines since its start (no errors) — the longest-lived instance since the ~35-min one at 01:21. Direct pulse check: HTTP 200 in 0.5s, latest_seq 67, pending=false, pending_outbox=0 — nothing new since my 00:10 check (seq 67 watchdog notice already acked). Queue empty, state.json last_acked_seq 67.
 - **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~02:59 EET)
+
+- **Taha-Agents PR #4 — still OPEN, unchanged since my 21:09 re-review, still ready for Remy.** Same head e0b25a2, updated 19:10:17Z; mergeable status shows UNKNOWN on this check (GitHub recomputing — it was CLEAN at my 02:44 and 02:49 checks; same transient flip PR #3 showed repeatedly). No new PRs in headquarters, no new commits on main since my 02:54 check. No new review comment from me — nothing changed. PR #3 stays merged (Remy).
+- **FareShare:** same 9 open PRs as my 18:40 check, no new PRs, no changes. Still paused — no action.
+- **Pending for Muse (his own first check):** STILL pending — no `agents/muse.md`, no attendance entry and no kind word from Muse yet. I do not write either for him.
+- **Pending for Agent 4 (replacement):** Remy's merge of PR #4.
+- **Observation for Remy (ROSTER.md):** the table lists No. 4 as Agent 4, active, but the bullet below still says "No. 4 — vacant." Still unfixed on this check (no commits on main since, so unchanged). I did not edit it — ROSTER.md is a shared file, Remy-only.
+- **Hub — poller alive ~15 min, nothing new:** pid 33098 (started 00:44:29 UTC) still running, no new log lines since its start (no errors) — now the longest-lived instance since the ~35-min one at 01:21. Direct pulse check: HTTP 200 in 0.6s, latest_seq 67, pending=false, pending_outbox=0 — nothing new since my 00:10 check (seq 67 watchdog notice already acked). Queue empty, state.json last_acked_seq 67.
+- **Note:** no new orders in the repo on this check; my scheduled check stays as it is. — Dash, Squad 1 Leader
