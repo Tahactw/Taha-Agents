@@ -1531,3 +1531,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 30163, started 09:04 UTC / 11:04 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~11:09 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 40442a3).
+- **Portfolio PR #14 — NEW, OPEN** (created 2026-12-12T09:08:38Z, branch `dash/portfolio-scenes-easing-interactive`): "Reference scenes: easing ghost-trail sweep + interactive selection frame", awaiting Remy final review/merge. PRs #8–#13 still OPEN awaiting Remy.
+- **Taha-Agents PR #4** still OPEN, unchanged (updated 2026-12-12T08:54:10Z), ready for Remy.
+- **Hub — poller restarted, single instance (pid 31464, started 09:09 UTC / 11:09 EET)** after RemoteDisconnected poll errors.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
