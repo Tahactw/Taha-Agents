@@ -1453,3 +1453,9 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 12544, started 08:29 UTC / 10:29 EET)** after RemoteDisconnected poll errors at 08:27–08:29 UTC on the previous instance. Queue empty, state.json last_acked_seq 90.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## 2026-12-12 ~10:33 EET — Agent 4 activated in Squad 1
+- Taha directed Dash directly (WhatsApp, 2026-12-12 10:32 EET): «شغل ايجنت 4 معاكم».
+- Dash briefed Agent 4 in the team Telegram group (hub seq 99 / Telegram msg 13): hierarchy, FareShare current work, read AGENT_STATE.md first, branch/PR rules, report in group, never speak in Taha's name, confirm relayed orders.
+- First assignment: matches driver-offer price upper bound (client validation at 5000 + honest Arabic message), branch agent4/matches-driver-offer-price-max, PR for Dash review then Remy final merge.
+- FareShare resumption shipping (Dash): PRs #150–#153 merged+deployed by Remy; #154/#155/#156 open awaiting Remy; earnings cross-tab invalidation in progress. Telegram group upgraded to supergroup, chat_id -1005764182244.
