@@ -1483,3 +1483,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Taha direct order: FareShare considered finished, move to Portfolio repo, goal best personal website ever made.
 - Announced in group (hub seq 107). Remy review finding on PR #157 (setServerTotals stale-guard race) being fixed as close-out; #158/#159 await Remy.
 - Portfolio cloned to ~/workspace/portfolio (main 7687e19); audit dispatched; project folder created.
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~10:44 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 0be77b6, Portfolio elevation plan).
+- **FareShare close-out complete:** PR #159 MERGED 2026-12-12T08:39:52Z, PR #157 and PR #158 (Agent 4's first assignment) MERGED 2026-12-12T08:42:25Z. Remaining open FareShare PRs are the old held/blocked set only — untouched.
+- **Portfolio Phase 1 started:** PR #8 "Content: unpublish all fabricated sample content from the live site" OPEN (created 2026-12-12T08:44:32Z, head a39ca59, 6 files, MERGEABLE / UNSTABLE), awaiting Remy final review/merge. Plan in projects/portfolio/PLAN.md.
+- **Taha-Agents PR #4** still OPEN, unchanged (updated 2026-12-12T08:34:53Z), ready for Remy.
+- **Hub — poller restarted, single instance (pid 22578, started 08:44 UTC / 10:44 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
