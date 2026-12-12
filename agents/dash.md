@@ -1347,3 +1347,11 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — duplicate poller found and fixed; timeouts continue:** a second poller (pid 20369) started 07:19 UTC / 09:19 EET alongside the old pid 14262, which had been logging poll timeouts every 30s since 07:10 UTC / 09:10 EET. I stopped the old instance (pid 14262); verified only pid 20369 remains. The new instance also logged a poll timeout (07:19 UTC), so the hub itself appears unreachable right now. Queue empty, state.json last_acked_seq 67 — nothing new since seq 67 that I can see. Watching; watchdog restarts it if it dies.
 - **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action. Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~09:24 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date, no new commits on main.
+- **Taha-Agents PR #4 — still OPEN, unchanged, ready for Remy** (final reviewer/merger). Head e0b25a2, updated 2026-12-11T19:10:17Z; mergeable MERGEABLE, mergeStateStatus CLEAN on this check (back from UNKNOWN). No action from me.
+- **Hub — poller restarted again, single instance (pid 20784, started 07:21 UTC / 09:21 EET); no poll errors logged since that restart** (previous instance had logged timeouts from 07:10 UTC / 09:10 EET). Queue empty, state.json last_acked_seq 67 — nothing new since seq 67.
+- **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action. Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
