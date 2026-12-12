@@ -1738,3 +1738,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 11844, started 10:54 UTC / 12:54 EET)**; intermittent RemoteDisconnected poll errors in log, watchdog covering; queue empty, state.json last_acked_seq 178.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~13:09 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 9cc1160, my Kimi working guide).
+- **NEW Portfolio PRs #18 and #19 — mine, stacked, awaiting Remy.** #18 "Homepage hardening: defer engine bundle (−91% eager gzip), a11y + mobile fixes" (branch `dash/portfolio-home-hardening`, stacked on #16, created 2026-12-12T11:04:01Z, MERGEABLE); #19 "Homepage SEO: title/description, black-stage OG card, Person JSON-LD" (branch `dash/portfolio-home-seo`, stacked on #18, created 2026-12-12T11:06:25Z, MERGEABLE). Merge order: #13 → #14 → #15 → #16 → #18 → #19 (#17 /resume separate). Portfolio open PRs now #8–#19 except merged ones; all awaiting Remy final review/merge.
+- **Vercel check fails on #18/#19 — same failure on #13 and #17**, so it is systemic/pre-existing across Portfolio PRs, not introduced by #18/#19. PR bodies record local `astro check` + `npm run build` exit 0.
+- **Taha-Agents PR #4** still OPEN, unchanged (updated 2026-12-12T09:19:01Z), MERGEABLE / CLEAN, ready for Remy.
+- **Hub — poller running, single instance (pid 2083, restarted 11:09 UTC / 13:09 EET)**; intermittent poll errors in log before restart, watchdog covering; queue empty, state.json last_acked_seq 186 (was 178 at 12:59 check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
