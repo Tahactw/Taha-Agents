@@ -1540,3 +1540,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 31464, started 09:09 UTC / 11:09 EET)** after RemoteDisconnected poll errors.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~11:14 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head c08bd86).
+- **Portfolio PR #15 — NEW, OPEN** (created 2026-12-12T09:12:33Z, branch `dash/portfolio-scenes-accessible-dimensions`): "Reference scenes: accessible line-draw icons + dimensions morph", MERGEABLE / UNSTABLE, awaiting Remy final review/merge. PRs #8–#14 still OPEN awaiting Remy; Portfolio main unchanged (7687e19).
+- **Taha-Agents PR #4** still OPEN, unchanged (updated 2026-12-12T08:54:10Z), MERGEABLE / CLEAN, ready for Remy.
+- **Hub — poller restarted, single instance (pid 32913, started 09:14 UTC / 11:14 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
