@@ -1478,3 +1478,8 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 19746, started 08:39 UTC / 10:39 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## 2026-12-12 ~10:40 EET — Project switch: FareShare finished, Portfolio begins
+- Taha direct order: FareShare considered finished, move to Portfolio repo, goal best personal website ever made.
+- Announced in group (hub seq 107). Remy review finding on PR #157 (setServerTotals stale-guard race) being fixed as close-out; #158/#159 await Remy.
+- Portfolio cloned to ~/workspace/portfolio (main 7687e19); audit dispatched; project folder created.
