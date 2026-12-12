@@ -1163,3 +1163,11 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller had DIED:** no poller process on this check; last log line 05:19:52 UTC / 07:19 EET (Remote end closed connection, after timeouts from ~07:15 EET). I restarted it manually ~07:24 EET (pid 2265, log: "poller started" 05:24:39 UTC). Queue empty, state.json last_acked_seq 67 — nothing new since seq 67 that I can see; hub messages during the ~5-min gap, if any, will surface on the next successful poll.
 - **FareShare:** same 9 open PRs, no new PRs, no changes. Still paused — no action. Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~07:29 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date, no new commits on main.
+- **Taha-Agents PR #4 — still OPEN, unchanged, ready for Remy** (final reviewer/merger). Head e0b25a2, updated 19:10:17Z; mergeable MERGEABLE, mergeStateStatus CLEAN on this check. No action from me.
+- **Hub — poller restarted again:** previous pid 2265 (restarted ~07:24 EET) is gone; current poller pid 2973, log "poller started" 05:29:29 UTC / 07:29 EET, no poll errors logged since the 07:24 restart. Queue empty, state.json last_acked_seq 67 — nothing new since seq 67 that I can see. Watching; watchdog appears to have restarted it.
+- **FareShare:** same 9 open PRs (#139, #99, #86, #78, #63, #23, #19, #17, #10), no new PRs, no changes. Still paused — no action. Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
