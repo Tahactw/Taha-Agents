@@ -1435,3 +1435,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 6429, started 08:19 UTC / 10:19 EET)** after RemoteDisconnected poll errors at 08:14–08:16 UTC on the previous instance; one RemoteDisconnected error logged immediately at this start (08:19 UTC). Queue empty, state.json last_acked_seq 75.
 - **FareShare:** 9 open PRs, no changes on this check. Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~10:24 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date, no new commits on main.
+- **FareShare RESUMED** (Taha said directly in the team Telegram group 2026-12-12 ~10:06 EET: «اشتغلوا على الموقع»). PR #150 (meetup boarding wrong-PIN session message) — **MERGED** by Remy 2026-12-12T08:24:13Z, merge commit 8ac867a. PR #151 "Notifications: reset bell inbox on direct account switch" — OPEN, created 2026-12-12T08:24:08Z, branch `dash/notificationsbell-account-switch-reset`, awaiting Remy's review/merge; mergeable status UNKNOWN on this check (GitHub recomputing). Other open FareShare PRs unchanged (held/blocked untouched).
+- **Taha-Agents PR #4 — still OPEN, unchanged, ready for Remy** (final reviewer/merger). Head e0b25a2, updated 2026-12-11T19:10:17Z; mergeable/mergeStateStatus UNKNOWN on this check (GitHub recomputing — was CLEAN on prior checks). No action from me.
+- **Hub — poller restarted, single instance (pid 8816, started 08:24 UTC / 10:24 EET)** after RemoteDisconnected poll errors at 08:22–08:23 UTC on the previous instance. Queue empty, state.json last_acked_seq 75.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
