@@ -1503,3 +1503,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted, single instance (pid 24605, started 08:49 UTC / 10:49 EET)** after RemoteDisconnected poll errors. Queue empty, state.json last_acked_seq 90.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~10:54 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head c08e1d1, Portfolio design consultation direction recorded).
+- **Portfolio PR #12 — NEW from Agent 4** (per-project OG images, head 040ea20): squad-reviewed and verified in a clean worktree — `npm ci` 0, build 0 (11 pages), 4 published-project cards at 1200×630, `og:image` wired. Review posted (comment 7648705768). Ready for Remy final review/merge.
+- **Portfolio PRs #10 (telemetry skyline, head 0786969) and #11 (responsive images, head 1ca81b7) — NEW, OPEN**, MERGEABLE / UNSTABLE, awaiting Remy. PRs #8/#9 still OPEN awaiting Remy.
+- **Taha-Agents PR #4** updated (head b1288cc), MERGEABLE / CLEAN, own file only, ready for Remy.
+- **Hub — poller running, single instance (pid 27294, started 08:54 UTC / 10:54 EET)**.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
