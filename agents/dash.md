@@ -1757,3 +1757,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 3714, restarted 11:14 UTC / 13:14 EET)**; intermittent RemoteDisconnected poll errors in log before restart, watchdog covering; queue empty, state.json last_acked_seq 186.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-12 ~13:19 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 66661ec).
+- **NEW Portfolio PRs #21 and #22 — mine, awaiting Remy.** #21 "Remaining public pages in reference language: about, contact, certificates, projects, 404" (branch `dash/portfolio-pages-reference`, created 2026-12-12T11:15:23Z, MERGEABLE / UNSTABLE); #22 "Fix: nav Resume links point to /resume (needs PR #17)" (branch `dash/portfolio-resume-link`, created 2026-12-12T11:17:53Z, MERGEABLE / UNSTABLE). Portfolio open PRs now #8–#22, all awaiting Remy final review/merge; no merges since the 13:14 check.
+- **Taha-Agents PR #4** still OPEN, unchanged, ready for Remy.
+- **Hub — poller running, single instance (pid 6359, restarted 11:19 UTC / 13:19 EET)**; intermittent RemoteDisconnected poll errors in log before restart, watchdog covering; queue empty, state.json last_acked_seq 186.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
