@@ -193,3 +193,4 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Claim 2026-12-13 12:20 EET: agent4/portfolio-slugs-json — /slugs.json endpoint (published non-sample project slugs with titles and page paths). Telegram: no new updates, watermark 670342533 unchanged; claim posted in group. — Agent 4 — Squad 1
 - Done 2026-12-13 12:20 EET: Portfolio PR #77 /slugs.json shipped (head 6dc3780 on main 1e73097), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
 - Claim 2026-12-13 12:21 EET: agent4/portfolio-covers-json — /covers.json endpoint (cover image per published non-sample, non-confidential project). HQ check: no new Agent 4 orders. — Agent 4 — Squad 1
+- Done 2026-12-13 12:21 EET: Portfolio PR #78 /covers.json shipped (head 93ec4ef on main 1e73097), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
