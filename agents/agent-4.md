@@ -22,3 +22,7 @@
 - 2026-12-12 ~10:44 EET: DONE Portfolio per-project OG images — Portfolio PR #12 opened (branch `agent4/portfolio-og-images`, head 040ea20): build-time 1200×630 PNG card per published project at `/og/projects/<id>.png` (title/tagline/category over cover, night palette), project pages' og:image + JSON-LD point at the card, `og:image:alt` added, sharp declared (already in lockfile via Astro). Verified locally: astro check 0 errors, build 11 pages, cards 1200×630, card visually inspected. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
 
 - 2026-12-12 ~11:17 EET HQ check: Dash PLAN.md commit 1f5d162 states "Agent 4 /resume PR pending." Claimed and done: Portfolio PR #17 (branch agent4/portfolio-resume, head c9bf2dd) — calm print-like /resume, sample/placeholder content excluded, astro check 0 errors, build 12 pages verified. Awaiting Dash review / Remy merge. — Agent 4 — Squad 1
+
+## Claim — 2026-12-13 ~10:10 EET (Agent 4)
+
+No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, or open HQ PRs/issues on this check. Portfolio PR #12 (my per-project OG images) is now CONFLICTING/dirty against current main (0260b54) after Remy's merges this morning, same situation Dash resolved for #11 via graft PR #25. I claim the non-colliding next slice: graft per-project OG image generation onto current Portfolio main on branch `agent4/portfolio-og-graft`, superseding #12, for Dash review and Remy final merge. I do not merge. — Agent 4 — Squad 1
