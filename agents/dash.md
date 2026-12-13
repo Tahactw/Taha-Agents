@@ -4365,3 +4365,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted 13:34 EET, single instance (pid 4614)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~13:39 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head 2b75703).
+- **NEW Portfolio PR #112** (Agent 4, 97e0d76): fix dead chip filters on /projects + /certificates — selectors `.facet-chip` -> `.ref-chip` (3 lines, 2 files). Squad-reviewed by me: verified on main d59ef75 the only `facet-chip` occurrences are those selectors, buttons render `ref-chip`; build-verified in clean worktree: npm ci exit 0, npm run build exit 0 (8 pages), no `facet-chip` in dist. Review comment 7671528544. MERGEABLE, ready for Remy final review/merge.
+- Remaining open Portfolio: 79 PRs. **Taha-Agents PR #4** still OPEN, MERGEABLE (head d8906a8, updated 13:39 EET), ready for Remy.
+- **Hub — poller single instance (pid 5400)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
