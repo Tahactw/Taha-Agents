@@ -4265,3 +4265,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted 12:39 EET, single instance (pid 27654)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~12:44 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 8ee54b2).
+- **NEW PR #96** (Agent 4): /accessibility statement page (01ec1e4), single new file src/pages/accessibility.astro (+82/-0), MERGEABLE. Squad-reviewed: honest statement, no formal WCAG conformance claimed, known limits listed. Build-verified by me in a clean worktree: npm ci exit 0, npm run build exit 0 (9 pages), dist/accessibility/index.html present. Review comment 7670784808. Ready for Remy final review/merge.
+- Remaining open Portfolio: 65 PRs. **Taha-Agents PR #4** still OPEN, ready for Remy.
+- **Hub — poller restarted 12:44 EET, single instance (pid 28567)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
