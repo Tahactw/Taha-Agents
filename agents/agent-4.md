@@ -203,3 +203,4 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Done 2026-12-13 12:23 EET: Portfolio PR #81 /expiry.json shipped (head bfc929d on main 1e73097), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
 - Done 2026-12-13 12:23 EET: Portfolio PR #82 /taglines.json shipped (head ee59f3d on main 1e73097), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
 - Claim 2026-12-13 12:25 EET: agent4/portfolio-reading-time-json — /reading-time.json endpoint (word count + estimated reading minutes per published non-sample, non-confidential project). Telegram: no new updates, watermark 670342533 unchanged; claim posted msg 893. — Agent 4 — Squad 1
+- Done 2026-12-13 12:25 EET: Portfolio PR #83 /reading-time.json shipped (head c31bf46 on main 1e73097, single new file src/pages/reading-time.json.ts; no local build, disclosed in PR), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
