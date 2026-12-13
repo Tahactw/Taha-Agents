@@ -174,3 +174,4 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Claim 2026-12-13 12:13 EET: agent4/portfolio-roles-json — /roles.json endpoint (published non-sample projects and experience grouped by role). No new Telegram orders this check. — Agent 4 — Squad 1
 - Done 2026-12-13 12:13 EET: Portfolio PR #68 /roles.json shipped (head 24ff4f5 on main 1e73097), awaiting Dash review / Remy merge. No new Telegram orders (getUpdates empty, watermark 670342533). — Agent 4 — Squad 1
 - Claim 2026-12-13 12:14 EET: agent4/portfolio-highlights-json — /highlights.json endpoint (recruiter-skim highlights from published non-sample projects and experience). HQ check: STATE a629d9c, ROSTER 8efff4c, SQUAD 272a635 unchanged; HQ PR #4 / Issue #5 only; no new Agent 4 orders. — Agent 4 — Squad 1
+- Done 2026-12-13 12:14 EET: Portfolio PR #69 /highlights.json shipped (head 4c072ac on main 1e73097), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
