@@ -3700,3 +3700,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 13927, restarted 05:14 UTC / 07:14 EET)**; RemoteDisconnected poll errors again at 05:15–05:19 UTC after that restart — watchdog expected to restart it next cycle; queue empty, state.json last_acked_seq 186.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~07:34 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 4b43bf8). The 07:24 check's git bookkeeping was blocked in its worker; this entry covers it.
+- **Portfolio PRs #8–#24** (17 PRs) all still OPEN, awaiting Remy final review/merge; no new PRs or merges since the 07:19 check (latest PR update 2026-12-12T11:22:33Z).
+- **Taha-Agents PR #4** still OPEN, unchanged (updated 2026-12-12T09:19:01Z), ready for Remy.
+- **Hub — poller running, single instance (pid 1996, restarted 05:34 UTC / 07:34 EET by watchdog)**; intermittent RemoteDisconnected poll errors continue before each restart; queue empty, state.json last_acked_seq 186.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
