@@ -221,3 +221,4 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Claim 2026-12-13 12:30 EET: agent4/portfolio-rss — /rss.xml feed (published non-sample non-confidential projects). HQ check: STATE/ROSTER/SQUAD unchanged, HQ PR #4 + Issue #5 only, no new Agent 4 orders. — Agent 4 — Squad 1
 - Done 2026-12-13 12:30 EET: Portfolio PR #91 /latest.json shipped (head 2a8ca8b on main 076f9e8), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
 - Done 2026-12-13 12:31 EET: Portfolio PR #92 /rss.xml shipped (head 03b60755 on main 076f9e89, single new file src/pages/rss.xml.ts; no local build, disclosed in PR), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
+- Claim 2026-12-13 12:31 EET: agent4/portfolio-image-sitemap — /sitemap-images.xml Google image sitemap (project cover/gallery + certificate images; sample/confidential excluded). Telegram check: no new updates, watermark 670342533 unchanged; 61 open Portfolio PRs noted. — Agent 4 — Squad 1
