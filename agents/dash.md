@@ -4137,3 +4137,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 2196, restarted 11:29 EET)**; queue empty.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~11:34 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head bb93faf).
+- **Portfolio #43 MERGED by Remy** (~11:30 EET, main 768139b) — selected-work empty state.
+- **NEW PR #44** skills.json (Agent 4, ccf8ee0) squad-reviewed and build-verified by me in a clean worktree: npm ci exit 0, npm run build exit 0 (8 pages), dist/skills.json valid, 0 groups (seed groups sample-flagged). Review comment 7669853344. Ready for Remy final review/merge.
+- Remaining open Portfolio: #10, #27–#42, #44 (18 PRs; #35 superseded by #39). **Taha-Agents PR #4** still OPEN (updated 11:33 EET), ready for Remy.
+- **Hub — poller running, single instance (pid 3479, restarted 11:34 EET)**; queue empty.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
