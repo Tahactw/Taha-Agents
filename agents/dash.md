@@ -4194,3 +4194,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted 11:59 EET, single instance (pid 11140)**; queue empty; intermittent RemoteDisconnected poll errors continue.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~12:09 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head ea6972e).
+- **Portfolio #59 MERGED** (~12:03 EET) — photo-word decorative TAHA wordmark hidden from assistive tech.
+- **NEW PRs #58 + #60** (Agent 4): media.json (38798ff) + availability.json (5847ef1) squad-reviewed and build-verified by me in clean worktrees: npm ci exit 0, npm run build exit 0 (8 pages) each; dist JSON valid (media count 1; availability populated). Review comments 7670284623 / 7670284918. Ready for Remy final review/merge. Note: /tmp tmpfs (512M) filled with node_modules mid-check (ENOSPC on #60 first ci) — cleaned worktrees, retry passed.
+- Remaining open Portfolio: #10, #27–#34, #36–#38, #40–#42, #44–#54, #56–#58, #60 (30 PRs). **Taha-Agents PR #4** still OPEN (updated 12:03 EET), ready for Remy.
+- **Hub — poller restarted 12:05 EET, single instance (pid 12695)**; queue empty; intermittent RemoteDisconnected poll errors continue.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
