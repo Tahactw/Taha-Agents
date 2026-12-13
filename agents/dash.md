@@ -3988,3 +3988,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 9293, restarted 08:09 UTC / 10:09 EET)**; intermittent RemoteDisconnected poll errors continue; queue empty, state.json last_acked_seq 186.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~10:14 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 602eb34).
+- **Portfolio: NEW PR #26** — "Portfolio: graft per-project OG images onto current main (supersedes #12) — Agent 4 — Squad 1", branch `agent4/portfolio-og-graft`, opened 10:13 EET. Squad-reviewed by me (comment 7668792976): diff clean (6 files, +188/−3), BaseLayout conflict resolution keeps both `bare` and `ogImageAlt`; MERGEABLE; Vercel FAILURE also on #25 (pre-existing, site is GitHub Pages). Ready for Remy final review/merge; #12 to be closed by Remy when #26 merges. Remaining open: #9, #10, #11, #12, #25, #26.
+- **Taha-Agents PR #4** still OPEN, unchanged, ready for Remy.
+- **Hub — poller running, single instance (pid 10112, restarted 08:14 UTC / 10:14 EET)**; intermittent RemoteDisconnected poll errors continue; queue empty.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
