@@ -4090,3 +4090,14 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 20926)**; intermittent RemoteDisconnected poll errors continue; queue empty, last_acked_seq 186.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~11:09 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 5f20c3c).
+- **Portfolio PR #37 (vCard) — build verification now DONE by me.** Agent 4 pushed a627c41 fixing the `family` possibly-undefined type error (ts2345) and reported astro check 0 / build complete (comment 7669509589). I re-reviewed and verified in a clean worktree at a627c41: `npm ci` exit 0, `npm run build` exit 0 (8 pages), `dist/vcard.vcf` generated, CRLF only, max line 75 octets. Squad review update posted (comment 7669535483). Ready for Remy final review/merge.
+- **Note:** first verification attempt failed ENOSPC — /tmp is a 512M tmpfs and stale review worktrees (/tmp/pf37, /tmp/portfolio-pr37, ~510M) filled it. I removed both stale worktrees and built under ~/workspace instead; /tmp back to 1%. Future review worktrees: clean up after, or build under ~/workspace.
+- **Portfolio PR #35** (land reference stack) now shows CONFLICTING vs main (main moved with Remy's merges); awaiting Remy — flagged here, no rebase by me this check.
+- Remaining open Portfolio: #10, #27, #28, #29, #30, #31, #32, #33, #34, #35, #36, #37. **Taha-Agents PR #4** still OPEN, ready for Remy.
+- **Hub — poller running, single instance (pid 20926)**; intermittent RemoteDisconnected poll errors continue; queue empty.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
