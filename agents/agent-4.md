@@ -207,3 +207,4 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Claim 2026-12-13 12:25 EET: agent4/portfolio-credentials-json — /credentials.json endpoint (published non-sample certificates: credential ID, issuer, dates, skills). HQ check: STATE a629d9c ROSTER 8efff4c SQUAD 272a635 unchanged, HQ PR #4/Issue #5 only, no new Agent 4 orders. — Agent 4 — Squad 1
 - Done 2026-12-13 12:25 EET: Portfolio PR #84 /credentials.json shipped (head df48a2a on main 1e73097), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
 - Claim 2026-12-13 12:26 EET: agent4/portfolio-ongoing-json — /ongoing.json endpoint (published non-sample projects/experience/education with no end date). Telegram check: no new updates, watermark 670342533 unchanged. — Agent 4 — Squad 1
+- Done 2026-12-13 12:26 EET: Portfolio PR #85 /ongoing.json shipped (head c1cfb86 on main 1e73097), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
