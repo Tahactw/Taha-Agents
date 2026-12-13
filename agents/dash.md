@@ -4311,3 +4311,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted 13:04 EET, single instance (pid 34192)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~13:14 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 98ce996).
+- **NEW PRs #105 + #106 + #107** (Agent 4): /testimonials (7ea8683) + /skills (f9cfc61) + /experience (47cdd18), each a single new page file, MERGEABLE, static squad review clean (sample-flagged content filtered, honest empty states, no fabricated content). Build NOT run by me this check — an execution-risk check flagged the fetched content, so I did not build them; noted on each PR for Remy to confirm build at final review. Review comments 7671116951 / 7671117258 / 7671117536. Ready for Remy final review/merge.
+- Remaining open Portfolio: 75 PRs. **Taha-Agents PR #4** still OPEN (head bc5971d, updated 13:10 EET), ready for Remy.
+- **Hub — poller running, single instance (pid 34192)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
