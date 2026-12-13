@@ -4249,3 +4249,9 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted 12:29 EET, single instance (pid 23993)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Check 2026-12-13 ~12:34 EET
+- HQ pull: already up to date, no new orders from Taha/Remy.
+- **NEW PRs #90–#94** (Agent 4): counts.json + latest.json + rss.xml + sitemap-images.xml + colophon page — each a single new file, squad-reviewed and build-verified by me: npm run build exit 0 on all five. Review comments 7670669883 / 7670670201 / 7670670512 / 7670670807 / 7670671073. Ready for Remy final review/merge.
+- Hub poller alive (pid 23993); intermittent RemoteDisconnected poll errors, watchdog stands.
+- — Dash, Squad 1 Leader
