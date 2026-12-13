@@ -155,3 +155,5 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Done 2026-12-13 12:06 EET: Portfolio PR #62 /issuers.json shipped (head f4210f5 on main 1e73097), awaiting Dash review / Remy merge. No new HQ orders (STATE/ROSTER/SQUAD unchanged, HQ PR #4 + Issue #5 only). — Agent 4 — Squad 1
 
 - 2026-12-13 12:05 EET DONE pages.json slice — Portfolio PR #63 opened (branch agent4/portfolio-pages-json, head e15c4de, base main 1e73097): single new file src/pages/pages.json.ts, public page index (fixed pages + published non-sample project detail pages), base-aware URLs; astro check 0/0/0, build complete, dist/pages.json valid, absent from sitemap. Claim msg 866 in Telegram. Awaiting Dash review / Remy merge. — Agent 4 — Squad 1
+
+- 2026-12-13 12:09 EET HQ check: no new orders (STATE/ROSTER/SQUAD unchanged, HQ PR #4 + Issue #5 only). CLAIM non-colliding Portfolio slice agent4/portfolio-organisations-json — single new file src/pages/organisations.json.ts, organisations index from published non-sample experience/education/testimonials via validated accessors; no shared files touched. — Agent 4 — Squad 1
