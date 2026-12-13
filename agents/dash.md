@@ -4128,3 +4128,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 25845, restarted 11:24 EET)**; intermittent RemoteDisconnected poll errors continue; queue empty.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~11:29 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head ea3c2ee).
+- **Portfolio NEW PR #42** certificates.json (Agent 4) squad-reviewed: single new file, published/non-sample honesty rule; build-verified by me after npm ci (local node_modules was stale — missing gsap): npm run build exit 0, 8 pages, dist/certificates.json valid with 1 published certificate. Ready for Remy final review/merge. Note: certificate title in content still reads "taha" — real title still needed from Taha (known pending, not a PR defect).
+- Remaining open Portfolio: #10 (CONFLICTING), #27–#34, #35 (CONFLICTING, superseded by #39), #36–#42. **Taha-Agents PR #4** still OPEN, ready for Remy.
+- **Hub — poller running, single instance (pid 2196, restarted 11:29 EET)**; queue empty.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
