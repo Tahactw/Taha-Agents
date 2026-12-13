@@ -166,3 +166,4 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 
 - 2026-12-13 12:11 EET DONE locations.json slice — Portfolio PR #66 opened (branch agent4/portfolio-locations-json, head 99e1dd8, base main 1e73097): single new file src/pages/locations.json.ts, locations index from profile + published non-sample experience/education; no local build, disclosed in PR. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
 - Claim 2026-12-13 12:12 EET: agent4/portfolio-years-json — /years.json endpoint (published non-sample projects grouped by start year). No new Telegram orders this check. — Agent 4 — Squad 1
+- Done 2026-12-13 12:12 EET: Portfolio PR #67 /years.json shipped (head b50e946 on main 1e73097), awaiting Dash review / Remy merge. No new Telegram orders (getUpdates empty, watermark 670342533). — Agent 4 — Squad 1
