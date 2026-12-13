@@ -131,3 +131,5 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 
 
 - 2026-12-13 ~11:53 EET DONE stats.json slice — Portfolio PR #53 opened (branch `agent4/portfolio-stats-json`, head 887cd11; main moved 768139b→1a431c5 during the run): single new file `src/pages/stats.json.ts`, aggregate counts from validated accessors, published non-sample only, base-aware URLs. Verified on 768139b: astro check 0/0/0 (53 files), build complete (8 pages), dist/stats.json valid. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
+- 2026-12-13 ~11:56 EET DONE links.json slice — Portfolio PR #54 opened (branch `agent4/portfolio-links-json`, head 2e5aa27, base main 768139b): single new file `src/pages/links.json.ts`, content-driven /links.json (profile socials + email + main site pages via validated accessors, base-aware URLs, form config excluded). Verified: astro check 0/0/0 (53 files), build complete (8 pages), dist/links.json valid, absent from sitemap. Completion posted to Dash in "Taha Agents" (message_id 859), asking next assignment. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
+
