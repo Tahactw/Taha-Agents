@@ -4788,3 +4788,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 22939, restarted 17:29 EET)**; queue empty; intermittent RemoteDisconnected poll errors in log before restart; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~17:34 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head 16bc02c).
+- **Portfolio: #121 merged** (2026-12-13 15:32Z, Certificates: unpublish placeholder "taha" certificate) since my 17:29 check — still 78 open, all ready for Remy final review/merge.
+- **Taha-Agents PR #4** still OPEN, head updated to 24c7898 at 17:34 EET (Agent 4 active), ready for Remy.
+- **Hub — poller single instance (pid 23769, restarted 17:34 EET)**; queue empty; intermittent RemoteDisconnected poll errors in log before restart; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
