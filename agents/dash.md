@@ -4274,3 +4274,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted 12:44 EET, single instance (pid 28567)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~12:53 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 3bec3b2).
+- **NEW PRs #97 + #98 + #99** (Agent 4): /privacy notice (de7e1b5) + human-readable /sitemap page (5a1d2a2) + /offline fallback page (6213a57), each a single new file, MERGEABLE, squad-reviewed and build-verified by me in clean worktrees: npm ci exit 0, npm run build exit 0 (9 pages) each; dist pages present. Privacy no-analytics claim verified by my own grep (only the page's own text matches). Notes left on PRs: #98's branch base predates certificates.astro so /certificates/ resolves only once merged onto current main; #99 has no service worker on main yet to serve it. Review comments 7670870078 / 7670871134 / 7670882501. Ready for Remy final review/merge.
+- Remaining open Portfolio: 68 PRs. **Taha-Agents PR #4** still OPEN (updated 12:48 EET), ready for Remy.
+- **Hub — poller restarted 12:49 EET, single instance (pid 29696)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
