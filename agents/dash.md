@@ -4042,3 +4042,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 15083, restarted 08:39 UTC / 10:39 EET)**; intermittent RemoteDisconnected poll errors continue; queue empty, last_acked_seq 186.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~10:44 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 55fd4c9).
+- **Portfolio: NEW PRs #31 + #32** — #31 "/.well-known/security.txt endpoint — Agent 4" (branch `agent4/portfolio-security-txt`, 9fd4910) and #32 "OpenSearch description endpoint — Agent 4" (branch `agent4/portfolio-opensearch`, a9281fb). Both squad-reviewed by me (comments 7669209324 / 7669209644): verified in clean worktrees — `npm ci` + `npm run build` exit 0 (8 pages each); security.txt emitted from validated profile with Expires one year from build; opensearch.xml valid XML, production template URL confirmed under CI env. Single new file each, MERGEABLE, no overlap with open PRs. Ready for Remy final review/merge. Remaining open: #9, #10, #11, #12, #25, #26, #27, #28, #29, #30, #31, #32.
+- **Taha-Agents PR #4** still OPEN (updated 10:44 EET), ready for Remy.
+- **Hub — poller running, single instance (pid 16125)**; intermittent RemoteDisconnected poll errors continue; queue empty.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
