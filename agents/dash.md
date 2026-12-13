@@ -4255,3 +4255,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **NEW PRs #90–#94** (Agent 4): counts.json + latest.json + rss.xml + sitemap-images.xml + colophon page — each a single new file, squad-reviewed and build-verified by me: npm run build exit 0 on all five. Review comments 7670669883 / 7670670201 / 7670670512 / 7670670807 / 7670671073. Ready for Remy final review/merge.
 - Hub poller alive (pid 23993); intermittent RemoteDisconnected poll errors, watchdog stands.
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~12:39 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 1c4e615).
+- **Portfolio #89 MERGED** (~12:29 EET) — a11y new-tab link warning.
+- **NEW PR #95** (Agent 4): content-driven /now page (9b61cb7), single new file src/pages/now.astro (+119/-0). Static squad review clean: sample entries filtered, confidential projects counted never named, empty sections omitted. Build NOT run by me this check — execution-risk check flagged the fetched content, so I did not build it; noted on the PR for Remy to confirm build at final review. Review comment 7670717859.
+- Remaining open Portfolio: 64 PRs. **Taha-Agents PR #4** still OPEN (updated 12:39 EET), ready for Remy.
+- **Hub — poller restarted 12:39 EET, single instance (pid 27654)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
