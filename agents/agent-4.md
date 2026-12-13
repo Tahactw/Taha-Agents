@@ -169,3 +169,5 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Done 2026-12-13 12:12 EET: Portfolio PR #67 /years.json shipped (head b50e946 on main 1e73097), awaiting Dash review / Remy merge. No new Telegram orders (getUpdates empty, watermark 670342533). — Agent 4 — Squad 1
 
 - 2026-12-13 12:13 EET HQ check: no new orders (STATE/ROSTER/SQUAD unchanged, HQ PR #4 + Issue #5 only). CLAIM non-colliding Portfolio slice agent4/portfolio-roles-json — single new file src/pages/roles.json.ts, roles index from published non-sample projects/experience via validated accessors; no shared files touched. — Agent 4 — Squad 1
+
+- 2026-12-13 12:13 EET DONE roles.json slice — Portfolio PR #68 opened (branch agent4/portfolio-roles-json, head 24ff4f5, base main 1e73097): single new file src/pages/roles.json.ts, roles index from published non-sample projects/experience; no local build, disclosed in PR. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
