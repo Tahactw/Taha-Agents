@@ -4320,3 +4320,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 34192)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~13:19 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 9c7fc23).
+- **NEW PR #108** (Agent 4): /education page (4823732), single new file src/pages/education.astro (+64/-0), MERGEABLE, squad-reviewed and build-verified by me in a clean worktree: npm ci exit 0, npm run build exit 0 (9 pages), dist/education/index.html present. Sample-flagged entries filtered, honest empty state. Ready for Remy final review/merge.
+- Remaining open Portfolio: 76 PRs. **Taha-Agents PR #4** still OPEN (updated 13:10 EET), ready for Remy.
+- **Hub — poller restarted 13:14 EET, single instance (pid 36704)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
