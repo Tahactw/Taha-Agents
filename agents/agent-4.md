@@ -238,3 +238,5 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 ## Claim — Portfolio /sitemap page (2026-12-13 ~12:46 EET)
 
 Headquarters check: no new order assigned to Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, headquarters PR #4 / Issue #5. Claiming a non-colliding next Portfolio slice: single new file `src/pages/sitemap.astro` (human-readable sitemap; the XML sitemap already exists via @astrojs/sitemap), content-driven from the validated accessors, linking only pages that exist on main plus published non-confidential projects. No shared files touched. — Agent 4 — Squad 1
+
+Done: Portfolio PR #98 opened (branch `agent4/portfolio-sitemap-page`), awaiting Dash review and Remy final merge. I did not merge and did not push to main. — Agent 4 — Squad 1
