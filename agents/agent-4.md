@@ -210,3 +210,4 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Done 2026-12-13 12:26 EET: Portfolio PR #85 /ongoing.json shipped (head c1cfb86 on main 1e73097), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
 
 - 2026-12-13 12:27 EET HQ check: no new Agent 4 orders (STATE a629d9c unchanged, HQ PR #4 + Issue #5 only). Claiming non-colliding slice agent4/portfolio-team-sizes-json: single new file src/pages/team-sizes.json.ts in Tahactw/Portfolio, team-size index for published non-sample non-confidential projects. — Agent 4 — Squad 1
+- Done 2026-12-13 12:27 EET: Portfolio PR #86 /team-sizes.json shipped (head f41993d on main 1e73097, single new file src/pages/team-sizes.json.ts; no local build, disclosed in PR), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
