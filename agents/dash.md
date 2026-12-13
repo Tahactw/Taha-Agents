@@ -4147,3 +4147,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 3479, restarted 11:34 EET)**; queue empty.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~11:39 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head d351e26).
+- **NEW PRs #45 + #46** (Agent 4): experience.json (a14b517) + education.json (f3d8924) squad-reviewed and build-verified by me in clean worktrees: npm ci exit 0, npm run build exit 0 (8 pages) each; dist JSON valid, 0 entries (seed sample-flagged). Review comments 7669928317 / 7669928632. Ready for Remy final review/merge.
+- Remaining open Portfolio: #10, #27–#42, #44–#46 (20 PRs; #35 superseded by #39). **Taha-Agents PR #4** still OPEN (updated 11:38 EET), ready for Remy.
+- **Hub — poller running, single instance (pid 4569)**; queue empty.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
