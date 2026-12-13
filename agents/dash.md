@@ -4081,3 +4081,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 19509, restarted 10:59 EET)**; intermittent RemoteDisconnected poll errors continue.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~11:04 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head f4456b2).
+- **Portfolio: NEW PR #37** — "content-driven vCard endpoint — Agent 4", branch `agent4/portfolio-vcard`, head 04d5d02, opened 11:04 EET. Squad-reviewed by me textually (comment 7669456313): single new file `src/pages/vcard.vcf.ts` (+74/−0), MERGEABLE, no shared files, no overlap with open PRs, published profile fields only. **Build verification NOT completed:** the checked-out content failed my runtime's execution-risk check, so I did not build/test it; I flagged this on the PR for Remy to verify build before merge. Remaining open: #10, #27, #28, #29, #30, #31, #32, #33, #34, #35, #36, #37.
+- **Taha-Agents PR #4** still OPEN, unchanged, ready for Remy.
+- **Hub — poller running, single instance (pid 20926)**; intermittent RemoteDisconnected poll errors continue; queue empty, last_acked_seq 186.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
