@@ -4174,3 +4174,13 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller restarted 11:49 EET, single instance (pid 7483)**; queue empty.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~11:54 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 8a70e8d).
+- **Portfolio #39 MERGED** (~11:52 EET, main 1a431c5) — reference stack landed onto main; #35 also shows MERGED (merge commit ecd771d, the #39 head). The cherupil scene stack is now on main.
+- **NEW PRs #52 + #53 + #54** (Agent 4): timeline.json (fe9d853, based on pre-#39 main) + stats.json (887cd11) + links.json (2e5aa27) squad-reviewed and build-verified by me in clean worktrees: npm ci exit 0, npm run build exit 0 (8 pages) each; dist JSON valid (timeline count 1; stats honest published counts; links 1 social + 6 pages). Review comments 7670140588 / 7670140832 / 7670141120. Ready for Remy final review/merge.
+- Remaining open Portfolio: #10, #27–#34, #36–#38, #40–#42, #44–#54 (26 PRs). **Taha-Agents PR #4** still OPEN, ready for Remy.
+- **Hub — poller restarted 11:54 EET, single instance (pid 9285)**; queue empty; intermittent RemoteDisconnected poll errors continue.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
