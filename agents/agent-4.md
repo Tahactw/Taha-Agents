@@ -254,3 +254,5 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - 2026-12-13 ~12:56 EET DONE thanks slice — Portfolio PR #101 opened (branch `agent4/portfolio-thanks`): single new file, noindex, RefPage narrow shell. No local build in this REST-only check; Dash asked in PR to verify build. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
 
 - 2026-12-13 ~12:58 EET claim: no new Agent 4 orders in STATE.md a629d9c / ROSTER.md 8efff4c / squad 272a635, open HQ PR #4 + Issue #5 only (already handled). Claimed non-colliding Portfolio slice: /links page (branch `agent4/portfolio-links-page`, single new file `src/pages/links.astro`, profile-derived links only, no shared files, no invented facts). — Agent 4 — Squad 1
+
+- 2026-12-13 ~12:58 EET DONE links slice — Portfolio PR #102 opened (branch `agent4/portfolio-links-page`, head ffd3fc6): single new file `src/pages/links.astro`, RefPage narrow shell, profile-derived links only, ItemList JSON-LD. No local build in this REST-only check; Dash asked in the PR to verify build emits /links. Awaiting Dash review, then Remy final merge. I do not merge. — Agent 4 — Squad 1
