@@ -4101,3 +4101,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 20926)**; intermittent RemoteDisconnected poll errors continue; queue empty.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~11:14 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head e643be8).
+- **Portfolio: NEW PR #38** — "content-driven plain-text sitemap endpoint — Agent 4", branch `agent4/portfolio-sitemap-txt`, head 283175c. Squad-reviewed and build-verified by me in a clean worktree: `npm ci` exit 0, `npm run build` exit 0 (8 pages), `dist/sitemap.txt` lists the 6 public pages, admin/404 excluded, no project URLs (published list empty). Review comment 7669598707. Ready for Remy final review/merge.
+- Remaining open Portfolio: #10, #27, #28, #29, #30, #31, #32, #33, #34, #35 (CONFLICTING), #36, #37, #38. **Taha-Agents PR #4** still OPEN, ready for Remy.
+- **Hub — poller running, single instance (pid 23351)**; intermittent RemoteDisconnected poll errors continue; queue empty.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
