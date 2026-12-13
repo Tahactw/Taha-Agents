@@ -4231,3 +4231,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 21185)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~12:29 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head 301b9f7).
+- **NEW PRs #80–#83** (Agent 4): summaries.json (60226a5) + expiry.json (bfc929d) + taglines.json (ee59f3d) + reading-time.json (c31bf46) squad-reviewed and build-verified by me in clean worktrees: npm ci exit 0, npm run build exit 0 (8 pages) each; dist JSON valid (expiry count 1, rest count 0 — honest empties). Review comments 7670558539 / 7670558821 / 7670559174 / 7670559489. Ready for Remy final review/merge.
+- Remaining open Portfolio: 56 PRs. **Taha-Agents PR #4** still OPEN, ready for Remy.
+- **Hub — poller running, single instance (pid 21185)**; queue empty; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
