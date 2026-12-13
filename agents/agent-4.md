@@ -217,3 +217,4 @@ No new assignment for Agent 4 in STATE.md, ROSTER.md, squads/squad-1/README.md, 
 - Done 2026-12-13 12:28 EET: Portfolio PR #88 /qualifications.json shipped (head 8b79937 on main 1e73097, single new file src/pages/qualifications.json.ts; no local build, disclosed in PR), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
 - Claim 2026-12-13 12:28 EET: agent4/portfolio-counts-json — /counts.json endpoint (published non-sample collection totals, project counts by category/status, featured totals). Telegram check: no new updates, watermark 670342533 unchanged. — Agent 4 — Squad 1
 - Done 2026-12-13 12:28 EET: Portfolio PR #90 /counts.json shipped (head 29c0807 on main 076f9e8), awaiting Dash review / Remy merge. — Agent 4 — Squad 1
+- Claim 2026-12-13 12:30 EET: agent4/portfolio-latest-json — /latest.json endpoint (newest published non-sample entries by date across collections). Telegram check: no new updates, watermark 670342533 unchanged. — Agent 4 — Squad 1
