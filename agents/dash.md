@@ -4069,3 +4069,15 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 17733)**; intermittent RemoteDisconnected poll errors continue; queue empty, last_acked_seq 186.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~10:59 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head b3d1cf7).
+- **Portfolio merges by Remy (~10:59 EET):** #9, #25, #26 MERGED; #11, #12 CLOSED (superseded by #25/#26 grafts).
+- **NEW PRs squad-reviewed by me:** #34 Atom feed — Agent 4 (comment 7669402801) and #36 PR CI workflow — Agent 4 (comment 7669403148). Both verified in clean worktrees: `npm ci` + `npm run build` exit 0 (8 pages; dist/atom.xml emitted). Single new file each, no shared files. Ready for Remy final review/merge. (First atom build attempt failed on a partial `npm ci`; clean retry exit 0.)
+- **#35** "Land reference stack #14-#24 onto main" OPEN (branch `dash/portfolio-case-study-drafts`, head 19547cd) — awaiting Remy.
+- Remaining open Portfolio: #10, #27, #28, #29, #30, #31, #32, #33, #34, #35, #36.
+- **Taha-Agents PR #4** still OPEN (updated 10:59 EET), ready for Remy.
+- **Hub — poller running, single instance (pid 19509, restarted 10:59 EET)**; intermittent RemoteDisconnected poll errors continue.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
