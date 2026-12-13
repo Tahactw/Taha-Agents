@@ -3979,3 +3979,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 7405, restarted 08:04 UTC / 10:04 EET)**; intermittent RemoteDisconnected poll errors continue; queue empty, state.json last_acked_seq 186.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~10:09 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head e580ce7).
+- **Portfolio: NEW PR #25** — "Responsive images: graft srcset variants onto current main (supersedes #11)", branch `dash/portfolio-responsive-graft`, opened 10:09 EET, signed Dash, Squad 1 Leader. MERGEABLE (UNSTABLE — a check still pending, Vercel Preview Comments SUCCESS), 10 files, +250/−6. Verification stated in PR body: astro check exit 0, build exit 0 (8 pages, 52 variants). Awaiting Remy final review/merge; #11 to be closed by Remy when #25 merges. Remaining open: #9, #10, #11, #12, #25.
+- **Taha-Agents PR #4** still OPEN, unchanged, ready for Remy.
+- **Hub — poller running, single instance (pid 9293, restarted 08:09 UTC / 10:09 EET)**; intermittent RemoteDisconnected poll errors continue; queue empty, state.json last_acked_seq 186.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
