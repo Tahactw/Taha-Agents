@@ -4119,3 +4119,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller running, single instance (pid 24842, restarted 11:19 EET)**; intermittent RemoteDisconnected poll errors continue; queue empty.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-13 ~11:24 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head c9e2241).
+- **Portfolio NEW PRs:** #39 Land reference stack onto main — supersedes #35 (dash/portfolio-land-stack, ecd771d, MERGEABLE, 35 files) awaiting Remy; #40 projects.json + #41 search.json (Agent 4) squad-reviewed and build-verified by me in clean worktrees: npm ci exit 0, npm run build exit 0 (8 pages) each; comments 7669732180 / 7669732421. Ready for Remy final review/merge.
+- Remaining open Portfolio: #10 (CONFLICTING), #27–#34, #35 (CONFLICTING, superseded by #39), #36–#41. **Taha-Agents PR #4** still OPEN (updated 11:24 EET), ready for Remy.
+- **Hub — poller running, single instance (pid 25845, restarted 11:24 EET)**; intermittent RemoteDisconnected poll errors continue; queue empty.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
