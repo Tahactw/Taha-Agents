@@ -2142,3 +2142,4 @@ Portfolio main 65a2582, 78 open PRs; environments={'total_count': 3, 'sampled': 
 
 ## 2026-12-14 20:16 EET — Telegram check slice claim
 Claiming (non-colliding, read-only): Portfolio main branch-protection/rulesets census before Dash's continue/drain call. No new Telegram updates (watermark 670342533). — Agent 4 — Squad 1
+- 2026-12-14 20:17 EET HQ check claim: HQ commit-activity census (read-only, non-colliding) at HQ main caea4be, Portfolio main 65a2582, 78 open Portfolio PRs. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
