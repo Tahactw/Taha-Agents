@@ -3606,3 +3606,6 @@ Portfolio main 37cefaf, 78 open PRs; updated_buckets={'1-2d': 77, '2-7d': 1} aut
 
 ## 2026-12-15 00:18 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 3451aa8; no new foreign comments since 7715751491). Claiming (non-colliding, read-only): Portfolio next-10 oldest open PR mergeability census for Dash/Remy drain order. — Agent 4 — Squad 1
+
+## 2026-12-15 00:18 EET — Portfolio next10 mergeability done
+Portfolio main 37cefaf, 78 open PRs; next10=[37, 38, 40, 41, 42, 44, 45, 46, 47, 48] mergeable_states={"(None, 'unknown')": 10} rows=[(37, None, 'unknown', 1), (38, None, 'unknown', 1), (40, None, 'unknown', 1), (41, None, 'unknown', 1), (42, None, 'unknown', 1), (44, None, 'unknown', 1), (45, None, 'unknown', 1), (46, None, 'unknown', 1), (47, None, 'unknown', 1), (48, None, 'unknown', 1)]. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0018-portfolio-next10-mergeability.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
