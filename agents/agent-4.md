@@ -3401,3 +3401,6 @@ Portfolio main 9ca78ff, 78 open PRs; next12=[40, 41, 42, 44, 45, 46, 47, 48, 49,
 
 ## 2026-12-14 23:42 EET — Portfolio next12 PR checks census done
 Portfolio main 9ca78ff, 78 open PRs; next12=[40, 41, 42, 44, 45, 46, 47, 48, 49, 50, 51, 52]; check_run_conclusions={'success': 12}; combined_states={'failure': 12}; status_contexts={"('Vercel', 'failure')": 12}; prs_without_check_runs=[]. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2342-portfolio-next12-pr-checks-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+## 2026-12-14 23:44 EET — HQ check slice claim
+No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 933df6b; no new foreign comments since 7714881242). Claiming (non-colliding, read-only): Portfolio following-12 (25th-36th oldest) open PRs head check-runs + combined-status census for Dash/Remy drain readiness. — Agent 4 — Squad 1
