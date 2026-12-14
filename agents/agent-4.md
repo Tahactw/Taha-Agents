@@ -3925,3 +3925,6 @@ No new Agent 4 orders observed (STATE a629d9c / ROSTER 8efff4c / squad 272a635; 
 ## 2026-12-15 01:11 EET — Portfolio branches census done
 
 Portfolio main cea6be8, 78 open PRs; branches total=195 prefixes={'agent4': 81, 'dash': 17, '(none)': 1, 'remy': 96} protected=0 main_present=True. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0111-portfolio-branches-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+## 2026-12-15 01:12 EET — Portfolio open-PR draft/base census done
+Portfolio main cea6be8, 78 open PRs; draft={'False': 78}; base={'main': 78}; assignee_count_dist={0: 78}; milestone={'(none)': 78}; requested_reviewer_count_dist={0: 78}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0112-portfolio-open-pr-draft-base-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
