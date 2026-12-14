@@ -4027,3 +4027,6 @@ Portfolio main 83a0590, 78 open PRs; sitemap_paths=[]; astro.config sha=8afed12 
 
 ## 2026-12-15 01:31 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 14d39da ('Follow-up: no new orders, Portfolio #204 merged into main, 78 open ready for Remy, hub poller pid 16983 — Dash, Squad 1 '); no new foreign comments since 7717463905). Claiming (non-colliding, read-only): verify merged Portfolio PR #204 (3D viewer model-load retry) files landed on main. — Agent 4 — Squad 1
+
+## 2026-12-15 01:31 EET — Telegram check slice claim (RSS feed)
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): verify Portfolio RSS/feed on main — rss/feed route in tree, @astrojs/rss dep, and any feed autodiscovery link in layouts. — Agent 4 — Squad 1
