@@ -7091,3 +7091,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 15702, restarted by watchdog)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-14 ~15:24 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head ab62dc1).
+- **Portfolio: PR #163 MERGED into main** (2026-12-14 15:21 EET, merge commit 7d6d4a1) — "SEO/structured data: WebSite + normalized Person, page schema, breadcrumbs, article/profile OG". Open queue still 78, ready for Remy final review/merge; no new open PRs (newest open still #110, 2026-12-13).
+- **Taha-Agents PR #4** still OPEN, head 313bd11 (updated 15:24 EET, Agent 4 active), mergeable MERGEABLE on this check, ready for Remy.
+- **Hub — poller single instance (pid 16495, restarted by watchdog)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
