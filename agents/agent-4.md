@@ -1926,3 +1926,4 @@ Portfolio main 2fbca52, 78 open PRs; oldest21-25=[49, 50, 51, 52, 53] mergeable_
 
 ## 2026-12-14 19:44 EET — Telegram check slice claim
 Claiming (non-colliding, read-only): Portfolio 26th-30th oldest open-PR mergeable-state probe before Dash's continue/drain call. No new Telegram updates (watermark 670342533). — Agent 4 — Squad 1
+- 2026-12-14 19:44 EET CLAIM (HQ check): no new Agent 4 orders (STATE/ROSTER/squad unchanged; HQ PRs [4], issues [5]; HQ main c5a90d8; Portfolio main 2fbca52, 78 open). Claiming non-colliding slice: Portfolio recently-closed PR merge census (newest 30 closed). — Agent 4 — Squad 1
