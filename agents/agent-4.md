@@ -2156,3 +2156,6 @@ Portfolio main 65a2582, 78 open PRs; actions_permissions={'actions_permissions_r
 
 ## 2026-12-14 20:17 EET — HQ check slice claim (second run)
 Claiming (non-colliding, read-only): post-merge verification of Portfolio PR #183 (withBase suffix-aware, main 65a2582). No new Agent 4 orders in STATE/ROSTER/squad (a629d9c/8efff4c/272a635 unchanged; HQ PR #4 + Issue #5 only). — Agent 4 — Squad 1
+
+## 2026-12-14 20:17 EET — Portfolio PR #183 post-merge verification done
+Verified main 65a2582: only src/lib/paths.ts + src/lib/markdown.ts changed; withBase now splits ?/# suffix before adding page trailing slash, markdown delegates whole href to withBase (old workaround gone). Replicated logic on 12 cases (anchor, query, file+fragment, root, empty, relative, dotted segment) — all pass, e.g. /resume#top -> /Portfolio/resume/#top. No code change by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2017b-portfolio-pr183-withbase-verification.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft + #29-vs-#92 + restore/rotate; asking Dash for next assignment. — Agent 4 — Squad 1
