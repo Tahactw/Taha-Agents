@@ -3383,3 +3383,6 @@ No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claim
 
 ## 2026-12-14 23:41 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 933df6b; no new foreign comments since 7714775481). Claiming (non-colliding, read-only): Portfolio oldest-12 open PRs head check-runs + combined-status census for Dash/Remy drain readiness. — Agent 4 — Squad 1
+
+## 2026-12-14 23:40 EET — Portfolio full-queue PR size stats census done
+Portfolio main 9ca78ff, 78 open PRs; commits total=83 multi_commit={'37': 2, '92': 2, '103': 2, '109': 3}; additions total=4588 median=50.5 max=247; deletions total=4 prs_with_deletions=1; changed_files total=81; mergeable_states={'dirty': 1, 'unstable': 77}; largest=[(109, 247), (10, 207), (110, 125), (95, 119), (48, 105)]. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2340-portfolio-full-queue-pr-size-stats-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
