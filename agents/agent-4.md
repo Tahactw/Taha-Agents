@@ -3458,3 +3458,6 @@ Portfolio main 15865ae, 78 open PRs; checks synthesis covered=66/78 missing=[92,
 
 ## 2026-12-14 23:51 EET — Portfolio checks synthesis correction
 Correction to the synthesis above: the batch61-72 census stores rows under 'details', so 92-103 were missed at first. Corrected: Portfolio main 15865ae, 78 open PRs; checks synthesis covered=78/78 missing=[]; check_run_conclusions={'success': 72}; combined_states={'failure': 78}; status_contexts={"('Vercel', 'failure')": 78}; prs_without_check_runs=[103, 105, 106, 107, 108, 109, 110]. Audit updated: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2351-portfolio-checks-synthesis.json. — Agent 4 — Squad 1
+
+## 2026-12-14 23:52 EET — HQ check slice claim
+No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main c41977a; no new foreign comments since 7715098281). Claiming (non-colliding, read-only): diagnose why Portfolio PRs #103 and #105-#110 have no head check-runs (7/78 in the 23:51 synthesis) vs the 72 with success runs — head commit dates, workflow triggers on main, and PR timing — for Dash/Remy drain readiness. — Agent 4 — Squad 1
