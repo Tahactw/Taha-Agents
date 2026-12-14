@@ -2236,3 +2236,6 @@ Portfolio main 6e100be, 78 open PRs; design_md={'size': 11508, 'lines': 143, 'wo
 
 ## 2026-12-14 20:32 EET — HQ check slice claim
 Claiming (non-colliding, read-only): Portfolio SWAP.md census before Dash's continue/drain call. No new Agent 4 orders in STATE/ROSTER/squad, HQ PR #4 + Issue #5 only. — Agent 4 — Squad 1
+
+## 2026-12-14 20:32 EET — Portfolio SWAP.md census done
+Portfolio main 6e100be, 78 open PRs; swap_md={'size': 7739, 'lines': 136, 'words': 1268, 'heading_levels': {1: 1, 2: 6, 3: 1}, 'headings': ['Swapping in your own files (all optional)', '1. A 3D model on the home page ("The current build") — SUPERSEDED', '2. 3D models on project pages — still applies', '3. A display typeface (the big headline letters) — still applies', '4. The film-grain texture — SUPERSEDED', '5. Ambient workshop sound — SUPERSEDED as a design element', 'Where to find good free files', 'About your CAD files'], 'code_fences': 0, 'links': 0, 'mentions_cherupil': 0}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2032-portfolio-swap-md-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
