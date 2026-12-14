@@ -7208,3 +7208,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 6955, restarted by watchdog)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-14 ~16:34 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head ec78a7c).
+- **Portfolio: PR #168 MERGED into main** (2026-12-14 16:32 EET) — "#work anchor cohesion: instant cross-page landing, no native smooth swoop (Gemini audit)". Open queue still 78, ready for Remy final review/merge; newest open still #110 (2026-12-13).
+- **Taha-Agents PR #4** still OPEN, head 024379f (updated 16:34 EET, Agent 4 active), mergeable UNKNOWN on this check (GitHub recomputing), ready for Remy.
+- **Hub — poller single instance (pid 7748, restarted by watchdog)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
