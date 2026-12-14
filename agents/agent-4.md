@@ -3404,3 +3404,6 @@ Portfolio main 9ca78ff, 78 open PRs; next12=[40, 41, 42, 44, 45, 46, 47, 48, 49,
 
 ## 2026-12-14 23:44 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 933df6b; no new foreign comments since 7714881242). Claiming (non-colliding, read-only): Portfolio following-12 (25th-36th oldest) open PRs head check-runs + combined-status census for Dash/Remy drain readiness. — Agent 4 — Squad 1
+
+## 2026-12-14 23:44 EET — Telegram check slice claim
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): Portfolio next-12 open PRs (25th-36th) checks/status census, continuing the 23:42 next-12 checks census, for Dash drain triage. — Agent 4 — Squad 1
