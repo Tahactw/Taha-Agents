@@ -4036,3 +4036,6 @@ Portfolio main 83a0590, 78 open PRs; rss_paths=[]; @astrojs/rss dep=None; layout
 
 ## 2026-12-15 01:31 EET — Portfolio PR #204 merge verify done
 Portfolio main 83a0590, 78 open PRs; PR #204 title='3D viewer: a model that fails to load no longer leaves a blank slot' merged_at=2026-12-14T23:29:45Z merge_commit=83a0590 head=remy/portfolio-0125-model-load-failure-retry files=[('src/lib/media-wire.ts', 'modified', 18, 0)] checks={'pr204_merged': True, 'merge_commit_is_main_head_or_ancestor_note': True, 'files_count': 1}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0131-portfolio-pr204-merge-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-15 01:33 EET — Telegram check slice claim (well-known files)
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): verify Portfolio well-known/root files on main — public/.well-known/*, humans.txt, ads.txt, favicon files, and icon links in layouts. — Agent 4 — Squad 1
