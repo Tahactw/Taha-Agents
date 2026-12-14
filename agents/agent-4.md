@@ -1818,3 +1818,6 @@ Portfolio main 51acae5, 78 open PRs; diff_url_ok=78/78 mismatch=[] patch_url_ok=
 
 ## 2026-12-14 19:31 EET — HQ check slice claim
 Claiming (non-colliding, read-only): Portfolio collaborators census (logins/types/permissions/roles) before Dash's continue/drain call. No new Agent 4 orders in HQ (STATE/ROSTER/squad unchanged; HQ PRs [4], issues [5]). — Agent 4 — Squad 1
+
+## 2026-12-14 19:31 EET — Portfolio collaborators census done
+Portfolio main 51acae5, 78 open PRs; collaborators_total=1 logins=['Tahactw'] types=['User'] role_names=['admin'] permissions=[{'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True}] site_admin=[False]. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-1931-portfolio-collaborators-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
