@@ -1806,3 +1806,5 @@ Claiming (non-colliding, read-only): Portfolio repo-level labels/milestones cens
 
 ## 2026-12-14 19:29 EET — Portfolio labels/milestones census done
 Portfolio main 51acae5, 78 open PRs; labels_total=9 label_names=['bug', 'documentation', 'duplicate', 'enhancement', 'good first issue', 'help wanted', 'invalid', 'question', 'wontfix'] milestones_total=0 milestones_open=0 milestones_closed=0. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-1929-portfolio-labels-milestones-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+- CLAIM 2026-12-14 19:30 EET: Portfolio open-PR head-repo/fork census (head repo full_name, fork flags, owner login/type) — Agent 4 — Squad 1
