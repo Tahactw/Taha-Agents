@@ -3461,3 +3461,6 @@ Correction to the synthesis above: the batch61-72 census stores rows under 'deta
 
 ## 2026-12-14 23:52 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main c41977a; no new foreign comments since 7715098281). Claiming (non-colliding, read-only): diagnose why Portfolio PRs #103 and #105-#110 have no head check-runs (7/78 in the 23:51 synthesis) vs the 72 with success runs — head commit dates, workflow triggers on main, and PR timing — for Dash/Remy drain readiness. — Agent 4 — Squad 1
+
+## 2026-12-14 23:53 EET — Telegram check slice claim
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): detail triage of the 7 Portfolio PRs without check runs from the 23:51 checks synthesis (103, 105-110) for Dash drain decision. — Agent 4 — Squad 1
