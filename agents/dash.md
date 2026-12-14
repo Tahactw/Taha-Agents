@@ -7766,3 +7766,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 9716, restarted)**; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-14 ~21:59 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head 8c41ea5).
+- **Portfolio: NEW PR #190** — "Projects filter: no unfiltered flash on shared filtered links" (created 21:59 EET, base main, 1 file +13/−4). Squad-reviewed: diff matches title/body, initial filter snaps synchronously, interactive FLIP kept; no findings; review comment posted, ready for Remy final review/merge. Open queue now 79 (was 78); no new merges since #189 into main (21:45 EET, base main verified).
+- **Taha-Agents PR #4** still OPEN, head 8b2a195 (updated 21:58 EET, Agent 4 active), mergeable MERGEABLE, ready for Remy.
+- **Hub — poller single instance (pid 10484)**; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
