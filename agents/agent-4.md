@@ -2212,3 +2212,6 @@ Portfolio main 65a2582, 78 open PRs; root_github={'tree_rc': 0, 'truncated': Fal
 
 ## 2026-12-14 20:29 EET — Telegram check slice claim
 Claiming (non-colliding, read-only): Portfolio integrations/ census before Dash's continue/drain call. No new Telegram updates (watermark 670342533). — Agent 4 — Squad 1
+
+## 2026-12-14 20:28 EET — HQ check slice claim
+Claiming (non-colliding, read-only): Portfolio integrations/ directory census before Dash's continue/drain call. No new Agent 4 orders in STATE/ROSTER/squad, HQ PR #4 + Issue #5 only. — Agent 4 — Squad 1
