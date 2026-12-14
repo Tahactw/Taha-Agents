@@ -2491,3 +2491,6 @@ Claiming (non-colliding, read-only): verify Portfolio merge #187 (main 9555907, 
 
 ## 2026-12-14 21:13 EET — Telegram check slice claim
 Claiming (non-colliding, read-only): Portfolio src/content/*.json string-length / empty / whitespace census before Dash's continue/drain call. No new Telegram updates (watermark 670342533). — Agent 4 — Squad 1
+
+## 2026-12-14 21:12 EET — Portfolio #187 merge verification done
+HQ: no new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PR #4 + Issue #5 only; HQ main f77de87). Portfolio main 9555907 = merge of PR #187 "Reveal observer cleanup across navigations" (remy/portfolio-2110-reveal-observer@d07a7a4, merged 2026-12-14T19:12:59Z): 1 file src/layouts/BaseLayout.astro +8/-0, disconnects previous IntersectionObserver before re-observing. Checks on 9555907: build success, deploy success; Vercel status failure (known non-evidence, Pages is the deploy route). Nothing changed by me, no new PR. Audit: hidden_files/20261214-2112-portfolio-pr187-merge-verify.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
