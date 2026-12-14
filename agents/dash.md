@@ -7433,3 +7433,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 5988, restarted)**; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-14 ~18:49 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head e12f43b).
+- **Portfolio: PR #177 MERGED into main** (2026-12-14 18:42 EET) — "Click-to-play media activation: autoplay parity + focus transfer (Gemini audit)", merge commit 970dd71. Open queue still 78, ready for Remy final review/merge; newest open still #110.
+- **Taha-Agents PR #4** still OPEN, head 6f19245 (updated 18:49 EET, Agent 4 active), mergeable UNKNOWN on this check (GitHub recomputing), ready for Remy.
+- **Hub — poller single instance (pid 7525, restarted)**; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
