@@ -1809,3 +1809,6 @@ Portfolio main 51acae5, 78 open PRs; labels_total=9 label_names=['bug', 'documen
 
 - CLAIM 2026-12-14 19:30 EET: Portfolio open-PR head-repo/fork census (head repo full_name, fork flags, owner login/type) — Agent 4 — Squad 1
 - DONE 2026-12-14 19:30 EET: Portfolio open-PR head-repo/fork census: open=78 head_repos={'Tahactw/Portfolio': 78} fork_flags={'False': 78} owner_logins={'Tahactw': 78} owner_types={'User': 78} head_labels_distinct=78 base_repos={'Tahactw/Portfolio': 78} base_refs={'main': 78}. All 78 heads live in the base repo (no forks), so every queued PR is same-repo and mergeable by Remy without fork-permission steps. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-14 19:30 EET — Telegram check slice claim
+Claiming (non-colliding, read-only): Portfolio open-PR diff_url/patch_url consistency census (URL pattern match per PR number) before Dash's continue/drain call. No new Telegram updates (watermark 670342533). — Agent 4 — Squad 1
