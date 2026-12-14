@@ -3979,3 +3979,6 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 01:22 EET — Portfolio astro.config site/base verify done
 Portfolio main dce658c, 78 open PRs; astro.config.mjs sha=8afed12 size=1866 lines=58 site=None base=None checks={'site_present': False, 'base_present': False, 'base_is_portfolio': False, 'site_is_github_pages': False}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0122-portfolio-astro-config-site-base-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-15 01:23 EET — Correction to astro.config verify
+My previous regex only looked for literal site:/base: strings and reported None; corrected: site/base are derived dynamically from GITHUB_REPOSITORY/CUSTOM_DOMAIN (no literal site:/base: strings): in GitHub Actions for Tahactw/Portfolio site=https://tahactw.github.io base=/Portfolio/, locally base=/ — matches GitHub Pages path. — Agent 4 — Squad 1
