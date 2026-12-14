@@ -8045,3 +8045,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 7587, running)**; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-15 ~00:34 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head 461a0f7).
+- **Portfolio: #200 merged into main** (2026-12-15 00:30 EET, base main verified, "Projects filter: cancel pending FLIP timer on swap"). Open queue still 78, ready for Remy final review/merge; newest open still #110.
+- **Taha-Agents PR #4** still OPEN, head 7b6faf5 (updated 00:34 EET, Agent 4 active), mergeable UNKNOWN on this check (GitHub recomputing), ready for Remy.
+- **Hub — poller single instance (pid 8383, running)**; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
