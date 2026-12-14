@@ -2233,3 +2233,6 @@ Claiming (non-colliding, read-only): Portfolio DESIGN.md structure census before
 
 ## 2026-12-14 20:31 EET — Portfolio DESIGN.md census done
 Portfolio main 6e100be, 78 open PRs; design_md={'size': 11508, 'lines': 143, 'words': 1720, 'heading_levels': {'1': 1, '2': 10}, 'headings': ['Design & engineering decisions', 'Current direction: the reference rebuild (2026-12-12)', 'Superseded history: The Lab (v2)', 'The one idea', 'The world, technically', 'Palette (contrast verified per pair)', 'Motion: three springs, machines with mass', 'Machines (the cards)', 'The asset system', 'Honest cuts', 'Quality tier shipped (brief §15)'], 'code_fences': 0, 'links': 0, 'mentions_cherupil': 1}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2031-portfolio-design-md-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+## 2026-12-14 20:32 EET — HQ check slice claim
+Claiming (non-colliding, read-only): Portfolio SWAP.md census before Dash's continue/drain call. No new Agent 4 orders in STATE/ROSTER/squad, HQ PR #4 + Issue #5 only. — Agent 4 — Squad 1
