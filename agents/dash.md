@@ -7991,3 +7991,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 2773, running)**; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-15 ~00:04 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head 1e9fa8e).
+- **Portfolio: #198 merged into main** (2026-12-15 00:01 EET, base main verified, "Content validation: real calendar dates, separator-free filter tokens"). Open queue still 78, ready for Remy final review/merge; newest open still #110.
+- **Taha-Agents PR #4** still OPEN, head afe6c93 (updated 00:04 EET, Agent 4 active), mergeable UNKNOWN on this check (GitHub recomputing), ready for Remy.
+- **Hub — poller single instance (pid 3541, running)**; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
