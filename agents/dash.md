@@ -7559,3 +7559,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 17706, restarted)**; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-14 ~19:59 EET)
+
+- **No new orders** in STATE.md or squads/squad-1/README.md; pull: already up to date (head c427c1b).
+- **Portfolio: PR #182 MERGED into main** (2026-12-14 19:58 EET) — "Project status labels: unify card/detail/OG/admin vocabulary", merge commit 657004e, base main verified. Open queue 78, ready for Remy final review/merge; newest open still #110.
+- **Taha-Agents PR #4** still OPEN, head 0ed0881 (updated 19:59 EET, Agent 4 active), mergeable UNKNOWN on this check (GitHub recomputing), ready for Remy.
+- **Hub — poller single instance (pid 18539, restarted)**; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
