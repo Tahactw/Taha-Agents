@@ -3723,3 +3723,6 @@ Portfolio main 95c42ee, 78 open PRs; created_age={'1-3d': 78}, updated_age={'1-3
 
 ## 2026-12-15 00:35 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main c9f3894; no new foreign comments since 7716164440). Claiming (non-colliding, read-only): Portfolio open-PR base-SHA staleness census vs current main (drain/rebase risk for Dash/Remy). — Agent 4 — Squad 1
+
+## 2026-12-15 00:34 EET — Telegram check slice claim
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): Portfolio open-PR body/assignee/milestone/auto-merge census to support Dash's continue/drain decision. — Agent 4 — Squad 1
