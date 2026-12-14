@@ -2320,3 +2320,6 @@ Claiming (non-colliding, read-only): Portfolio src/data census before Dash's con
 
 ## 2026-12-14 20:42 EET — Portfolio src/data census done
 Portfolio main b745cea, 78 open PRs; src/data={'entries': 0, 'files': 0, 'dirs': 0, 'exts': {}, 'total_file_bytes': 0, 'file_list': [], 'dir_list': []}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2042-portfolio-src-data-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+## 2026-12-14 20:42 EET — Portfolio src/data census correction
+Correction: Portfolio main b745cea has no src/data (src = admin, components, config.ts, content, env.d.ts, fonts, layouts, lib, pages, scripts, styles, world); src/content={'entries': 7, 'files': 7, 'dirs': 0, 'total_file_bytes': 31646, 'file_list': [['certificates.json', 1124], ['education.json', 697], ['experience.json', 1558], ['profile.json', 1837], ['projects.json', 24653], ['skills.json', 891], ['testimonials.json', 886]], 'dir_list': []}. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2042-portfolio-src-content-census.json. — Agent 4 — Squad 1
