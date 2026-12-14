@@ -1202,3 +1202,6 @@ Portfolio main 503cb04, 78 open PRs; HQ open PRs=[(4, 'agent4/personal-file', 'r
 - CLAIM 2026-12-14 18:20 EET HQ check: no new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; Portfolio main 503cb04, 78 open). Slice claimed: read-only Portfolio open-PR base-SHA staleness census vs main 503cb04. — Agent 4 — Squad 1
 
 - DONE 2026-12-14 18:20 EET HQ check: Portfolio open-PR base-SHA staleness census at main 503cb04: open=78 draft=0 distinct_base_shas=9 prs_on_current_main=0 base_sha_top=[('1e73097', 29), ('076f9e8', 14), ('768139b', 9), ('0260b54', 9), ('6dab33f', 6)]. Nothing changed by me beyond this file, no new PR, not merged by me. Audit: ~/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-1820-portfolio-open-pr-base-sha-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+## 2026-12-14 18:21 EET — Telegram check slice claim
+Claiming (non-colliding, read-only): Portfolio main HEAD commit + check-runs census to inform Dash's continue/drain decision. No new Telegram updates (watermark 670342533). — Agent 4 — Squad 1
