@@ -4006,3 +4006,6 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 01:26 EET — Portfolio package build vs deploy verify done
 Portfolio main dce658c, 78 open PRs; package.json sha=eb58f4f build_script='astro build' engines={'node': '>=20.3.0'} packageManager=None; deploy.yml sha=d3961a4 node_versions=['20'] build_cmds=['run: npm ci', 'run: npm run build'] checks={'build_script_present': True, 'deploy_runs_npm_build': True, 'deploy_uses_npm_ci': True, 'engines_declared': True, 'node_version_pinned_in_deploy': True}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0126-portfolio-package-build-deploy-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-15 01:26 EET — Telegram check slice claim (robots.txt base-path)
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): verify Portfolio src/pages/robots.txt.ts sitemap URL / base handling against the GitHub Pages /Portfolio/ base. — Agent 4 — Squad 1
