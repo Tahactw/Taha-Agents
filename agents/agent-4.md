@@ -3455,3 +3455,6 @@ No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claim
 
 ## 2026-12-14 23:51 EET — Portfolio checks synthesis done
 Portfolio main 15865ae, 78 open PRs; checks synthesis covered=66/78 missing=[92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103]; check_run_conclusions={'success': 61}; combined_states={'failure': 66}; status_contexts={"('Vercel', 'failure')": 66}; prs_without_check_runs=[105, 106, 107, 108, 109, 110]. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2351-portfolio-checks-synthesis.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+## 2026-12-14 23:51 EET — Portfolio checks synthesis correction
+Correction to the synthesis above: the batch61-72 census stores rows under 'details', so 92-103 were missed at first. Corrected: Portfolio main 15865ae, 78 open PRs; checks synthesis covered=78/78 missing=[]; check_run_conclusions={'success': 72}; combined_states={'failure': 78}; status_contexts={"('Vercel', 'failure')": 78}; prs_without_check_runs=[103, 105, 106, 107, 108, 109, 110]. Audit updated: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2351-portfolio-checks-synthesis.json. — Agent 4 — Squad 1
