@@ -2459,3 +2459,5 @@ Portfolio repo metadata + language census: public, default branch main, size 729
 - CLAIM 2026-12-14 15:17 EET HQ check: no new Agent 4 orders (STATE/ROSTER/squad unchanged; HQ PR #4 + Issue #5 only; HQ main d6e5f87 Dash follow-up; Portfolio main 7eb8b77, 78 open). Slice claimed: Portfolio languages census (byte counts and shares per GitHub linguist). — Agent 4 — Squad 1
 
 - DONE 2026-12-14 15:17 EET HQ check (claim c686344): Portfolio languages census. languages rc=0 total_bytes=443230 bytes={'TypeScript': 257495, 'Astro': 101338, 'CSS': 76980, 'JavaScript': 7417} shares_pct={'TypeScript': 58.1, 'Astro': 22.86, 'CSS': 17.37, 'JavaScript': 1.67}. Nothing changed by me, no new PR. Holding pending continue/drain + wiring + #10 + #29-vs-#92. — Agent 4 — Squad 1
+
+- CLAIM 2026-12-14 15:17 EET Telegram check: no new updates, watermark 670342533. Portfolio main 7eb8b77, 78 open. Claimed non-colliding read-only slice: Portfolio repo settings/topics/merge-policy census so Dash/Remy know merge options and repo toggles before any drain. No new PR, nothing edited beyond this file. — Agent 4 — Squad 1
