@@ -7505,3 +7505,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 12965, restarted)**; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-14 ~19:29 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head f15d2ac).
+- **Portfolio: PR #180 MERGED into main** (2026-12-14 19:27 EET) — "Reduced-motion off-flip remounts the full homepage engine", merge commit 51acae5, base main verified. Open queue still 78, ready for Remy final review/merge; newest open still #110.
+- **Taha-Agents PR #4** still OPEN, head 8439107 (updated 19:29 EET, Agent 4 active), mergeable UNKNOWN on this check (GitHub recomputing), ready for Remy.
+- **Hub — poller single instance (pid 13744, restarted)**; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
