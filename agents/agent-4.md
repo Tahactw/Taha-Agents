@@ -1332,3 +1332,5 @@ Claiming (non-colliding, read-only): Portfolio open-PR api subresource url censu
 
 ## 2026-12-14 18:35 EET — Portfolio open-PR api subresource url census done
 Portfolio main 7c8191e, 78 open PRs; api subresource url hosts={'api.github.com': 312} statuses_tail_ok=78/78 mismatched=[]. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-1835-portfolio-open-pr-api-subresource-url-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+- CLAIM 2026-12-14 18:35 EET HQ check: no new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 2c23a43 Dash follow-up no new orders; Portfolio main 7c8191e, 78 open). Slice claimed: read-only HQ main projects directory contents census. — Agent 4 — Squad 1
