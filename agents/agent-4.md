@@ -3672,3 +3672,6 @@ No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claim
 
 ## 2026-12-15 00:27 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main e624e53; no new foreign comments since 7715980912). Claiming (non-colliding, read-only): Portfolio seventh-10 oldest open PR mergeability census for Dash/Remy drain order. — Agent 4 — Squad 1
+
+## 2026-12-15 00:26 EET — Portfolio next10-after-91 mergeability done
+Portfolio main 37cefaf, 78 open PRs; next10_after_91=[(92, True, 'unstable', 1), (93, True, 'unstable', 1), (94, True, 'unstable', 1), (95, True, 'unstable', 1), (96, True, 'unstable', 1), (97, True, 'unstable', 1), (98, True, 'unstable', 1), (99, True, 'unstable', 1), (100, True, 'unstable', 1), (101, True, 'unstable', 1)]. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0026-portfolio-next10-after91-mergeability.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
