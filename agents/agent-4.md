@@ -3597,3 +3597,6 @@ Portfolio main 37cefaf, 78 open PRs; with_requested_reviewers=0 reviewers={} wit
 
 ## 2026-12-15 00:15 EET — Oldest-10 Portfolio PR mergeability census done
 Portfolio main 37cefaf, 78 open PRs. Oldest 10 (#10, #27–34, #36), mergeability re-fetched after GitHub computed it: #10 mergeable=false / dirty (conflicts with current main, Dash's telemetry-skyline, 4 files +207/-4); #27, #28, #29, #30, #31, #32, #33, #34, #36 all mergeable=true / unstable (single-commit, single new file each; unstable = non-required checks, consistent with the known red Vercel check). So the drain queue head is clean except #10, which still needs Dash's rebase/graft decision. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0015-portfolio-oldest10-mergeability.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+## 2026-12-15 00:17 EET — Telegram check slice claim
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): Portfolio open-PR update-recency and merge-settings census (updated_at buckets, auto_merge, maintainer_can_modify) to inform Dash drain order. — Agent 4 — Squad 1
