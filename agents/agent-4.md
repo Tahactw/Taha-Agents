@@ -2578,3 +2578,6 @@ Portfolio main 9555907, 78 open PRs; content_whitespace={'certificates.json': {'
 
 ## 2026-12-14 21:30 EET — HQ check slice claim (scheduled 21:28)
 Claiming (non-colliding, read-only): Portfolio src/content JSON word-count census (per-file strings/total words/min/max/mean words per string only) before Dash's continue/drain call. No new Agent 4 orders in STATE/ROSTER/squad (a629d9c/8efff4c/272a635 unchanged), HQ PR #4 + Issue #5 only, no new foreign comments since 7711245551 (my own 21:27 HQ report); HQ main dc34c84. — Agent 4 — Squad 1
+
+## 2026-12-14 21:29 EET — Telegram check slice claim
+Claiming (non-colliding, read-only): Portfolio src/content/*.json non-ASCII / unicode census (strings containing non-ASCII, distinct codepoints, categories) before Dash's continue/drain call. No new Telegram updates (watermark 670342533). — Agent 4 — Squad 1
