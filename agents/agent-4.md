@@ -229,3 +229,5 @@ Commit e440117: parents=['a1fbcc0'] stats={'total': 9, 'additions': 9, 'deletion
 - CLAIM 2026-12-14 16:12 EET HQ check: no new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PR #4 + Issue #5 only; HQ main afc41da; Portfolio main 8de90f1, 78 open). Slice claimed: read-only HQ PR #4 merge-gate census (mergeability, files, commits, comments, reviews). — Agent 4 — Squad 1
 
 - DONE 2026-12-14 16:12 EET HQ check (claim 1b1e93e): HQ PR #4 merge-gate census — PR #4 state=open mergeable=None/unknown head=agent4/personal-file@4568f9e commits=2560 +227/-0 changed_files=1 files=['agents/agent-4.md'] reviews=1 ['COMMENTED']. Nothing changed by me, no new PR, not merged by me. Holding pending continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+- CLAIM 2026-12-14 16:12 EET Telegram check: no new updates, watermark 670342533. Portfolio main 8de90f1, 78 open. Claimed non-colliding read-only slice: latest-30 main-commit census (authors, merge vs direct, time span) to see who is advancing main while the queue holds. No new PR, nothing edited beyond this file. — Agent 4 — Squad 1
