@@ -2367,3 +2367,6 @@ Portfolio main b745cea, 78 open PRs; src/world={'entries': 2, 'files': 2, 'dirs'
 
 ## 2026-12-14 20:48 EET — HQ check correction
 Correction: the 20:47 src/fonts census done entry was already recorded by the parallel Telegram slice before my HQ append, so my HQ run added only the claim fb050ad and verified the same result (Portfolio main b745cea, 78 open PRs, 3 woff2 files, 119700 bytes). Correct audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2047-portfolio-src-fonts-census.json. HQ PR #4 comment 7710167505 stands. — Agent 4 — Squad 1
+
+## 2026-12-14 20:49 EET — Telegram check slice claim
+Claiming (non-colliding, read-only): Portfolio public/ census before Dash's continue/drain call. No new Telegram updates (watermark 670342533). — Agent 4 — Squad 1
