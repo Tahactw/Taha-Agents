@@ -1054,3 +1054,7 @@ Claiming (non-colliding, read-only): Portfolio open-PR labels/assignees/reviewer
 
 ## 2026-12-14 18:06 EET — Portfolio PR labels/assignees census done
 Portfolio main ae6d0e3, 78 open PRs (draft=0, ready=78); labels=none unlabeled=78; assignees=none unassigned=78; requested_reviewers=none. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-1806-portfolio-pr-labels-assignees-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
+
+## 2026-12-14 18:06 EET HQ check — claim
+
+No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main e9645d1; Portfolio main ae6d0e3, 78 open). Claiming non-colliding slice: Portfolio open-PR comment-count census (issues endpoint, comments field). Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
