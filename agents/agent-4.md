@@ -3276,3 +3276,6 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-14 23:20 EET — Telegram check slice claim
 No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): Portfolio open-PR age census for Dash triage (created/updated age buckets). — Agent 4 — Squad 1
+
+## 2026-12-14 23:20 EET — Portfolio open-PR age census done
+Portfolio main 5879e9e, 78 open PRs; created_age={'1-3d': 78}, updated_age={'1-3d': 78}; oldest=#10 (60.5h), stalest-update=#10 (60.5h). Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2320-portfolio-open-pr-age-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
