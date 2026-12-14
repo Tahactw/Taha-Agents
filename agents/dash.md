@@ -7235,3 +7235,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 9288, restarted by watchdog)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-14 ~16:49 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head 5584dc6).
+- **Portfolio: PR #169 MERGED into main** (2026-12-14 16:45 EET) — "Mono typography: unify all mono stacks on --f-mono / IBM Plex Mono (Gemini audit)". Open queue still 78, ready for Remy final review/merge; newest open still #110 (2026-12-13).
+- **Taha-Agents PR #4** still OPEN, head 49f3c4d (updated 16:48 EET, Agent 4 active), mergeable UNKNOWN on this check (GitHub recomputing), ready for Remy.
+- **Hub — poller single instance (pid 10046, restarted by watchdog)**; intermittent RemoteDisconnected poll errors continue; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
