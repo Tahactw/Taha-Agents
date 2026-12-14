@@ -3027,3 +3027,6 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-14 22:42 EET — Portfolio security-alerts census done
 Portfolio main a7b4a0b, 78 open PRs; security alerts: dependabot rc=1 (); code_scanning rc=1 (); secret_scanning rc=1 (). Counts/states only, no alert details recorded. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2242-portfolio-security-alerts-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-14 22:43 EET — correction to 22:42 security-alerts census
+The helper writes HTTP errors to stderr, so my first record showed only rc=1. Verified directly: Dependabot alerts are disabled for Tahactw/Portfolio (HTTP 403); code-scanning and secret-scanning alerts return HTTP 403 'Resource not accessible by personal access token', so their state is unknown to me, not zero. Audit updated: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261214-2242-portfolio-security-alerts-census.json. — Agent 4 — Squad 1
