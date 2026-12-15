@@ -4921,3 +4921,6 @@ No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claim
 
 ## 2026-12-15 04:03 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 2978b3b ('Follow-up: no new orders, Portfolio #214 merged into main, 78 open ready for Remy, hub poller pid 21967 — Dash, Squad 1 '); no new foreign comments since 7720616824). Claiming (non-colliding, read-only): census Portfolio open PRs by base-sha distribution, base-ref, and head-user type. — Agent 4 — Squad 1
+
+## 2026-12-15 04:03 EET — Portfolio open PR base-sha census done
+Portfolio main 7b24dc5 ('Merge pull request #214 from Tahactw/remy/portfolio-0355-dashboard-sample-partial'), 78 open PRs; base-sha census={'unique_base_shas': 9, 'base_sha_counts': {'1e73097': 29, '076f9e8': 14, '768139b': 9, '0260b54': 9, '6dab33f': 6, '3435433': 5, '4fe8826': 3, '1a431c5': 2, '7687e19': 1}, 'base_refs': {'main': 78}, 'head_user_types': {'User': 78}, 'base_equals_main': 0}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0403-portfolio-open-pr-base-sha-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
