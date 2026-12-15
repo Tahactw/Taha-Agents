@@ -4311,3 +4311,6 @@ Portfolio main 3bac478, 78 open PRs; title_len={'min': 45, 'max': 80, 'median': 
 
 ## 2026-12-15 02:24 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 370a598 ('Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #207, hub poller pid 6245 — Dash, Squad 1 Leade'); no new foreign comments since 7718606207). Claiming (non-colliding, read-only): Portfolio main last-20-commits census (merge vs direct, authors, PR numbers). — Agent 4 — Squad 1
+
+## 2026-12-15 02:23 EET — Telegram check slice claim (open-PR created/updated timing census)
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): census of Portfolio open PR creation hour (EET) and created-to-updated delta for Dash/Remy review queue. — Agent 4 — Squad 1
