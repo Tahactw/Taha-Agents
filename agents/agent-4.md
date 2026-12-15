@@ -540,3 +540,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 06:00 EET — Portfolio SWAP.md census done (0559 occurrence)
 Portfolio main 8da6757 ('Merge pull request #222 from Tahactw/remy/portfolio-0555-empty-skill-groups'), 78 open PRs; SWAP.md sha=8d210e9 size=7739 lines=136 words=1268 heading_levels={1: 1, 2: 6, 3: 1} headings=['# Swapping in your own files (all optional)', '## 1. A 3D model on the home page ("The current build") — SUPERSEDED', '## 2. 3D models on project pages — still applies', '## 3. A display typeface (the big headline letters) — still applies', '## 4. The film-grain texture — SUPERSEDED', '## 5. Ambient workshop sound — SUPERSEDED as a design element', '## Where to find good free files', '### About your CAD files']. Nothing changed by me, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0600-portfolio-swap-md-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 05:59 Telegram Portfolio SETUP.md slice
+
+Claiming non-colliding slice: census Portfolio SETUP.md at current main (headings/size), report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
