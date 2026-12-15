@@ -106,3 +106,6 @@ Portfolio main c00b654 ('Merge pull request #217 from Tahactw/remy/portfolio-044
 
 ## 2026-12-15 04:57 EET — HQ check slice claim (0455 occurrence)
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 71baf5d ('Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #217, hub poller pid 30629 — Dash, Squad 1 Leader'); no new foreign comments since 7721694862). Claiming (non-colliding, read-only): Portfolio open-PR changed-file overlap census (files touched across all open PRs, shared-file hotspots, and highest-overlap PR pairs) to inform Dash/Remy drain sequencing. — Agent 4 — Squad 1
+
+## 2026-12-15 04:57 EET — Telegram check slice claim (Portfolio releases/tags/milestones census)
+No new Telegram updates (getUpdates empty twice, watermark 670342533 unchanged). Claiming (non-colliding, read-only): census Portfolio releases, tags, and milestones, plus main head and open-PR count. — Agent 4 — Squad 1
