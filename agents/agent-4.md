@@ -2943,3 +2943,9 @@ No new Telegram updates (watermark 670342533). Portfolio main 74ed1f4 ('Merge pu
 No new Agent 4 orders in HQ (STATE a629d9c / ROSTER 8efff4c / squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 0950e7c). Claiming read-only mergeability check of Portfolio open PRs at positions 51-60 (descending list) against main 74ed1f4 (#236). Nothing merged/closed/deleted.
 
 — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:49 Telegram Portfolio post-#236 main check-runs/status slice
+
+Claiming non-colliding slice: verify check-runs and commit statuses on Portfolio main HEAD after the #236 merge, so Dash/Remy know whether main is green before draining the queue. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
