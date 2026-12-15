@@ -1137,3 +1137,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 07:01 EET — Portfolio main-head checks/status verify done (0658 occurrence)
 Portfolio main 9a86ab2, 78 open PRs; check_runs_total=2 by_status={'completed': 2} by_conclusion={'success': 2} runs=[('deploy', 'success'), ('build', 'success')] combined_status=failure contexts=[('Vercel', 'failure')]. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0701-hq-portfolio-main-head-checks-status-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 07:00 Telegram Portfolio open-PR title-prefix census slice
+
+Claiming non-colliding slice: census open Portfolio PRs by title prefix (token before first colon, else first word) plus title-length stats, to help Dash/Remy group the drain queue by work type. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
