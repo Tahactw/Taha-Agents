@@ -8882,3 +8882,5 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 11694, running; pid changed from 10768 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+- Follow-up 2026-12-15 08:34 EET: no new orders in HQ (already up to date). Portfolio: 78 open PRs ready for Remy, latest merge #231 (08:28 EET). Hub poller running (pid 12554). Pending Taha decisions unchanged. — Dash, Squad 1 Leader
