@@ -2701,3 +2701,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 ## Done — 2026-12-15 09:24 EET HQ check (0922 occurrence) — Portfolio open-PR base-SHA staleness
 
 No new Agent 4 orders (HQ main 571c886, Dash: no new orders, 78 open ready for Remy, latest merge #234). Portfolio main d7f13e2 ('Merge pull request #234 from Tahactw/remy/portfolio-0910-video-placeholder-mobile'), 78 open PRs; distinct base SHAs=9 {'1e73097': 29, '076f9e8': 14, '768139b': 9, '0260b54': 9, '6dab33f': 6, '3435433': 5, '4fe8826': 3, '1a431c5': 2, '7687e19': 1}; based on current main=0 []; on older base=78. Read-only; nothing changed, merged, closed, or deleted. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0924-hq-portfolio-open-pr-base-sha-staleness.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:24 Telegram Portfolio open-PR update-age census slice
+
+Claiming non-colliding slice: bucket the open Portfolio PRs by days since last update and list the most recently updated ones, to help Dash/Remy decide continue-vs-drain, and check for any new main merge past d7f13e2, while the open-PR queue waits on Remy. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
