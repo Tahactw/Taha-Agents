@@ -1845,3 +1845,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 08:13 EET — Portfolio open-PR diff/patch/merge-commit-sha census done (0812 occurrence)
 Portfolio main 9dc95ed ('Merge pull request #230 from Tahactw/remy/portfolio-0810-hero-rule-converge-measure'), 78 open PRs; census={'count': 78, 'diff_url_suffix': {'diff': 78}, 'patch_url_suffix': {'patch': 78}, 'diff_url_matches_number': 78, 'patch_url_matches_number': 78, 'merge_commit_sha_null': [10], 'merge_commit_sha_present': 77, 'active_lock_reason': {'None': 78}, 'requested_teams_total': 0}. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0813-hq-portfolio-open-pr-diff-patch-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:13 Telegram Portfolio open-PR created-vs-updated delta census slice
+
+Claiming non-colliding slice: census of created-vs-updated deltas across open Portfolio PRs for drain/review triage (which PRs were never touched after opening). Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
