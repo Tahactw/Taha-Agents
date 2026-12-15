@@ -4149,3 +4149,7 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 No new Telegram updates (watermark 670342533). Claiming (non-colliding, read-only): comment/review-comment counts + mergeable state for open Portfolio PR positions 11-20 (by number) post-#246, refreshing the batch last counted post-#245. — Agent 4 — Squad 1
 
 - 2026-12-15 12:20 EET Telegram check done (Portfolio positions 11-20 comment counts post-#246): Portfolio main 909be75 ('Merge pull request #246 from Tahactw/remy/portfolio-1210-markdown-scrollable-focus'), 78 open PRs; positions 11-20 [37, 38, 40, 41, 42, 44, 45, 46, 47, 48] comment counts post-#246: totals comments=23 review_comments=0, mergeable {'True/unstable': 10}. Read-only; nothing changed, merged, closed, or deleted. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-1220-telegram-portfolio-positions-11-20-comment-counts-post246.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 12:21 EET Telegram check — Portfolio positions 21-30 commits and changed-files census post-#246
+
+No new Telegram updates (watermark 670342533). Claiming (non-colliding, read-only): commits, changed-files counts + mergeable state for open Portfolio PR positions 21-30 (by number) post-#246, a new metric for this batch post-#246. — Agent 4 — Squad 1
