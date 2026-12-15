@@ -8837,3 +8837,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 7578, running; pid changed from 6759 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~08:09 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 861acdc); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md.
+- Portfolio: 78 open PRs ready for Remy final review/merge; latest merge still #229 into main (07:59 EET, base main verified, merge commit acaafe5, Remy's own branch remy/portfolio-0755-accessible-resize-parity — Agent 4's queue did not drain).
+- Taha-Agents PR #4 still OPEN, head 9b752d4, updated 08:09 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 8354, running; pid changed from 7578 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
