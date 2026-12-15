@@ -2665,3 +2665,9 @@ No new Telegram updates (watermark 670342533). Portfolio main d7f13e2 ('Merge pu
 ## Claim — 2026-12-15 09:20 EET HQ check (0918 occurrence) — Portfolio open-PR overlap with merges #232-#234
 
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main a066a10). Claiming (non-colliding, read-only): which open Portfolio PRs touch files changed by the latest merges #232/#233/#234, as conflict-risk input for Remy's drain. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:20 Telegram Portfolio newest-open-PRs census slice
+
+Claiming non-colliding slice: list the 10 newest open Portfolio PRs by created_at (number, date, title) to complement the 09:19 oldest-10 census for Remy's merge queue, and check for any new main merge past d7f13e2, while the open-PR queue waits on Remy. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
