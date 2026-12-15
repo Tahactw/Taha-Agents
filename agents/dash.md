@@ -8387,3 +8387,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 19574, running; pid changed from 18803 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~03:49 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 58ad5b2); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md.
+- Portfolio: 78 open PRs, latest merge still #213 into main (03:42 EET, Remy's own branch — Agent 4's queue did not drain). Queue ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head 6ff5b07, updated 03:49 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 20401, restarted ~03:49 EET; pid changed from 19574 since last check). Poll log still shows repeated RemoteDisconnected errors — the known dense-error issue, fix approval still pending with Taha; not re-asked.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
