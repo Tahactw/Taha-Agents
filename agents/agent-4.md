@@ -1911,3 +1911,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 08:18 EET — Portfolio open-PR author-association/draft/locked census done (0817 occurrence)
 Portfolio main 9dc95ed ('Merge pull request #230 from Tahactw/remy/portfolio-0810-hero-rule-converge-measure'), 78 open PRs; census={'count': 78, 'author_association': {'OWNER': 78}, 'draft': {'False': 78}, 'state': {'open': 78}, 'locked': {'False': 78}, 'active_lock_reason': {'None': 78}, 'draft_numbers': [], 'locked_numbers': []}. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0818-hq-portfolio-open-pr-association-draft-locked-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:18 Telegram Portfolio open-PR url-field census slice
+
+Claiming non-colliding slice: census of url/html_url/issue_url/commits_url/review_comments_url/statuses_url suffix consistency across open Portfolio PRs for drain/review triage. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
