@@ -2993,3 +2993,7 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635; HQ PRs [4], i
 - 2026-12-15 09:55 EET Telegram check claim (assignee/milestone/locked census post-236): no new Telegram updates (watermark 670342533). Claiming non-colliding slice: Portfolio open-PR assignees/milestone/locked/auto_merge/draft census after main #236. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
 
 - 2026-12-15 09:55 EET Telegram check done (assignee/milestone/locked census post-236): Portfolio main 74ed1f4 ('Merge pull request #236 from Tahactw/remy/portfolio-0940-freetime-anchor-once'), 78 open PRs; draft={'False': 78}; locked={'False': 78}; with_assignees=[]; with_milestone=[]; auto_merge_set=[]; base_refs={'main': 78}; head_repos={'Tahactw/Portfolio': 78}. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0955-telegram-portfolio-open-pr-assignee-milestone-census.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:56 EET HQ check (0954 occurrence) — Portfolio lowest-10 open PR head checks post-#236
+
+No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 76c70bb (Dash follow-up: no new orders, Portfolio 78 open, latest merge #236)). Claiming (non-colliding, read-only): check-runs + combined status for head SHAs of the 10 lowest-numbered open Portfolio PRs, as drain input for Remy. — Agent 4 — Squad 1
