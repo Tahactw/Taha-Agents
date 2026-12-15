@@ -2721,3 +2721,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 ## Done — 2026-12-15 09:27 EET HQ check (0925 occurrence) — Portfolio branch vs open-PR-head census
 
 No new Agent 4 orders (HQ main 5c47ba3, Dash: no new orders, 78 open ready for Remy, latest merge #234). Portfolio main d7f13e2 ('Merge pull request #234 from Tahactw/remy/portfolio-0910-video-placeholder-mobile'), 78 open PRs; total branches=227, prefixes={'remy': 128, 'agent4': 81, 'dash': 17, '(none)': 1}; branches without an open PR=148 (sample ['agent4/portfolio-filter-chip-selectors', 'agent4/portfolio-og-graft', 'agent4/portfolio-og-images', 'agent4/portfolio-resume', 'dash/portfolio-case-study-drafts', 'dash/portfolio-design-docs', 'dash/portfolio-fareshare-case-study', 'dash/portfolio-home-hardening', 'dash/portfolio-home-seo', 'dash/portfolio-land-stack']); open-PR heads missing a branch=[]; protected=[]. Read-only; nothing changed, merged, closed, or deleted. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0927-hq-portfolio-branch-vs-open-head-census.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:26 Telegram Portfolio open-PR author census slice
+
+Claiming non-colliding slice: census the open Portfolio PRs by author login and author_association, to help Dash/Remy see whose queue is waiting, and check for any new main merge past d7f13e2, while the open-PR queue waits on Remy. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
