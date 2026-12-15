@@ -4239,3 +4239,6 @@ Portfolio main 43b283a, 78 open PRs; branches=199 prefixes={'agent4': 81, 'dash'
 
 ## 2026-12-15 02:11 EET — Telegram check slice claim (main head checks census)
 No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): census combined status + check-runs on Portfolio main head to confirm post-#206 main health for Dash/Remy. — Agent 4 — Squad 1
+
+## 2026-12-15 02:11 EET — Portfolio main head checks census done
+Portfolio main 43b283a, 78 open PRs; combined_status=failure statuses=1 check_runs=2 conclusions={'success': 2} apps={'github-actions': 2} detail=[('deploy', 'completed', 'success'), ('build', 'completed', 'success')]. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0211-portfolio-main-head-checks-census.json. Holding pending Dash continue/drain + wiring approval + #10 rebase/graft decision + #29-vs-#92 + restore/rotate decision. — Agent 4 — Squad 1
