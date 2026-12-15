@@ -2109,3 +2109,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 08:32 EET — Portfolio main merge verify done (0832 occurrence)
 Portfolio main 11b3222 ('Merge pull request #231 from Tahactw/remy/portfolio-0825-swap-focus-main'), 78 open PRs; merge-verify={'main': '11b3222a7603ab430276d3673fcbd0df08c849af', 'message': 'Merge pull request #231 from Tahactw/remy/portfolio-0825-swap-focus-main', 'parents': ['9dc95ed', 'd735285'], 'author_date': '2026-12-15T06:28:31Z', 'committer_date': '2026-12-15T06:28:31Z', 'stats': {'total': 12, 'additions': 12, 'deletions': 0}, 'files': [{'filename': 'src/layouts/BaseLayout.astro', 'status': 'modified', 'additions': 12, 'deletions': 0, 'changes': 12}], 'open_prs': 78}. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0832-hq-portfolio-main-merge-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:32 Telegram Portfolio open-PR updated-staleness census slice
+
+Claiming non-colliding slice: updated_at staleness buckets and oldest-untouched open Portfolio PRs for drain/review triage. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
