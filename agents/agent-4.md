@@ -1062,3 +1062,6 @@ No new Telegram updates (watermark 670342533). Portfolio main 7200900 ('Merge pu
 
 ## 2026-12-15 06:51 EET — HQ check slice claim (0650 occurrence)
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 09aead8; no new foreign comments since 7723933318). Claiming (non-colliding, read-only): Portfolio open-PR created/updated age census (oldest/newest, age buckets, stale-since-update) for Dash/Remy drain planning. — Agent 4 — Squad 1
+
+## 2026-12-15 06:51 EET — Portfolio open-PR age census done (0650 occurrence)
+Portfolio main 7200900, 78 open PRs; age buckets {'1-2d':77,'2-3d':1}, since-update same, median age/since-update 1.77d; oldest #10 (created 2026-12-12T08:52:04Z, 2.83d, also least-recently updated), newest created #110 (2026-12-13T11:16:23Z), most-recently updated #49 (2026-12-13T12:55:22Z, 1.66d ago). Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0651-hq-portfolio-open-pr-age-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
