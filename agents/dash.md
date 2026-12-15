@@ -8378,3 +8378,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 18803, running; pid changed from 17998 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~03:44 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 671d2cb); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md.
+- Portfolio: #213 merged into main (2026-12-15 03:42 EET, base main verified, merge commit 879f663, "Media picker: stop leaking preview blob URLs", branch remy/portfolio-0340-mediapicker-object-url — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78 (newest #110), ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head eac12e9, updated 03:44 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 19574, running; pid changed from 18803 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
