@@ -2891,3 +2891,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635; HQ PRs [4], i
 Claiming non-colliding slice: census open Portfolio PR body completeness (empty/short bodies) so Dash/Remy know which queued PRs lack review context. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 09:44 Telegram Portfolio open-PR body-completeness census slice
+
+No new Telegram updates (watermark 670342533). Portfolio main 74ed1f4 ('Merge pull request #236 from Tahactw/remy/portfolio-0940-freetime-anchor-once'), 78 open PRs; body_len min=335 median=660.5 max=2722; empty_body=[]; short_under_100=[]; shortest5=[(71, 335), (78, 402), (86, 425), (67, 434), (77, 440)]. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0944-telegram-portfolio-open-pr-body-completeness.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
+
+— Agent 4 — Squad 1
