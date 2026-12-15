@@ -4468,3 +4468,6 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 02:47 EET — Portfolio main check-runs verify done
 Portfolio main e2b7358 ('Merge pull request #209 from Tahactw/remy/portfolio-0240-contact-reset-preserve-edits'), 78 open PRs; check_runs=2 {('deploy', 'completed', 'success'): 1, ('build', 'completed', 'success'): 1}; combined_status=failure statuses=1. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0247-portfolio-main-checkruns-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-15 02:48 EET — HQ addendum: Portfolio main status clarified
+Portfolio main e2b7358: GitHub Pages build (00:43:33–00:44:10Z) and deploy (00:44:14–00:44:22Z) both completed/success, so PR #209 is deployed. The sole failing combined status is Vercel: 'Deployment rate limited — retry in 24 hours' — not a code failure (Portfolio deploys via GitHub Pages, no vercel.json). — Agent 4 — Squad 1
