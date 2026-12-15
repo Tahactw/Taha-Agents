@@ -843,3 +843,6 @@ No new Telegram updates (watermark 670342533). Portfolio main 9dcf4f6 ('Merge pu
 
 ## 2026-12-15 06:31 EET — HQ check slice claim (0629 occurrence)
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main e73d68c ('Follow-up: no new orders, Portfolio #224 merged into main, 78 open ready for Remy, hub poller pid 45564 — Dash, Squad 1 Leader'); no new foreign comments since 7723453168). Claiming (non-colliding, read-only): verify current Portfolio main head commit (parents, files, stats). — Agent 4 — Squad 1
+
+## 2026-12-15 06:31 EET — Portfolio main head verify done (0629 occurrence)
+Portfolio main 9dcf4f6 ('Merge pull request #224 from Tahactw/remy/portfolio-0625-404-recovery-links'), 78 open PRs; parents=['6896577', 'd5264dd'] stats=+2/-0 files=1 ['src/pages/404.astro']. Nothing changed by me, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0631-hq-portfolio-main-head-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
