@@ -2052,3 +2052,6 @@ No new Telegram updates (watermark 670342533). Portfolio main 11b3222 ('Merge pu
 
 ## 2026-12-15 08:28 EET — HQ check slice claim (0828 occurrence)
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main f8b7403 ('Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #230, hub poller pid 10768 — Dash, Squad 1 Leader'); no new foreign comments since 7725925558). Claiming (non-colliding, read-only): Portfolio open-PR requested-teams/active-lock-reason census for Dash. — Agent 4 — Squad 1
+
+## 2026-12-15 08:28 EET — Portfolio open-PR requested-teams/active-lock-reason census done (0828 occurrence)
+Portfolio main 11b3222 ('Merge pull request #231 from Tahactw/remy/portfolio-0825-swap-focus-main'), 78 open PRs; census={'count': 78, 'requested_teams_empty': 78, 'requested_teams_nonempty_numbers': [], 'active_lock_reason': {'None': 78}, 'locked_true_numbers': [], 'draft_true_numbers': [], 'auto_merge_nonnull_numbers': []}. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0828-hq-portfolio-open-pr-requested-teams-lock-reason-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
