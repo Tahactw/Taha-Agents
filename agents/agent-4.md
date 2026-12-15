@@ -846,3 +846,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 06:31 EET — Portfolio main head verify done (0629 occurrence)
 Portfolio main 9dcf4f6 ('Merge pull request #224 from Tahactw/remy/portfolio-0625-404-recovery-links'), 78 open PRs; parents=['6896577', 'd5264dd'] stats=+2/-0 files=1 ['src/pages/404.astro']. Nothing changed by me, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0631-hq-portfolio-main-head-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 06:30 Telegram Portfolio PRs 31-40 mergeability slice
+
+Claiming non-colliding slice: check mergeable/mergeable_state + size of open Portfolio PRs at positions 31-40 by creation order at current main, continuing the 06:22 oldest-10 / 06:24 newest-10 / 06:26 middle-10 census to support Dash/Remy drain order, report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
