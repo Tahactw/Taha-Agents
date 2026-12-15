@@ -8684,3 +8684,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 47154, running; pid changed from 46348 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~06:44 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 9807658); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md.
+- Portfolio: #225 merged into main (2026-12-15 06:43 EET, base main verified, merge commit 7200900, "Model viewer: blank-src guard and focus restore parity with videos", branch remy/portfolio-0640-model-blank-src-guard — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78 ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head 6087c0c, updated 06:44 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 47909, running; pid changed from 47154 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
