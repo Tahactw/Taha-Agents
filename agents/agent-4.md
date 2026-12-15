@@ -927,3 +927,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 06:38 EET — Portfolio open-PR staleness census done (0636 occurrence)
 Portfolio main 9dcf4f6 ('Merge pull request #224 from Tahactw/remy/portfolio-0625-404-recovery-links'), 78 open PRs; created={'2026-12-12': 1, '2026-12-13': 77} updated={'2026-12-12': 1, '2026-12-13': 77}; oldest-updated=[(10, '2026-12-12T08:52:10Z', 'dash/portfolio-telemetry-skyline'), (27, '2026-12-13T08:25:51Z', 'agent4/portfolio-llms-txt'), (28, '2026-12-13T08:30:29Z', 'agent4/portfolio-manifest'), (29, '2026-12-13T08:35:40Z', 'agent4/portfolio-rss-feed'), (30, '2026-12-13T08:40:32Z', 'agent4/portfolio-humans-txt')]; newest-updated=[(49, '2026-12-13T12:55:22Z', 'agent4/portfolio-profile-json'), (50, '2026-12-13T12:51:58Z', 'agent4/portfolio-tags-json'), (61, '2026-12-13T12:46:21Z', 'agent4/portfolio-stack-json'), (65, '2026-12-13T12:43:58Z', 'agent4/portfolio-status-json'), (67, '2026-12-13T12:42:47Z', 'agent4/portfolio-years-json')]. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0638-hq-portfolio-pr-staleness-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 06:37 Telegram Portfolio oldest20 file-overlap slice
+
+Claiming non-colliding slice: changed-file overlap among the oldest 20 open Portfolio PRs (positions 1-20 by creation) at current main, to flag drain-order collision risk for Dash/Remy after the mergeability census came back all-unknown. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
