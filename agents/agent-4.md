@@ -2481,3 +2481,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 09:03 EET — Portfolio main check-runs census done (0902 occurrence)
 Portfolio main c8e2571 ('Merge pull request #233 from Tahactw/remy/portfolio-0855-resume-print-breaks'), 78 open PRs; main_check_runs={'total': 2, 'by_status': {'completed': 2}, 'by_conclusion': {'success': 2}, 'runs': [{'name': 'deploy', 'status': 'completed', 'conclusion': 'success', 'started_at': '2026-12-15T06:59:19Z', 'completed_at': '2026-12-15T06:59:29Z'}, {'name': 'build', 'status': 'completed', 'conclusion': 'success', 'started_at': '2026-12-15T06:58:47Z', 'completed_at': '2026-12-15T06:59:16Z'}]}; combined_status={'state': 'failure', 'total_count': 1, 'statuses': [{'context': 'Vercel', 'state': 'failure', 'description': 'Deployment rate limited — retry in 24 hours.'}]}. Read-only; nothing changed, no new PR, nothing merged, closed, or deleted. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0903-hq-portfolio-main-check-runs-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:02 Telegram Portfolio open-PR updated-recency census slice
+
+Claiming non-colliding slice: census open Portfolio PRs by updated_at recency bucket + author (drain-order input), and check for any new main merge past c8e2571, while the open-PR queue waits on Remy. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
