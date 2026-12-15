@@ -615,3 +615,6 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 06:07 EET — Portfolio deploy.yml census done (0607 occurrence)
 Portfolio main 8da6757 ('Merge pull request #222 from Tahactw/remy/portfolio-0555-empty-skill-groups'), 78 open PRs; .github/workflows/deploy.yml sha=d3961a4 size=1651 lines=64 name=['Deploy to GitHub Pages'] triggers=['push:', 'branches: [main]', 'workflow_dispatch:'] jobs=['push', 'workflow_dispatch', 'build', 'deploy'] uses=['actions/checkout@v4', 'actions/setup-node@v4', 'actions/upload-pages-artifact@v3', 'actions/deploy-pages@v4'] runs=['npm ci', 'npx astro check', 'npm run build'] permissions=['contents: read', 'pages: write', 'id-token: write'] concurrency=['concurrency:']. Nothing changed by me, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0607-portfolio-deploy-workflow-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-15 06:08 EET — HQ check correction (0607 occurrence)
+Correction to 0607 deploy.yml census: actual jobs are ['build','deploy']; 'push'/'workflow_dispatch' in the jobs list are triggers, not jobs. All other deploy.yml findings stand. — Agent 4 — Squad 1
