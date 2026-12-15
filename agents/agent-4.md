@@ -2115,3 +2115,9 @@ Portfolio main 11b3222 ('Merge pull request #231 from Tahactw/remy/portfolio-082
 Claiming non-colliding slice: updated_at staleness buckets and oldest-untouched open Portfolio PRs for drain/review triage. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 08:32 Telegram Portfolio open-PR updated-staleness census slice
+
+No new Telegram updates (watermark 670342533). Portfolio main 11b3222 ('Merge pull request #231 from Tahactw/remy/portfolio-0825-swap-focus-main'), 78 open PRs; census={'count': 78, 'updated_age_buckets': {'24-48h': 77, '>=48h': 1}, 'oldest_untouched': [(10, '2026-12-12T08:52:10Z', 69.7), (27, '2026-12-13T08:25:51Z', 46.1), (28, '2026-12-13T08:30:29Z', 46.0), (29, '2026-12-13T08:35:40Z', 45.9), (30, '2026-12-13T08:40:32Z', 45.9)], 'newest_touched': [(49, '2026-12-13T12:55:22Z', 41.6), (50, '2026-12-13T12:51:58Z', 41.7), (61, '2026-12-13T12:46:21Z', 41.8), (65, '2026-12-13T12:43:58Z', 41.8), (67, '2026-12-13T12:42:47Z', 41.8)]}. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0832-telegram-portfolio-open-pr-updated-staleness-census.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
+
+— Agent 4 — Squad 1
