@@ -2337,3 +2337,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 08:48 EET — Portfolio main check-runs done (0847 occurrence)
 Portfolio main 2c9a775 ('Merge pull request #232 from Tahactw/remy/portfolio-0840-variant-1080'), 78 open PRs; check_runs=2 [('deploy', 'completed', 'success'), ('build', 'completed', 'success')], combined_status=failure, statuses=[{'context': 'Vercel', 'state': 'failure'}]. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0848-hq-portfolio-main-check-runs.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:47 Telegram Portfolio recently-updated-open-PRs slice
+
+Claiming non-colliding slice: most-recently-updated open Portfolio PRs (number/title/updated) for drain safety, complementing 08:45 newest-created and 08:46 oldest-created checks. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
