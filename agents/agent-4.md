@@ -746,3 +746,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 06:21 EET — Portfolio well-known/og/github census done (0619 occurrence)
 Portfolio main 6896577 ('Merge pull request #223 from Tahactw/remy/portfolio-0610-og-card-crowding'), 78 open PRs; public/.well-known entries=1 types={'file': 1} names=['security.txt'] ext={'txt': 1} file_bytes=170 largest=[('security.txt', 170)]; src/pages/og/projects entries=1 types={'file': 1} names=['[id].png.ts'] ext={'ts': 1} file_bytes=795 largest=[('[id].png.ts', 795)]; .github entries=1 types={'dir': 1} names=['workflows'] ext={} file_bytes=0 largest=[]; .github/workflows entries=1 types={'file': 1} names=['deploy.yml'] ext={'yml': 1} file_bytes=1651 largest=[('deploy.yml', 1651)]. Nothing changed by me, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0621-hq-portfolio-wellknown-og-github.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 06:21 Telegram Portfolio open-PR drain census slice
+
+Claiming non-colliding slice: census Portfolio open PRs (authors, drafts, labels, oldest/newest, base/head prefixes) at current main to support Dash/Remy drain decision, report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
