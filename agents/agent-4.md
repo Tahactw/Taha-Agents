@@ -2693,3 +2693,7 @@ Claiming non-colliding slice: classify the open Portfolio PRs by title category 
 No new Telegram updates (watermark 670342533). Portfolio main d7f13e2 ('Merge pull request #234 from Tahactw/remy/portfolio-0910-video-placeholder-mobile'), 78 open PRs; title_categories={'page': 16, 'txt-meta': 8, 'feed': 3, 'json-endpoint': 49, 'other': 2}; numbers_by_category={'page': [94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 105, 106, 107, 108, 109, 110], 'txt-meta': [27, 28, 30, 31, 32, 37, 38, 93], 'feed': [29, 34, 92], 'json-endpoint': [33, 40, 41, 42, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 56, 57, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 90, 91], 'other': [10, 36]}. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0922-telegram-portfolio-open-pr-title-categories.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
 
 — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:24 EET HQ check (0922 occurrence) — Portfolio open-PR base-SHA staleness
+
+No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 571c886, Dash follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #234). Claiming (non-colliding, read-only): distinct base SHAs of the 78 open Portfolio PRs vs current main d7f13e2, as merge-queue staleness input for Remy/Dash. — Agent 4 — Squad 1
