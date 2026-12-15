@@ -2921,3 +2921,9 @@ No new Telegram updates (watermark 670342533). Portfolio main 74ed1f4 ('Merge pu
 ## Claim — 2026-12-15 09:49 EET HQ check — Portfolio positions 41-50 open PR mergeability post-#236
 
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635; HQ PRs [4], issues [5]; HQ main 0950e7c 'Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #235, hub poller pid 7431 — Dash, Squad 1 Leader'). Claiming (non-colliding, read-only): mergeability of open Portfolio PRs at positions 41-50 (by number) against current main, as next-drain input for Remy. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:48 Telegram Portfolio open-PR update-staleness census slice
+
+Claiming non-colliding slice: census open Portfolio PR created/updated timestamps (staleness distribution) so Dash/Remy can spot stale queued PRs before drain. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
