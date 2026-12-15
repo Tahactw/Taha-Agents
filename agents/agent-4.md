@@ -1707,3 +1707,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 08:01 EET — Portfolio merge #229 changed-files census done (0800 occurrence)
 Portfolio main acaafe5 ('Merge pull request #229 from Tahactw/remy/portfolio-0755-accessible-resize-parity'), 78 open PRs; merge229 census={'files': 1, 'by_status': {'modified': 1}, 'additions': 4, 'deletions': 1, 'parents': 2, 'filenames': ['src/scripts/scenes/accessible.ts']}. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0801-hq-portfolio-merge229-changed-files-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:01 Telegram Portfolio open-PR head-ref prefix census slice
+
+Claiming non-colliding slice: census head-ref prefixes on open Portfolio PRs for drain/review triage. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
