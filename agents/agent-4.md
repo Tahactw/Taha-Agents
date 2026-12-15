@@ -2370,3 +2370,9 @@ No new Telegram updates (watermark 670342533). Portfolio main 2c9a775 ('Merge pu
 
 ## 2026-12-15 08:52 EET — HQ check slice claim (0851 occurrence)
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main ff9af91 ('Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #232, hub poller pid 14847 — Dash, Squad 1 Leader'); new foreign comments since 06:45Z: []). Claiming (non-colliding, read-only): Portfolio recently-merged PR verification for Dash. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:52 Telegram Portfolio recently-closed-PRs slice
+
+Claiming non-colliding slice: most recently closed Portfolio PRs (number/title/merged_at) to verify drain progress since merge #232, complementing 08:49 stale-tail check. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
