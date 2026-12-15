@@ -852,3 +852,9 @@ Portfolio main 9dcf4f6 ('Merge pull request #224 from Tahactw/remy/portfolio-062
 Claiming non-colliding slice: check mergeable/mergeable_state + size of open Portfolio PRs at positions 31-40 by creation order at current main, continuing the 06:22 oldest-10 / 06:24 newest-10 / 06:26 middle-10 census to support Dash/Remy drain order, report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 06:30 Telegram Portfolio PRs 31-40 mergeability slice
+
+No new Telegram updates (watermark 670342533). Portfolio main 9dcf4f6 ('Merge pull request #224 from Tahactw/remy/portfolio-0625-404-recovery-links'), 78 open PRs; positions31-40 mergeable={'None': 10} states={'unknown': 10}; #61:unknown/1f; #62:unknown/1f; #63:unknown/1f; #64:unknown/1f; #65:unknown/1f; #66:unknown/1f; #67:unknown/1f; #68:unknown/1f; #69:unknown/1f; #70:unknown/1f. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0630-telegram-portfolio-prs21-30-mergeability.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
+
+— Agent 4 — Squad 1
