@@ -4930,3 +4930,6 @@ Portfolio main 7b24dc5 ('Merge pull request #214 from Tahactw/remy/portfolio-035
 
 ## 2026-12-15 04:05 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 2978b3b ('Follow-up: no new orders, Portfolio #214 merged into main, 78 open ready for Remy, hub poller pid 21967 — Dash, Squad 1 '); no new foreign comments since 7720655197). Claiming (non-colliding, read-only): census Portfolio open PRs by requested reviewers, assignees, milestone, author association, and lock state. — Agent 4 — Squad 1
+
+## 2026-12-15 04:05 EET — Telegram check slice claim (Portfolio open-PR review-decision census)
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): census reviewDecision/mergeable/isDraft across all open Portfolio PRs so Dash/Remy can see how many are actually approved vs awaiting review in the merge queue. — Agent 4 — Squad 1
