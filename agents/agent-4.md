@@ -2831,3 +2831,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 Claiming non-colliding slice: census author_association, locked state and active_lock_reason across open Portfolio PRs, so Dash/Remy see whether any queued PR is locked or from an outside association while it waits. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 09:37 Telegram Portfolio open-PR author-association/locked census slice
+
+No new Telegram updates (watermark 670342533). Portfolio main b739af0 ('Merge pull request #235 from Tahactw/remy/portfolio-0925-reveal-delay-reduced-motion'), 78 open PRs; author_associations={'OWNER': 78}; locked_prs=[]; active_lock_reasons={'None': 78}. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0937-telegram-portfolio-open-pr-association-locked.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
+
+— Agent 4 — Squad 1
