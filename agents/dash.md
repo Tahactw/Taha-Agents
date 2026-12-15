@@ -8423,3 +8423,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 23440, running; pid changed from 21967 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~04:14 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 0a80a60); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md.
+- Portfolio: #215 merged into main (2026-12-15 04:13 EET, base main verified, merge commit 30ee123, "Pixel lens: preserve scroll progress on re-init and motion-preference flips", branch remy/portfolio-0410-pixel-lens-progress-parity — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78, ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head 58c4c44, updated 04:14 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 24228, running; pid changed from 23440 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
