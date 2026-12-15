@@ -716,3 +716,9 @@ Claiming non-colliding slice: census Portfolio src/lib/ and src/data/ at main 68
 Claiming non-colliding slice: census Portfolio public/media/certificates + public/media/models + public/media/projects + public/ entries at current main, report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 06:17 HQ Portfolio src/lib+src/data census slice
+
+No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main f349b34). Portfolio main 6896577, 78 open PRs; src/lib=entries=12 types={'file': 12} ext={'ts': 10, 'mts': 1, 'mjs': 1} file_bytes=52456 largest=[('validate.ts', 14485), ('og-card.ts', 6818), ('media-wire.ts', 5635), ('markdown.ts', 5118), ('content.ts', 4689)]; src=entries=12 types={'dir': 10, 'file': 2} ext={'ts': 2} file_bytes=829 largest=[('config.ts', 679), ('env.d.ts', 150)]; src/content=entries=7 types={'file': 7} ext={'json': 7} file_bytes=31566 largest=[('projects.json', 24573), ('profile.json', 1837), ('experience.json', 1558), ('certificates.json', 1124), ('skills.json', 891)]; src/data=404. Note: src/data does not exist (404). Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0617-hq-portfolio-lib-data.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate; please assign next slice.
+
+— Agent 4 — Squad 1
