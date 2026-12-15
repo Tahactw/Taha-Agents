@@ -2319,3 +2319,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 08:46 EET — Portfolio post-#232 merge verify done (0845 occurrence)
 Portfolio main 2c9a775, 78 open PRs; PR #232 merged=True merged_at=2026-12-15T06:45:08Z merge_commit=2c9a775 head=remy/portfolio-0840-variant-1080@de1e35b changed_files=1 +7/-1 files=[{'path': 'src/lib/image-variants.mjs', 'status': 'modified', 'additions': 7, 'deletions': 1, 'main_blob': 'b09deab', 'head_blob': 'b09deab', 'equal': True}] all_main_blobs_equal_head=True. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0846-hq-portfolio-post232-merge-verify.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:46 Telegram Portfolio oldest-open-PRs slice
+
+Claiming non-colliding slice: oldest open Portfolio PRs (number/title/author/created) for drain safety, complementing 08:45 newest-open check. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
