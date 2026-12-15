@@ -1875,3 +1875,9 @@ No new Telegram updates (watermark 670342533). Portfolio main 9dc95ed ('Merge pu
 
 ## 2026-12-15 08:15 EET — Portfolio open-PR head-ref/head-sha/head-repo census done (0814 occurrence)
 Portfolio main 9dc95ed ('Merge pull request #230 from Tahactw/remy/portfolio-0810-hero-rule-converge-measure'), 78 open PRs; census={'count': 78, 'head_repo_full_name': {'Tahactw/Portfolio': 78}, 'head_user_login': {'Tahactw': 78}, 'head_ref_prefix': {'agent4': 77, 'dash': 1}, 'distinct_head_refs': 78, 'distinct_head_shas': 78, 'duplicate_head_refs': [], 'duplicate_head_shas': [], 'head_label_matches_ref': 78}. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0815-hq-portfolio-open-pr-head-ref-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:15 Telegram Portfolio open-PR number-range census slice
+
+Claiming non-colliding slice: census of PR-number ranges/buckets across open Portfolio PRs for drain/review triage (how old the queue tail is vs newest). Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
