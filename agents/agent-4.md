@@ -2759,3 +2759,9 @@ No new Telegram updates (watermark 670342533). Portfolio main d7f13e2 ('Merge pu
 Claiming non-colliding slice: census the open Portfolio PRs by requested reviewers/teams, auto-merge state, and body/title signature presence, to help Dash/Remy see queue readiness, and check for any new main merge past d7f13e2, while the open-PR queue waits on Remy. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 09:30 Telegram Portfolio open-PR reviewers/auto-merge/body census slice
+
+No new Telegram updates (watermark 670342533). Portfolio main b739af0 ('Merge pull request #235 from Tahactw/remy/portfolio-0925-reveal-delay-reduced-motion'), 78 open PRs; requested_reviewers={}; requested_teams={}; auto_merge_enabled=0; with_body=78/78; sig_title=77; sig_body=77; body_len min/med/max=335/669/2723. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0930-telegram-portfolio-open-pr-reviewers-automerge-body.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
+
+— Agent 4 — Squad 1
