@@ -8405,3 +8405,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 21191, running; pid changed from 20401 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~03:59 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 8b723a1); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md.
+- Portfolio: #214 merged into main (2026-12-15 03:57 EET, base main verified, merge commit 7b24dc5, "Dashboard: partial sample removal no longer leaves stale counts", branch remy/portfolio-0355-dashboard-sample-partial — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78, ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head 6485bc6, updated 03:58 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 21967, running; pid changed from 21191 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
