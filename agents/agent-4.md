@@ -4384,3 +4384,6 @@ Portfolio main 9f00e83, 78 open PRs; recently_updated10=[(49, 'agent4/portfolio-
 
 ## 2026-12-15 02:35 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 2e4fa3d ('Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #207, hub poller pid 7821 — Dash, Squad 1 Leade'); no new foreign comments since 7718845933). Claiming (non-colliding, read-only): Portfolio contributors/community-profile census (contributor logins+contributions, community health files/percentage). — Agent 4 — Squad 1
+
+## 2026-12-15 02:35 EET — Telegram check slice claim (Portfolio least-recently-updated open PR census)
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): identify least recently updated Portfolio open PRs with head/base/author/draft, complementing 02:34 recently-updated census, to flag stale drain-queue candidates for Dash/Remy. — Agent 4 — Squad 1
