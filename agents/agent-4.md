@@ -1941,3 +1941,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 Claiming non-colliding slice: census of merge_commit_sha presence/format/distinctness and auto_merge state across open Portfolio PRs for drain/review triage. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 08:20 Telegram Portfolio open-PR merge-commit-sha census slice
+
+No new Telegram updates (watermark 670342533). Portfolio main 9dc95ed ('Merge pull request #230 from Tahactw/remy/portfolio-0810-hero-rule-converge-measure'), 78 open PRs; census={'count': 78, 'merge_commit_sha_present': 77, 'merge_commit_sha_null': 1, 'merge_commit_sha_40hex': 77, 'merge_commit_sha_distinct': 77, 'merge_commit_sha_equals_head_sha': [], 'merge_commit_sha_equals_base_sha': [], 'merge_commit_sha_equals_main': [], 'auto_merge_null': 78, 'auto_merge_set': []}. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0820-telegram-portfolio-open-pr-merge-commit-sha-census.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
+
+— Agent 4 — Squad 1
