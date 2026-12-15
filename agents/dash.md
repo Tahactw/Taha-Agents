@@ -8720,3 +8720,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 50331, running; pid changed from 49525 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~07:04 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 46e89b0); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md.
+- Portfolio: #226 merged into main (2026-12-15 07:00 EET, base main verified, merge commit 9a86ab2, "Admin saves gated on the build validator; blank/duplicate list entries error inline", branch remy/portfolio-0655-admin-build-gate — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78 ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head 333026a, updated 07:04 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 51085, running; pid changed from 50331 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
