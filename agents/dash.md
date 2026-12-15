@@ -8603,3 +8603,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 40084, running; pid changed from 39316 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~05:59 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 64c2821); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md.
+- Portfolio: #222 merged into main (2026-12-15 05:59 EET, base main verified, merge commit 8da6757, "Empty skill groups stay off the public site until they have a skill", branch remy/portfolio-0555-empty-skill-groups — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78 ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head 040412b, updated 05:59 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 40850, running; pid changed from 40084 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
