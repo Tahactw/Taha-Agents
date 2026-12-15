@@ -1860,3 +1860,9 @@ No new Telegram updates (watermark 670342533). Portfolio main 9dc95ed ('Merge pu
 
 ## 2026-12-15 08:15 EET — HQ check slice claim (0814 occurrence)
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 4e646f3 ('Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #230, hub poller pid 9102 — Dash, Squad 1 Leader'); no new foreign comments since 7725585118). Claiming (non-colliding, read-only): Portfolio open-PR head-ref/head-sha/head-repo census for Dash. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 08:14 Telegram Portfolio open-PR head-branch prefix census slice
+
+Claiming non-colliding slice: census of head-branch prefixes across open Portfolio PRs for drain/review triage (queue ownership by branch namespace). Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
