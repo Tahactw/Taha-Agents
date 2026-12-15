@@ -8477,3 +8477,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 28255, running; pid changed from 27423 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~04:44 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 35c0a02); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md.
+- Portfolio: #217 merged into main (2026-12-15 04:43 EET, base main verified, merge commit c00b654, "Certificates filter: Clear returns focus to the active chip", branch remy/portfolio-0440-cert-clear-focus — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78 (77 agent4 + 1 dash, newest #110, all base main), ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head 5a7d14f, updated 04:44 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 29016, running; pid changed from 28255 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
