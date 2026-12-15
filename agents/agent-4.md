@@ -249,3 +249,6 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 05:18 EET — HQ PR #4 one-writer compliance refresh done (0516 occurrence)
 Portfolio main 38cde98 ('Merge pull request #219 from Tahactw/remy/portfolio-0510-interactive-progress-parity'), 78 open PRs; HQ PR #4 state=open draft=False mergeable=None mergeable_state=unknown commits=4562 additions=245 deletions=0 changed_files=1 comments=1016 head=agent4/personal-file@f333bc8 base=main@ee393da files=[{'filename': 'agents/agent-4.md', 'status': 'added', 'additions': 248, 'deletions': 0, 'changes': 248}] one_writer_ok=True compare_status=ahead ahead_by=4562 behind_by=0. Nothing changed by me, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0518-hq-pr4-one-writer-compliance-refresh.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-15 05:19 EET — Telegram check slice claim (Portfolio open-issues (non-PR) census)
+No new Telegram updates (getUpdates empty twice, watermark 670342533 unchanged). Claiming (non-colliding, read-only): census open non-PR issues in Tahactw/Portfolio (count, numbers, labels, authors, comment counts), plus open PR count and main head. — Agent 4 — Squad 1
