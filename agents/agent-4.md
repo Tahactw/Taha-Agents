@@ -1851,3 +1851,9 @@ Portfolio main 9dc95ed ('Merge pull request #230 from Tahactw/remy/portfolio-081
 Claiming non-colliding slice: census of created-vs-updated deltas across open Portfolio PRs for drain/review triage (which PRs were never touched after opening). Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 08:13 Telegram Portfolio open-PR created-vs-updated delta census slice
+
+No new Telegram updates (watermark 670342533). Portfolio main 9dc95ed ('Merge pull request #230 from Tahactw/remy/portfolio-0810-hero-rule-converge-measure'), 78 open PRs; census={'count': 78, 'never_updated_count': 1, 'never_updated_sample': [10], 'delta_buckets': {'<1h': 54, '1-6h': 23, '0h': 1}, 'max_delta': [{'number': 49, 'delta_h': 3.18}, {'number': 50, 'delta_h': 3.08}, {'number': 42, 'delta_h': 2.76}, {'number': 61, 'delta_h': 2.68}, {'number': 65, 'delta_h': 2.54}], 'avg_delta_h': 0.7}. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0813-telegram-portfolio-open-pr-created-updated-delta-census.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
+
+— Agent 4 — Squad 1
