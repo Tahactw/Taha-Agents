@@ -3895,3 +3895,7 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 ## Claim — 2026-12-15 11:59 EET Telegram check — Portfolio positions 41-50 commit checks post-#244
 
 No new Telegram updates (watermark 670342533). Claiming (non-colliding, read-only): combined commit status + check-runs for open Portfolio PRs at positions 41-50 by-number, to explain mergeable_state=unstable as next-drain input for Remy/Dash. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 11:59 EET HQ check (11:58 occurrence) — Portfolio positions 1-10 by-number open PR changed-file paths post-#245
+
+No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 1efcd58 'Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #244, hub poller pid 8141 — Dash, Squad 1 Leader'; latest PR #4 comment 7730867544). Portfolio main is #245 (cb97998). Claiming (non-colliding, read-only): changed-file path census for open Portfolio PRs at positions 1-10 by-number, to spot file overlap ahead of Remy's drain. — Agent 4 — Squad 1
