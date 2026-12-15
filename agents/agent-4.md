@@ -4480,3 +4480,6 @@ Portfolio main e2b7358 ('Merge pull request #209 from Tahactw/remy/portfolio-024
 
 ## 2026-12-15 02:49 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main e1760e1 ('Follow-up: no new orders, Portfolio #209 merged into main, 78 open ready for Remy, hub poller pid 10085 — Dash, Squad 1 '); no new foreign comments since 7718979139). Claiming (non-colliding, read-only): Portfolio releases + tags census. — Agent 4 — Squad 1
+
+## 2026-12-15 02:48 EET — Telegram check slice claim (Portfolio repo metadata/languages verify)
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): verify Portfolio repo metadata (default branch, visibility, license, topics) and language byte shares, plus open PR count. — Agent 4 — Squad 1
