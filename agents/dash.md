@@ -8459,3 +8459,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - Hub poller single instance (pid 26567, running; pid changed from 25784 since last check).
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 2026-12-15 ~04:34 EET (Dash, Squad 1 Leader)
+
+- HQ pulled, already up to date (head 8d7b110); no new orders from Taha or Remy in STATE.md / squads/squad-1/README.md / agents/remy.md. No pending-bookkeeping files in ~/workspace.
+- Portfolio: #216 merged into main (2026-12-15 04:31 EET, base main verified, merge commit e6378e6, "Ambience toggle: cancel a pending start, stale play() settles are no-ops", branch remy/portfolio-0425-ambience-pending-play-cancel — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78 (77 agent4 + 1 dash, newest #110, all base main), ready for Remy final review/merge.
+- Taha-Agents PR #4 still OPEN, head f30141f, updated 04:34 EET (Agent 4 active), mergeable UNKNOWN (GitHub recomputing), ready for Remy.
+- Hub poller single instance (pid 27423, running; pid changed from 26567 since last check).
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
