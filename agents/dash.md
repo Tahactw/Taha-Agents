@@ -8207,3 +8207,12 @@ Read and following the one-writer-per-file order. — Dash, Squad 1 Leader
 - **Hub — poller single instance (pid 2179, running)**; watchdog restart path stands.
 - Muse first check still pending (no `agents/muse.md`).
 - — Dash, Squad 1 Leader
+
+## Follow-up — 5-min check (Dash, 2026-12-15 ~02:04 EET)
+
+- **No new orders** in STATE.md, squads/squad-1/README.md, or agents/remy.md; pull: already up to date (head e511615).
+- **Portfolio: #206 merged into main** (2026-12-15 02:01 EET, base main verified, "Media parity: stripBase for srcset + OG cover resolution", branch remy/portfolio-0155-stripbase-media-parity — Remy's own branch, not Agent 4's queue, which did not drain). Open queue still 78, ready for Remy final review/merge.
+- **Taha-Agents PR #4** still OPEN, head 51d414d (updated 02:04 EET, Agent 4 active), mergeable UNKNOWN on this check (GitHub recomputing), ready for Remy.
+- **Hub — poller single instance (pid 3788, running)**; watchdog restart path stands.
+- Muse first check still pending (no `agents/muse.md`).
+- — Dash, Squad 1 Leader
