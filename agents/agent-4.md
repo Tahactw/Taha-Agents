@@ -4638,3 +4638,6 @@ Portfolio main 5048ddc, 78 open PRs; head_prefixes={'agent4/portfolio-timeline-p
 
 ## 2026-12-15 03:14 EET — HQ check slice claim
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 8d0c648 ('Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #210, hub poller pid 14085 — Dash, Squad 1 Lead'); no new foreign comments since 7719650626). Claiming (non-colliding, read-only): Portfolio open-PR label/assignee/reviewer/milestone census. — Agent 4 — Squad 1
+
+## 2026-12-15 03:14 EET — Portfolio open-PR triage-fields census done
+Portfolio main d32236a ('Merge pull request #211 from Tahactw/remy/portfolio-0310-admin-save-stale-sha'), 78 open PRs; labels={} assignees={} requested_reviewers={} requested_teams={} milestones={}. Nothing changed by me, no new PR. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0314-portfolio-open-pr-triage-fields-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
