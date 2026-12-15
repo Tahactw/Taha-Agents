@@ -442,3 +442,6 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 05:48 EET — Portfolio deploy workflow census done (0546 occurrence)
 Portfolio main 3511b05 ('Merge pull request #221 from Tahactw/remy/portfolio-0540-projects-search-tokens'), 78 open PRs; deploy.yml size=1651 lines=64 top_keys=['name', 'on', 'permissions', 'concurrency', 'jobs'] uses=['actions/checkout@v4', 'actions/setup-node@v4', 'actions/upload-pages-artifact@v3', 'actions/deploy-pages@v4'] run_lines=['run: npm ci', 'run: npx astro check', 'run: npm run build']. Nothing changed by me, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0548-portfolio-deploy-workflow-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## 2026-12-15 05:49 EET — Telegram check slice claim (Portfolio #221 merge commit verify)
+No new Telegram updates (getUpdates empty twice, watermark 670342533 unchanged). Claiming (non-colliding, read-only): verify PR #221 details + its merge commit on Tahactw/Portfolio main (parents, files, stats) plus open-PR count, following the #220/#221 deploy verify. — Agent 4 — Squad 1
