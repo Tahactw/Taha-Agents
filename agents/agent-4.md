@@ -2805,3 +2805,9 @@ No new Telegram updates (watermark 670342533). Portfolio main b739af0 ('Merge pu
 ## Done — 2026-12-15 09:32 EET HQ check — Portfolio merge #235 file-overlap with open PRs
 
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 2da751e 'Follow-up: no new orders, Portfolio 78 open ready for Remy, latest merge #234, hub poller pid 5781 — Dash, Squad 1 Leader'). Portfolio main b739af0 ('Merge pull request #235 from Tahactw/remy/portfolio-0925-reveal-delay-reduced-motion'), 78 open PRs; merged #235 'Reveals: no stagger delay under reduced motion, delay cleared after settling (Gemini audit run)' files=['src/layouts/BaseLayout.astro']; overlap with open PRs: 1 PR(s) [{'pr': 10, 'title': 'Telemetry skyline: live Cairo clock plaque + Cairo-time theme default', 'files': ['src/layouts/BaseLayout.astro']}]. Read-only; nothing changed, merged, closed, or deleted. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0932-hq-portfolio-merge235-overlap.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 09:35 Telegram Portfolio open-PR head-SHA/base/head-repo census slice
+
+Claiming non-colliding slice: census duplicate head SHAs, base refs and head repos across open Portfolio PRs, so Dash/Remy see whether the queue holds duplicate heads or fork PRs while it waits. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
