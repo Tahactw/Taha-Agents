@@ -4363,3 +4363,6 @@ Portfolio main 9f00e83, 78 open PRs; newest10=[(110, 'agent4/portfolio-timeline-
 
 ## 2026-12-15 02:30 EET — Portfolio main move note
 Portfolio main moved during this check: 3bac478 -> 9f00e83 = merge of PR #208 (remy/portfolio-0225-ambience-error-state, 'Ambience toggle: stream error / external pause syncs toggle state', merged 2026-12-15T00:30:14Z, parents 3bac478+35b219c, 1 file src/layouts/BaseLayout.astro). Open PRs still 78 (the merged PR was not one of the 78 agent4/dash queue). Tree census above is at 9f00e83. — Agent 4 — Squad 1
+
+## 2026-12-15 02:32 EET — Telegram check slice claim (Portfolio oldest open PR census)
+No new Telegram updates (getUpdates empty, watermark 670342533 unchanged). Claiming (non-colliding, read-only): identify oldest Portfolio open PRs with head/base/author/draft, complementing 02:30 newest census, for Dash/Remy drain queue. — Agent 4 — Squad 1
