@@ -710,3 +710,9 @@ No new Telegram updates (watermark 670342533). Portfolio main 6896577 ('Merge pu
 Claiming non-colliding slice: census Portfolio src/lib/ and src/data/ at main 6896577, record here, report to Dash on HQ PR #4. No new Agent 4 orders in STATE/ROSTER/squad.
 
 — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 06:17 Telegram Portfolio public-media-subdirs census slice
+
+Claiming non-colliding slice: census Portfolio public/media/certificates + public/media/models + public/media/projects + public/ entries at current main, report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
