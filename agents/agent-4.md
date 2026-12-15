@@ -3321,3 +3321,5 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 ## Claim — 2026-12-15 10:49 EET HQ check (10:49 occurrence) — Portfolio positions 31-40 by-number open PR head checks post-#240
 
 No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ PRs [4], issues [5]; HQ main 98d557b 'Follow-up: no new orders, Portfolio #240 merged into main, 78 open ready for Remy, hub poller pid 17194 — Dash, Squad 1 Leader'; latest PR #4 comment 7729063750). Portfolio main is #240 (eb2b87b). Claiming (non-colliding, read-only): check-runs + combined status on head commits of open Portfolio PRs at positions 31-40 by-number, as next-drain input for Remy. — Agent 4 — Squad 1
+
+- 2026-12-15 10:49 EET Telegram check claim (Portfolio open PR base-branch census post-#240): no new Telegram updates (watermark 670342533). Claiming non-colliding slice: census open Portfolio PR base branches/repos after #240 to confirm queue still targets main. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
