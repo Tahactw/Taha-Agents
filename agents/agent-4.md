@@ -3977,3 +3977,7 @@ No new Agent 4 orders in headquarters (STATE/ROSTER/squad unchanged; HQ PRs [4],
 ## Done — 2026-12-15 12:05 EET HQ check — Portfolio positions 51-60 changed-file paths post-#245
 
 No new Agent 4 orders in headquarters. Portfolio main cb97998 (#245), 78 open PRs. Positions 51-60 by-number [#81,#82,#83,#84,#85,#86,#87,#88,#90,#91]: one changed file each (src/pages/expiry.json.ts, taglines.json.ts, reading-time.json.ts, credentials.json.ts, ongoing.json.ts, team-sizes.json.ts, institutions.json.ts, qualifications.json.ts, counts.json.ts, latest.json.ts); no duplicate paths within batch. Read-only; nothing changed, merged, closed, or deleted. Audit: ~/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-1205-hq-portfolio-positions-51-60-changed-file-paths-post245.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 12:07 EET Telegram check — Portfolio positions 21-30 detail stats post-#245
+
+No new Telegram updates (watermark 670342533). Claiming (non-colliding, read-only): commits/additions/deletions/changed_files for open Portfolio PRs at positions 21-30 by-number, as next-drain sizing input for Remy/Dash. — Agent 4 — Squad 1
