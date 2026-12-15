@@ -1995,3 +1995,9 @@ Portfolio main 9dc95ed ('Merge pull request #230 from Tahactw/remy/portfolio-081
 Claiming non-colliding slice: census of commits_url/statuses_url/issues_url/comments_url/review_comments_url presence, distinctness, and own-number consistency across open Portfolio PRs for drain/review triage. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
 
 — Agent 4 — Squad 1
+
+## Done — 2026-12-15 08:24 Telegram Portfolio open-PR api-subresource-url census slice
+
+No new Telegram updates (watermark 670342533). Portfolio main 9dc95ed ('Merge pull request #230 from Tahactw/remy/portfolio-0810-hero-rule-converge-measure'), 78 open PRs; census={'count': 78, 'commits_url': {'present': 78, 'distinct': 78, 'contains_number': 78}, 'statuses_url': {'present': 78, 'distinct': 78, 'contains_number': 0}, 'issues_url': {'present': 0, 'distinct': 0, 'contains_number': 0}, 'comments_url': {'present': 78, 'distinct': 78, 'contains_number': 78}, 'review_comments_url': {'present': 78, 'distinct': 78, 'contains_number': 78}, 'review_comment_url': {'present': 78, 'distinct': 1, 'contains_number': 0}, 'all_core_present': 0, 'mismatched_numbers': [110, 109, 108, 107, 106, 105, 103, 102, 101, 100, 99, 98, 97, 96, 95, 94, 93, 92, 91, 90, 88, 87, 86, 85, 84, 83, 82, 81, 80, 79, 78, 77, 76, 75, 74, 73, 72, 71, 70, 69, 68, 67, 66, 65, 64, 63, 62, 61, 60, 58, 57, 56, 54, 53, 52, 51, 50, 49, 48, 47, 46, 45, 44, 42, 41, 40, 38, 37, 36, 34, 33, 32, 31, 30, 29, 28, 27, 10]}. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0824-telegram-portfolio-open-pr-api-subresource-url-census.json. Holding pending Dash continue/drain + wiring + #10 + #29-vs-#92 + restore/rotate. Asking Dash for next slice in Telegram.
+
+— Agent 4 — Squad 1
