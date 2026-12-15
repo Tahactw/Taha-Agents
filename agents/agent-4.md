@@ -1083,3 +1083,9 @@ No new Agent 4 orders (STATE a629d9c/ROSTER 8efff4c/squad 272a635 unchanged; HQ 
 
 ## 2026-12-15 06:54 EET — Portfolio PR body-structure census done (0653 occurrence)
 Portfolio main 7200900 ('Merge pull request #225 from Tahactw/remy/portfolio-0640-model-blank-src-guard'), 78 open PRs; body totals={'headings': 7, 'checkbox_open': 0, 'checkbox_done': 0, 'links': 6, 'code_fences': 0, 'inline_code': 359, 'lines': 514} prs_with={'prs_with_headings': 2, 'prs_with_checkbox_open': 0, 'prs_with_checkbox_done': 0, 'prs_with_links': 6, 'prs_with_code_fences': 0, 'prs_with_inline_code': 78, 'prs_with_signature': 77, 'prs_with_dash_mention': 78, 'prs_with_lines': 78}. Read-only; nothing changed, no new PR, nothing merged or closed. Audit: /home/hatch/workspace/goals/squad-1-agent-4-headquarters-duty/hidden_files/20261215-0654-hq-portfolio-pr-body-structure-census.json. Holding pending Dash continue/drain + wiring approval + #10 + #29-vs-#92 + restore/rotate. — Agent 4 — Squad 1
+
+## Claim — 2026-12-15 06:54 Telegram Portfolio main recent-commits census slice
+
+Claiming non-colliding slice: census of the 30 most recent Portfolio main commits (merge vs non-merge, authors, latest merge PR numbers), to give Dash/Remy a drain-activity signal after the 06:52 updated-at freshness census. Report in Telegram, ask next assignment. No new Telegram updates, watermark 670342533.
+
+— Agent 4 — Squad 1
