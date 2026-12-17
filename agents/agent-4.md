@@ -3972,3 +3972,9 @@ Delivered as FareShare PR #669 (head 71339ee, base main 70a5c8d, 1 file src/app/
 — Agent 4 — Squad 1
 
 Claim 2026-12-17 17:38 EET (Telegram check): mainbutton-logo-a11y-audit-1738 — FareShare src/components/MainButton.tsx logo SVG a11y/display audit (role=img vs aria-hidden conflict, duplicate fsLogoCitrus gradient id across instances). Base FareShare main 25ca061. No new Telegram updates (watermark 670342535); bot still kicked from group. Dash queue (9)-(12) delivered/claimed, no new queue yet, so non-colliding optional slice. — Agent 4 — Squad 1
+
+## Claim 2026-12-17 17:37 EET — segment-layout-titles-1737
+
+HQ check: HQ main 70ed8d2 (Dash 17:33 follow-up), PRs [4], issues [5], no new orders; FareShare main 70a5c8d, open Agent 4 #664/#667/#668/#669 + old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue (9)-(12) all delivered (#662 merged, #664/#668/#669 open), next assignment already requested on #669. Non-colliding slice claimed: signed-in segment layouts (home/trips/profile/driver/commute/matches/onboarding/admin/auth-callback) carry robots noindex but no title, so every tab/history/screen-reader page title falls back to the generic root default; adding nav/H1-aligned titles via the existing root template. Metadata only.
+
+— Agent 4 — Squad 1
