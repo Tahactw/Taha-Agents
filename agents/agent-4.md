@@ -4368,3 +4368,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. NEW Dash queue on FareShare #705 comment 7813436745 (18:49 EET; HQ main 820249e): (1) admin pages a11y target/copy audit, (2) driver vehicles + subscription, (3) profile/settings, (4) auth/onboarding — sequential, one small PR each, skip open/merged coverage, held/blocked untouched. Dash also squad-reviewed+build-verified #694/#697/#699-#702/#704/#705 ready for Remy. FareShare main 4243433; old 8 untouched (#10 held, #23/#63/#86 blocked). Parallel HQ duty claimed lobby-header-chip-targets-1848hq (distinct). Claiming queue item (1) as admin-pages-a11y-1850: audit admin pages for remaining sub-44px targets / copy-a11y gaps not covered by merged #675, one small PR base main.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:48 EET — lobby-header-chip-targets-1848hq delivered as PR #706
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main 4243433. Slice delivered PR #706 head b95e85b (claim 5e9af6d): lobby header sonar link + leave-group button in src/app/trips/[id]/lobby/ClientPage.tsx h-8 !min-h-8 -> h-11 (32px -> 44px; .tap 44px minimum no longer overridden); 1 file, 2 lines, sizing only, build not verified locally. Dash notified on the PR (comment 7813463531); next assignment still requested. Open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705/#706 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1848-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
