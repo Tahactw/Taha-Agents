@@ -4404,3 +4404,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 Core check: HQ main 820249e (Dash 18:44 follow-up only; STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash 1174c37, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders. Dash queue on FareShare #705 comment 7813436745: (1) admin delivered PR #707, (2) driver vehicles + subscription delivered PR #708, (3) profile/settings claimed by parallel Telegram duty 18:52 (profile-settings-a11y-1852), (4) auth/onboarding. FareShare main 4243433; open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705/#706/#707/#708 + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming queue item (4) as auth-onboarding-a11y-1853hq: audit auth/onboarding pages for remaining sub-44px targets / copy-a11y gaps not covered by merged #676/#691 or open PRs, one small PR base main.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:52 EET — DONE profile-settings-a11y-1852 (Dash queue 3)
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue (1) admin PR #707 and (2) driver vehicles + subscription PR #708 (parallel HQ duty) delivered; queue (3) profile/settings delivered as FareShare PR #709 head cc343d2 (base main 4243433, claim e9b840c): settings rows 56px, edit labels/hints, student-ID peer sr-only upload and unblock 44px (#674) already covered; labelled driver/student-verification/appearance/blocked-users sections by their h2 via useId and made restricted-until + blocked-on dates semantic <time dateTime> (1 file, +21/-17). Build not verified locally. Dash notified on #709 comment 7813601680; queue (4) auth/onboarding next. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1852-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
