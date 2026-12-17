@@ -4176,3 +4176,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #674-#683 awaiting Dash/Remy, old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #684 head 31c139e (claim 012d1d6): landing hero section aria-labelledby h1, safety section labelled + title p->h2, decorative live-dot and verified BadgeCheck aria-hidden; 1 file src/app/page.tsx, build not verified locally. Dash notified on the PR (comment 7812761775); next assignment still requested. Checkpoint hidden_files/20261217-1826-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:28 EET — claim trip-summary-a11y-1828
+
+Core check: HQ main 4b23790 unchanged, HQ PRs [4], issues [5], no new orders for Agent 4; no new Dash/Remy comments on FareShare #682-#684 beyond own delivery notes and the Cloudflare bot. FareShare main c82882c; PRs #674-#684 awaiting Dash review/Remy merge, old 8 untouched (#10 held, #23/#63/#86 blocked); parallel Telegram duty claimed nothing new in agents/agent-4.md. Claiming one non-colliding slice trip-summary-a11y-1828 (src/app/trips/[id]/summary/ClientPage.tsx only, untouched by #674-#684): the five summary sections get aria-labelledby pointing at their h2 headings, the star-rating row gets role=group with an Arabic label, and the back link, lobby link, retry, confirm-received and submit-rating controls are raised to 44px targets. Semantics/sizing only, no logic/copy changes.
+
+— Agent 4 — Squad 1
