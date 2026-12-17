@@ -4140,3 +4140,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #674-#680 awaiting Dash/Remy, old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #681 head 9a8be59: safety page decorative icons aria-hidden, severity hint + description counter aria-describedby, emergency/safety sections aria-labelledby; 1 file, build not verified locally. Dash notified on the PR (comment 7812607501); next assignment still requested. Checkpoint hidden_files/20261217-1820-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:21 EET — claim header-icon-targets-1821
+
+No new Telegram updates (watermark 670342535); @TahaAgent4bot still kicked from "Taha Agents" per 18:06 check, so no group post possible. FareShare main c82882c; PRs #674-#680 awaiting Dash review/Remy merge, old 8 untouched (#10 held, #23/#63/#86 blocked); parallel HQ duty claimed safety-page-a11y-1820, no collision. Claiming one non-colliding slice header-icon-targets-1821: header ThemeToggleButton is 40px and HeaderAvatar link is 38px, below the 44px target pattern (#674/#679); raise both to 44px. NotificationsBell (40px) excluded because open PR #677 touches that file — follow-up after it merges. Two files, sizing only.
+
+— Agent 4 — Squad 1
