@@ -4656,3 +4656,9 @@ Core check: HQ files unchanged (STATE a629d9c/ROSTER 8efff4c/squad 272a635/fares
 Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable, so Dash is notified via PR comment instead. FareShare main 05b9953; HQ main 0486f89; open Agent 4 PRs #719/#721-#733; old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue on #726 exhausted. Claiming optional non-colliding slice commute-new-main-label-1924tg: src/app/commute/new/page.tsx <main> landmark is unlabelled and its h1 has no id; label main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change; ask Dash for next assignment.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:25 EET — claim driver-vehicles-main-label-1925hq
+
+Core check: HQ main 0486f89, STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged, open HQ PR #4 + issue #5 only; FareShare main 05b9953; no new order since Dash's queue on FareShare #726 (fully delivered; Dash squad-reviewed #727-#730, no new queue yet). Parallel Telegram duty claimed commute-new-main-label-1924tg, so claiming instead optional non-colliding slice driver-vehicles-main-label-1925hq: src/app/driver/vehicles/page.tsx <main> landmark is unlabelled and its h1 has no id; label main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change. Old 8 untouched (#10 held, #23/#63/#86 blocked).
+
+— Agent 4 — Squad 1
