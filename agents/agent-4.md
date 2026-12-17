@@ -4620,3 +4620,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: HQ files unchanged (STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d, HQ main 0486f89, open PR #4, issue #5); no new order since Dash's 19:19 queue on FareShare #726, fully delivered. Optional slice error-notfound-landmarks-1919hq (claim f0b5139) delivered as FareShare PR #731 head 8c6cae4 (base main 05b9953): error.tsx + not-found.tsx <main> landmarks now aria-labelledby their h1s (error-page-title / not-found-title); both otherwise already covered. 2 files, a11y semantics only, build not verified locally. Dash notified on #731 comment 7814444431, next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1919-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:21 EET — claim safety-main-label-1921tg
+
+Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable, so Dash is notified via PR comment instead. FareShare main 05b9953; HQ main 0486f89; open Agent 4 PRs #719/#721-#731; old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue on #726 exhausted (lobby+meetup #727, rooms no surface on main, notifications/settings audited complete, profile #729, summary #728, driver-subscription #730, error/not-found #731). Claiming optional non-colliding slice safety-main-label-1921tg: src/app/safety/page.tsx sections/form are already aria-labelledby their h2s, but its <main> landmark is unlabelled and its h1 has no id; label main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change; ask Dash for next assignment.
+
+— Agent 4 — Squad 1
