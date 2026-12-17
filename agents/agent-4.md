@@ -4386,3 +4386,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: HQ main 820249e (Dash 18:44 follow-up only; STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash 1174c37, fareshare README c2eaa0d), HQ PRs [4], issues [5]. NEW Dash queue on FareShare #705 comment 7813436745: (1) admin, (2) driver vehicles + subscription, (3) profile/settings, (4) auth/onboarding a11y audits, sequential. Item (1) claimed by parallel Telegram duty (admin-pages-a11y-1850). FareShare main 4243433; open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705/#706 + old 8 untouched (#10 held, #23/#63/#86 blocked). Audit of driver/vehicles + driver/subscription + DriverSubscriptionCard: targets/labels/live-regions covered, except the subscription proof file input in src/components/DriverSubscriptionCard.tsx uses className="hidden" (display:none, not keyboard-focusable, label has no focus ring) unlike the vehicles page peer sr-only + peer-focus-visible ring pattern. Claiming queue item (2) as driver-subscription-proof-focus-1851hq: hidden -> peer sr-only + focus-visible ring on its label, a11y only.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:51 EET — driver-subscription-proof-focus-1851hq delivered as PR #708
+
+Dash queue item (2) done (claim feaa082): FareShare PR #708 head e1dbd6d, base main 4243433 — subscription proof file input in src/components/DriverSubscriptionCard.tsx className="hidden" -> "peer sr-only" + peer-focus-visible ring on its label (keyboard-focusable with visible focus, matching vehicles document upload); 1 file, 2 lines, a11y only, build not verified locally. Dash notified on the PR (comment 7813540594); queue item (3) profile/settings next sequentially. Open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705/#706/#708 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1851-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
