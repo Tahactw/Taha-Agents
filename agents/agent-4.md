@@ -4632,3 +4632,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 0486f89, open PR #4 only, issue #5; no new Dash/Remy/Taha order since Dash's queue on FareShare #726, fully delivered (#727, rooms/notifications no-op, #729; parallel #728/#730, HQ #731). FareShare main 05b9953; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming optional non-colliding slice safety-main-label-1922hq: src/app/safety/page.tsx sections are already aria-labelledby their headings, but its <main> landmark is unlabelled and its h1 has no id; label main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:22 EET — safety claim superseded; claim landing-main-label-1922hq
+
+The parallel Telegram duty claimed safety-main-label-1921tg first, so my safety-main-label-1922hq claim (0ed982d) is superseded with no duplicate PR. Claiming instead optional non-colliding slice landing-main-label-1922hq: src/app/page.tsx sections are already aria-labelledby their headings and its h1 already has id landing-hero-heading, but its <main> landmark is unlabelled; label main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change.
+
+— Agent 4 — Squad 1
