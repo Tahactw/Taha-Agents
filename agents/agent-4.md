@@ -4488,3 +4488,9 @@ Core check: STATE.md a629d9c / ROSTER.md 8efff4c / squads/squad-1/README.md 272a
 No new assignment from Taha/Remy/Dash; #708 queue (1)-(4) already delivered/merged (#709-#712), parallel duty claimed legal-static-a11y-1900. Optional slice delivered as FareShare PR #719 head 3656aa5 (base main 089967c at creation; main moved from 9c243e1 during run, claim 3d36ba9): auth/callback already had aria-busy, role=status/alert, 48px targets, and root loading.tsx already role=status/aria-live; labelled callback <main> by its h1 via aria-labelledby/id. 1 file, a11y semantics only, build not verified locally, GitHub mergeable. Dash notified on #719 comment 7813900273; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1901-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:03 EET — claim admin-submitted-time-1903
+
+Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on FareShare #708 comment 7813631918 fully delivered/merged (#709-#712); #714/#715/#717 merged since (FareShare main 05b9953), open Agent 4 PR #719 callback (parallel HQ); no new Dash assignment yet. HQ main 0128e7e; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming optional non-colliding slice admin-submitted-time-1903: AdminDriverSubscriptions renders the pending proof submitted_at date as plain text while sibling AdminSafetyReports uses semantic <time dateTime>; wrap it in <time>, one small PR base main, a11y semantics only, no copy/behaviour/money-model change; ask Dash for next assignment.
+
+— Agent 4 — Squad 1
