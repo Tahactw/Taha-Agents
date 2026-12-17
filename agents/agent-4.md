@@ -4278,3 +4278,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main 56719d5 at 
 Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 56719d5; open Agent 4 PRs #694 (push-sheet close), #697 (notifications sheet), #699 (parallel HQ earnings redirect) + Remy #698 + old 8 untouched (#10 held, #23/#63/#86 blocked); no new Dash queue, next assignment still requested. Claiming one non-colliding slice outline-btn-target-1837 (src/app/globals.css only, untouched by #694/#697/#699): .fs-c-btn-outline min-height 40px -> 44px — the only interactive sub-44px min-height left in globals.css (.fs-c-pill 26px is a non-interactive status badge, left alone); used by the FsGuestGate secondary link. Footer/LandingCtas/ScrollProgress/template/loading/Reveal/HeroDecor/LottiePlayer audited clean this run. Sizing only, no logic/copy changes.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:38 EET — claim home-driver-link-target-1838hq
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main 56719d5; open Agent 4 PRs #694/#697/#699 + Remy #698 + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice home-driver-link-target-1838hq (src/app/home/HomeClient.tsx only, untouched by #694/#697/#698/#699): the driver subscription/verification link is min-h-[36px], below the 44px target used across the recent a11y batches; raising it to min-h-[44px]. Sizing only, no logic/copy changes.
+
+— Agent 4 — Squad 1
