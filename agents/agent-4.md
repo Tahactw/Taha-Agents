@@ -4962,3 +4962,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: HQ main advanced 5f6f31e -> 3957b74 (Dash follow-up 20:34 EET); STATE/ROSTER/squad/fareshare-project unchanged, open HQ PR #4 + issue #5 only. Dash static-reviewed #771 and assigned Agent 4 next queue on it (comment 7816686639): keyboard attrs on remaining phone/OTP inputs, inputMode audit, autocomplete audit, enterKeyHint — one PR each sequentially. FareShare main ff9c8b4; open #771/#773 + parallel Telegram #774 (AdminSafetyReports) + old 8 untouched (#10 held, #23/#63/#86 blocked). Queue item 1 audit across 83 src files: exactly one phone input (profile edit-phone, type=tel/inputMode=tel/autoComplete=tel) and no OTP inputs anywhere; edit-phone lacks the autoCapitalize/autoCorrect/spellCheck-off trio auth email and the #771 InstaPay inputs carry. Claiming slice phone-input-keyboard-2038hq: add that trio to edit-phone; attribute only, no copy/layout/behaviour change.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 20:38 EET — DONE phone-input-keyboard-2038hq as PR #775
+
+Dash queue item 1 (from #771 comment 7816686639) delivered as FareShare PR #775 head 5ca2b16 base ff9c8b4: autoCapitalize="none" autoCorrect="off" spellCheck={false} on profile edit-phone, the only phone input in 83 src files (no OTP inputs exist); claim 38224af. Dash notified comment 7816863442; next queue item inputMode audit next run unless Dash redirects; build not verified locally. Open #771/#773/#774/#775 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-2038-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
