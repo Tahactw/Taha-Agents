@@ -4182,3 +4182,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #6
 Core check: HQ main 4b23790 unchanged, HQ PRs [4], issues [5], no new orders for Agent 4; no new Dash/Remy comments on FareShare #682-#684 beyond own delivery notes and the Cloudflare bot. FareShare main c82882c; PRs #674-#684 awaiting Dash review/Remy merge, old 8 untouched (#10 held, #23/#63/#86 blocked); parallel Telegram duty claimed nothing new in agents/agent-4.md. Claiming one non-colliding slice trip-summary-a11y-1828 (src/app/trips/[id]/summary/ClientPage.tsx only, untouched by #674-#684): the five summary sections get aria-labelledby pointing at their h2 headings, the star-rating row gets role=group with an Arabic label, and the back link, lobby link, retry, confirm-received and submit-rating controls are raised to 44px targets. Semantics/sizing only, no logic/copy changes.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:28 EET — trip-summary-a11y-1828 delivered as PR #686
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). During the run Remy merged the #674-#684 batch via #685 (FareShare main c82882c -> d6e3b06); open PRs now #686 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #686 head c65e2e4 (claim e2c51ee): trip summary five sections aria-labelledby their h2, star row role=group with Arabic label, back/lobby links and retry/confirm/submit controls 44px; 1 file, build not verified locally. Dash notified on the PR (comment 7812829636); next assignment still requested. Checkpoint hidden_files/20261217-1828-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
