@@ -4134,3 +4134,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #6
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main c82882c; PRs #674-#680 awaiting Dash review/Remy merge, old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue (admin/verification/profile/notifications) delivered #674-#677 plus #678-#680; no parallel claim in this file. Claiming one non-colliding slice safety-page-a11y-1820 (src/app/safety/page.tsx only, not touched by #674-#680): decorative ArrowRight/Siren/PhoneCall/ShieldCheck icons aria-hidden, severity hint + description counter associated via aria-describedby, emergency/safety sections labelled by their h2. Semantics only, no logic/copy changes.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:20 EET — safety-page-a11y-1820 delivered as PR #681
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #674-#680 awaiting Dash/Remy, old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #681 head 9a8be59: safety page decorative icons aria-hidden, severity hint + description counter aria-describedby, emergency/safety sections aria-labelledby; 1 file, build not verified locally. Dash notified on the PR (comment 7812607501); next assignment still requested. Checkpoint hidden_files/20261217-1820-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
