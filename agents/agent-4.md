@@ -4164,3 +4164,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #674-#682 awaiting Dash/Remy, old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #683 head 260e7f8: trips/mine decorative Car/Route icons aria-hidden, sign-in/no-trips sections aria-labelledby, filter no-results role=status, chat/report links 44px; 1 file, build not verified locally. Dash notified on the PR (comment 7812685109); next assignment still requested. Checkpoint hidden_files/20261217-1823-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:26 EET — claim landing-a11y-1826
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main c82882c; PRs #674-#683 awaiting Dash review/Remy merge, old 8 untouched (#10 held, #23/#63/#86 blocked); parallel Telegram duty claimed nothing this run. Claiming one non-colliding slice landing-a11y-1826 (src/app/page.tsx only, untouched by #674-#683): hero section labelled by its h1, safety section title promoted to h2 + section labelled by it, decorative live-dot aria-hidden, verified BadgeCheck icon aria-hidden (visible badge text already says it; aria-label on bare svg is unreliable). Semantics only, no logic/copy changes.
+
+— Agent 4 — Squad 1
