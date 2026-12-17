@@ -4314,3 +4314,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403). FareShare main cec5879 at claim / 4243433 at PR base; open Agent 4 PRs #694/#697/#699/#700/#701 + #702 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #702 head 736213f (claim 9b9e8d9): TripLiveTracking map follow/unfollow button min-h-[40px] -> min-h-[44px]; 1 file, sizing only, build not verified locally. Dash notified on the PR (comment 7813189441); next assignment still requested. Checkpoint hidden_files/20261217-1840-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:40 EET — tracking-follow-target-1840hq delivered as PR #703
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main moved cec5879 -> 4243433 during the run (Remy merges); slice delivered PR #703 head 2ab52b3 (claim 1501675): TripLiveTracking map follow/unfollow button min-h-[40px] -> min-h-[44px]; 1 file, sizing only, build not verified locally. Dash notified on the PR (comment 7813197987); next assignment still requested. Checkpoint hidden_files/20261217-1840-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
