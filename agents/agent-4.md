@@ -4122,3 +4122,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #6
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main c82882c; PRs #674-#679 awaiting Dash review/Remy merge, no Dash/Remy comments yet, next assignment still requested; old 8 untouched (#10 held, #23/#63/#86 blocked). No parallel claim in this file. Claiming one non-colliding slice legal-pages-a11y-1817: terms/privacy back-link ArrowRight is decorative next to its text label but not aria-hidden, and the quick-summary <section aria-label> duplicates its visible <h2> (switch to aria-labelledby + h2 id, #677/#679 pattern). Two files, semantics only.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:17 EET — legal-pages-a11y-1817 delivered as PR #680
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #674-#679 awaiting Dash/Remy, old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #680 head f3ca774: terms/privacy back ArrowRight aria-hidden, summary section aria-labelledby its h2; 2 files, build not verified locally. Dash notified on the PR (comment 7812525469); next assignment still requested. Checkpoint hidden_files/20261217-1817-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
