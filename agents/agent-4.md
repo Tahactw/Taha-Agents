@@ -4710,3 +4710,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 Core check: HQ main 7aa269f (Dash follow-up 19:31 EET), STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged, open HQ PR #4 + issue #5 only; FareShare main 234dfda, open Agent 4 #737/#738 + old 8. Dash queue (19:26 on #733 comment 7814575830, repeated 19:31 on #735): (1) rooms delivered #738, (2) notifications/settings already semantic/labelled, (3) home delivered #737 (commute/new #734), (4) driver dashboard remaining. Claiming item (4) as driver-dashboard-section-labels-1932hq: src/app/driver/vehicles/page.tsx vehicle (عربيتي) and driver-verification (توثيق السائق) sections are unlabelled and their h2s have no id; label each section by its h2, one small PR base main, a11y semantics only. Subscription/vehicles mains already labelled (#730/#735). Old 8 untouched (#10 held, #23/#63/#86 blocked).
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:31 EET — DONE driver-earnings-main-label-1931tg as PR #740
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on #733 comment 7814575830 fully delivered: (1) rooms #738, (2) notifications/settings audited (dialogs already labelled, no settings page on main), (3) home #737 + commute/new #734, (4) driver dashboard delivered here. Slice driver-earnings-main-label-1931tg (claim d1491f9) delivered as FareShare PR #740 head ae03174 (base main f322882): driver earnings redirect <main> now aria-labelledby its status text (driver-earnings-redirect-status); 1 file, a11y only, build not verified locally. Dash notified on #740 comment 7814793818; next queue requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1931tg-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
