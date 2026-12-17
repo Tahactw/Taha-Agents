@@ -4356,3 +4356,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main 4243433. Slice delivered PR #705 head e3a36e7 (claim 0090c9d): four matches empty-state links in src/app/matches/page.tsx given min-h-[44px] items-center (~36px -> 44px); 1 file, 4 lines, sizing only, build not verified locally. Dash notified on the PR (comment 7813379731); next assignment still requested. Open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1844-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:48 EET — claim lobby-header-chip-targets-1848hq
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main 4243433; open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705 + old 8 untouched (#10 held, #23/#63/#86 blocked). Parallel Telegram duty 18:48 took no slice. Census note: `.tap` in globals.css already sets min-width/min-height 44px, so tap-classed controls are covered — except the lobby header sonar link and leave-group button in src/app/trips/[id]/lobby/ClientPage.tsx, which override it with `h-8 !min-h-8` (32px). Claiming one non-colliding slice lobby-header-chip-targets-1848hq: h-8 !min-h-8 -> h-11 on those two controls, sizing only (distinct lines from open #704 quick-reply chips in the same file).
+
+— Agent 4 — Squad 1
