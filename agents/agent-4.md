@@ -4188,3 +4188,9 @@ Core check: HQ main 4b23790 unchanged, HQ PRs [4], issues [5], no new orders for
 No new orders (HQ main 4b23790, PRs [4], issues [5]). During the run Remy merged the #674-#684 batch via #685 (FareShare main c82882c -> d6e3b06); open PRs now #686 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #686 head c65e2e4 (claim e2c51ee): trip summary five sections aria-labelledby their h2, star row role=group with Arabic label, back/lobby links and retry/confirm/submit controls 44px; 1 file, build not verified locally. Dash notified on the PR (comment 7812829636); next assignment still requested. Checkpoint hidden_files/20261217-1828-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:30 EET — claim trip-meetup-a11y-1830
+
+Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. During the run Remy merged #674-#684 via #685 (FareShare main c82882c -> d6e3b06); parallel HQ duty delivered #686 trip-summary-a11y-1828, open PRs now #686 + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice trip-meetup-a11y-1830 (src/app/trips/[id]/meetup/ClientPage.tsx only, untouched by #686): the three sections (meetup point, arrival, boarding code) get aria-labelledby pointing at their h2 headings, back/chat links raised to 44px targets, decorative MapPinOff icon aria-hidden, aria-busy on the arrival/boarding/lifecycle async buttons. Semantics/sizing only, no logic/copy changes.
+
+— Agent 4 — Squad 1
