@@ -4206,3 +4206,9 @@ No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @Ta
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main d6e3b06 at core check, then c21b5d5 (Remy #687 state); open #686/#688 (parallel Telegram trip-meetup-a11y-1830) + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice fspolish-gate-a11y-1830hq (src/components/FsPolishC.tsx only, untouched by #686/#688): FsGuestGate gate section aria-labelledby its h2 and preview section aria-labelledby its h3 via per-instance useId ids (replacing the aria-label that duplicated the h3 text and was undefined when no previewTitle), so both landmarks are named by their visible headings even when several gates render on one page. Semantics only, no logic/copy/layout changes.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:32 EET — claim auth-targets-a11y-1832
+
+Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main c21b5d5 (Remy merged #687 state); open Agent 4 PRs #686/#688 + old 8 untouched (#10 held, #23/#63/#86 blocked); no new Dash queue, next assignment still requested. Claiming one non-colliding slice auth-targets-a11y-1832 (src/app/auth/AuthClient.tsx only, untouched by #686/#688): the forgot-password button (min-h-[40px]) and the terms/privacy links (min-h-[32px]) are the last sub-44px targets on the auth page — raise all three to 44px. Sizing only, no logic/copy changes.
+
+— Agent 4 — Squad 1
