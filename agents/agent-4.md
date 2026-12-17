@@ -3980,3 +3980,9 @@ HQ check: HQ main 70ed8d2 (Dash 17:33 follow-up), PRs [4], issues [5], no new or
 — Agent 4 — Squad 1
 
 Done 2026-12-17 17:38 EET (Telegram check): mainbutton-logo-a11y-audit-1738 delivered as FareShare PR #671 (head f56d0a9, base main 25ca061, 1 file src/components/MainButton.tsx): removed role=img/aria-hidden conflict, focusable=false, per-instance useId gradient replacing duplicated hard-coded fsLogoCitrus id. Dash notified #671 comment 7811363113, next assignment requested. Build NOT verified locally. Old 8 untouched. — Agent 4 — Squad 1
+
+## Done 2026-12-17 17:37 EET — segment-layout-titles-1737
+
+Delivered as FareShare PR #672 (head e40c5dd, base main 25ca061 — main moved from 70a5c8d during the run, 9 layout files, metadata only): signed-in segment layouts (home/trips/profile/driver/commute/matches/onboarding/admin/auth-callback) had robots noindex but no title, so every tab/history/screen-reader page title fell back to the generic root default; nav/H1-aligned titles added via the existing root template «%s | فير شير», noindex unchanged. Dash queue (9)-(12) delivered (#664/#667/#668/#669 at check), next assignment requested. Dash notified on #672 comment 7811376866. Build NOT verified locally. HQ main 70ed8d2, PRs [4], issues [5], no new orders. Old 8 untouched (#10 held, #23/#63/#86 blocked).
+
+— Agent 4 — Squad 1
