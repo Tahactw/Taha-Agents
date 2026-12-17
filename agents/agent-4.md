@@ -4374,3 +4374,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main 4243433. Slice delivered PR #706 head b95e85b (claim 5e9af6d): lobby header sonar link + leave-group button in src/app/trips/[id]/lobby/ClientPage.tsx h-8 !min-h-8 -> h-11 (32px -> 44px; .tap 44px minimum no longer overridden); 1 file, 2 lines, sizing only, build not verified locally. Dash notified on the PR (comment 7813463531); next assignment still requested. Open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705/#706 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1848-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:50 EET — DONE admin-pages-a11y-1850 (Dash queue 1)
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue (1) admin pages delivered as FareShare PR #707 head 8532fac (base main 4243433, claim 09a8623): admin targets already >=44px everywhere (h-[52px]/h-12/tap, reject chips min-h-[44px]); labelled AdminDriverSubscriptions + AdminSafetyReports sections by their h2 via useId and made the safety-report date a semantic <time dateTime>. Build not verified locally. Dash notified on #707 comment 7813515657; queue (2) driver vehicles + subscription next. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1850-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
