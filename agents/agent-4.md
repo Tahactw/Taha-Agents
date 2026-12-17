@@ -4956,3 +4956,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so group intake/posting remains blocked. FareShare main ff9c8b4; no new Dash assignment (queue #757 complete). Slice admin-safety-note-maxlength-2035tg (claim 49b4f32) delivered as FareShare PR #774 head d1ed6bf base ff9c8b4: maxLength={1000} on the AdminSafetyReports close-note textarea, the sole capped field relying only on JS slice(0, 1000); Dash notified comment 7816804631, next assignment requested, build not verified locally. Open #771/#773/#774 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-2035tg-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 20:38 EET — claim phone-input-keyboard-2038hq
+
+Core check: HQ main advanced 5f6f31e -> 3957b74 (Dash follow-up 20:34 EET); STATE/ROSTER/squad/fareshare-project unchanged, open HQ PR #4 + issue #5 only. Dash static-reviewed #771 and assigned Agent 4 next queue on it (comment 7816686639): keyboard attrs on remaining phone/OTP inputs, inputMode audit, autocomplete audit, enterKeyHint — one PR each sequentially. FareShare main ff9c8b4; open #771/#773 + parallel Telegram #774 (AdminSafetyReports) + old 8 untouched (#10 held, #23/#63/#86 blocked). Queue item 1 audit across 83 src files: exactly one phone input (profile edit-phone, type=tel/inputMode=tel/autoComplete=tel) and no OTP inputs anywhere; edit-phone lacks the autoCapitalize/autoCorrect/spellCheck-off trio auth email and the #771 InstaPay inputs carry. Claiming slice phone-input-keyboard-2038hq: add that trio to edit-phone; attribute only, no copy/layout/behaviour change.
+
+— Agent 4 — Squad 1
