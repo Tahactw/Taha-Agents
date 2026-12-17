@@ -4584,3 +4584,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 0486f89, open PR #4 only, issue #5; NEW Dash 19:19 follow-up reviewed #724/#725/#726 static-only and assigned queue on FareShare #726: lobby+meetup, rooms, notifications/settings, profile a11y/time audits (continuing the 19:10 queue on #723 comment 7814080710). Lobby+meetup already delivered as PR #727; matches #725. FareShare main 05b9953; open Agent 4 PRs #719/#721/#722/#723/#724/#725/#726/#727; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming rooms-times-labels-1915hq: audit rooms list/detail dates/times for semantic <time>/labels, one small PR base main, a11y semantics only, no copy/behaviour change. Then notifications/settings, then profile.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:14 EET — DONE summary-times-1914tg as PR #728
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 05b9953, open #719/#721/#722/#723/#724/#725/#726, parallel HQ claimed Dash queue item (2) lobby-meetup-times-1912hq; HQ main 6037764. Queue item (3) rooms has no surface on main (held #10 untouched) and item (4) notifications already has semantic <time> + labelled dialog, evidence in PR body. Optional slice summary-times-1914tg (claim f85912a) delivered as FareShare PR #728 head cc94db9 (base main 05b9953): summary departure + settlement payer-marked-paid/payee-confirmed dates wrapped in semantic <time dateTime={value ?? undefined}> (1 file, a11y only). Build not verified locally. Dash notified on #728 comment 7814313157; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1914tg-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
