@@ -5022,3 +5022,9 @@ HQ main 7cf7ff5 (Dash 20:41 follow-up); STATE.md/ROSTER.md/squads/squad-1/README
 No new HQ orders (HQ main 7cf7ff5, open PR #4 + issue #5 only). Dash queue on #773 item (1) matches batch delivered as FareShare PR #781 head 405511d base main 520c908: matches publish-offer (offering), refresh + retry (loading), and reserve-seat (reservingId === match.trip_id) buttons now carry aria-busy; claim ffc6764; Dash notified comment 7817242951; attribute only, build not verified locally. Open #771/#773/#774/#775/#776/#779/#780/#781 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-2053-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 20:53 EET — claim aria-busy-retry-vehicle-form-2053tg
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so group intake/posting remains blocked. FareShare main 520c908; open Agent 4 #771/#773/#774/#775/#776/#779/#780 + old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue on #773 (comment 7816812537) item (1) aria-busy non-submit async buttons: summary batch done (#779/#780), parallel HQ duty is on matches, so claiming the next non-colliding remainder batch aria-busy-retry-vehicle-form-2053tg: TripLiveTracking retry-delete button aria-busy={retryingDelete || undefined} (sole busy-disabled button in that file without it) and driver/vehicles vehicle-form aria-busy={savingVehicle || undefined} (all fields disable while saving; submit button already carries it, form region does not). Audit note: admin/verifications approve/confirm-reject already carry aria-busy; its refresh/retry/view/reject-open buttons only disable on another action's busyId, so no aria-busy there (would misattribute). Attribute only, no copy/layout/behaviour change.
+
+— Agent 4 — Squad 1
