@@ -4548,3 +4548,9 @@ Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d
 Dash 19:10 follow-up (HQ main 6037764) reviewed #719/#721-#723 static-only and assigned new queue on FareShare #723 comment 7814080710: (1) matches, (2) lobby+meetup, (3) rooms, (4) notifications/settings a11y audits. Item (1) delivered as FareShare PR #725 head 31ce654 (base main 05b9953, claim d5db3e3): matches bubbles/sonar/seats/sheet already labelled; sheet departure was plain text, now semantic <time dateTime={match.departure_window_start}>; 1 file, a11y semantics only, build not verified locally. Dash notified on #725 comment 7814151433. Open Agent 4 PRs #719/#721/#722/#723/#724/#725; old 8 untouched (#10 held, #23/#63/#86 blocked). Next: queue item (2) lobby+meetup. Checkpoint hidden_files/20261217-1910-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:11 EET — claim legal-main-labels-1911tg
+
+Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable, so Dash is notified via PR comment instead. FareShare main 05b9953; open Agent 4 PRs #719/#721/#722/#723/#724; parallel HQ duty claimed matches-time-labels-1910hq; HQ main 6037764; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming optional non-colliding slice legal-main-labels-1911tg: src/app/privacy/page.tsx and src/app/terms/page.tsx each render a <main> landmark whose h1 has no id, so the main landmark is unlabelled (their sections and <time> are already labelled/semantic); label each main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change; ask Dash for next assignment.
+
+— Agent 4 — Squad 1
