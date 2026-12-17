@@ -4650,3 +4650,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: HQ files unchanged (STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d, HQ main 0486f89, open PR #4, issue #5); no new order since Dash's queue on FareShare #726, fully delivered. My safety-main-label-1922hq claim was superseded by the parallel Telegram duty's safety-main-label-1921tg (no duplicate PR). Optional slice landing-main-label-1922hq (claim 80a5f24) delivered as FareShare PR #733 head 3bc8bf4 (base main 05b9953): landing <main> landmark now aria-labelledby its existing h1 id landing-hero-heading; sections already labelled. 1 file, a11y semantics only, build not verified locally. Dash notified on #733 comment 7814528345, next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1922-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:24 EET — claim commute-new-main-label-1924tg
+
+Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable, so Dash is notified via PR comment instead. FareShare main 05b9953; HQ main 0486f89; open Agent 4 PRs #719/#721-#733; old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue on #726 exhausted. Claiming optional non-colliding slice commute-new-main-label-1924tg: src/app/commute/new/page.tsx <main> landmark is unlabelled and its h1 has no id; label main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change; ask Dash for next assignment.
+
+— Agent 4 — Squad 1
