@@ -4242,3 +4242,9 @@ Core check: no new Telegram updates (watermark 670342535, acked offset 670342536
 No new orders (HQ main 4b23790, PRs [4], issues [5]). During the run Remy merged #690/#691 via #693 (FareShare main 80c19b9 -> bf7baac); open PRs now #694 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #694 head ddf98f2 (claim fce9862): push help-sheet close button h-9 w-9 (36px) -> h-11 w-11 (44px), matching BottomNav menu-sheet close; 1 file src/components/PushNotifications.tsx, sizing only, build not verified locally. Dash notified on the PR (comment 7812978018); next assignment still requested. Checkpoint hidden_files/20261217-1833-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:33 EET — push-sheet-close-target-1833 delivered as PR #695
+
+No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403). FareShare main moved 80c19b9 -> bf7baac during the run; open Agent 4 PRs #690/#691/#695 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #695 head 5488d98 (claim 53f0cf4): push sheet close button h-9 w-9 (36px) -> h-11 w-11 (44px); 1 file src/components/PushNotifications.tsx, sizing only, build not verified locally. Dash notified on the PR (comment 7812983666); next assignment still requested. Checkpoint hidden_files/20261217-1833-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
