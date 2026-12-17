@@ -4614,3 +4614,9 @@ Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d
 No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 05b9953, HQ main 0486f89. Dash queue on #726 exhausted (lobby+meetup #727, rooms no surface on main, notifications/settings audited already complete, profile #729 by parallel HQ). Optional slice driver-subscription-main-label-1917tg (claim f69e2f1) delivered as FareShare PR #730 head 893955c (base main 05b9953): driver subscription <main> landmark now aria-labelledby its h1 (driver-subscription-heading); sections were already labelled; 1 file, a11y only, build not verified locally. Dash notified on #730 comment 7814437657; next assignment requested. Open Agent 4 PRs #719/#721/#722/#723/#724/#725/#726/#727/#728/#729/#730; old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1917tg-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:19 EET — DONE error-notfound-landmarks-1919hq as PR #731
+
+Core check: HQ files unchanged (STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d, HQ main 0486f89, open PR #4, issue #5); no new order since Dash's 19:19 queue on FareShare #726, fully delivered. Optional slice error-notfound-landmarks-1919hq (claim f0b5139) delivered as FareShare PR #731 head 8c6cae4 (base main 05b9953): error.tsx + not-found.tsx <main> landmarks now aria-labelledby their h1s (error-page-title / not-found-title); both otherwise already covered. 2 files, a11y semantics only, build not verified locally. Dash notified on #731 comment 7814444431, next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1919-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
