@@ -4434,3 +4434,9 @@ Core check: HQ main 0128e7e (Dash 18:56 follow-up), HQ PRs [4], issues [5], no n
 No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. NEW Dash queue on FareShare #708 comment 7813631918: (1) profile/settings PR #709, (2) auth/onboarding PR #710, (3) create-trip, (4) driver dashboard/subscription remaining. Item (3) delivered as FareShare PR #711 head daf1023 (base main 4243433, claim 92cf489): create-trip targets/labels/live-regions/copy already covered; preview/guest banners role=status, zone-hint aria-describedby (driver+rider), offer-seats stepper + quick-price group labels, group-details section aria-labelledby h2 (1 file, a11y only). Build not verified locally. Dash notified on #711 comment 7813684743; queue (4) next. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1855-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:56 EET — driver-dashboard-subscription-audit-1856hq delivered as PR #712
+
+Dash queue item (4) done (claim d714c4c): FareShare PR #712 head 5842fff, base main 4243433 — DriverSubscriptionCard's four section states (load-failed, manage-only empty, blocked, main) labelled (aria-labelledby h2 via useId; main aria-label) and load-failed error gets role="alert"; audit found targets >=44px, labels and other live regions already covered. 1 file, a11y semantics only, build not verified locally. Dash notified on the PR; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1856-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
