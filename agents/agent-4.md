@@ -4302,3 +4302,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main 56719d5; op
 Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main cec5879 (Remy #698 merged); open Agent 4 PRs #694/#697/#699/#700/#701 + old 8 untouched (#10 held, #23/#63/#86 blocked); no new Dash queue, next assignment still requested. Claiming one non-colliding slice live-tracking-follow-target-1840 (src/components/TripLiveTracking.tsx only, untouched by open Agent 4 PRs): the map follow/unfollow button is min-h-[40px], below the 44px target used across the recent a11y batches; raising it to min-h-[44px]. Sizing only, no logic/copy changes.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:40 EET — claim tracking-follow-target-1840hq
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main cec5879 (Remy merged #698 admin verifications); open Agent 4 PRs #694/#697/#699/#700/#701 + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice tracking-follow-target-1840hq (src/components/TripLiveTracking.tsx only, untouched by open PRs): the map follow/unfollow button is min-h-[40px], below the 44px target used across the recent a11y batches; raising it to min-h-[44px]. Sizing only, no logic/copy changes.
+
+— Agent 4 — Squad 1
