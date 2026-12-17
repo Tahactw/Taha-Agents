@@ -4104,3 +4104,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #674-#677 awaiting Dash/Remy, old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #678 head f228a77: BrandMark fixed gradient id -> per-instance useId (MainButton #671 pattern), 1 file, build not verified locally. Dash notified on the PR (comment 7812330038); next assignment still requested. Checkpoint hidden_files/20261217-1810-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:14 EET — claim installapp-sheet-a11y-1814
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main c82882c; PRs #674-#678 awaiting Dash review/Remy merge, no Dash/Remy comments yet, next assignment still requested; old 8 untouched (#10 held, #23/#63/#86 blocked). No parallel claim in this file. Claiming one non-colliding slice installapp-sheet-a11y-1814: InstallApp install sheet title is a <p> with dialog aria-label duplicating it (make it an <h2> + aria-labelledby, #677 pattern), sheet close button is 36px and InstallCard dismiss/install buttons are 32px/36px (raise to 44px targets, #674 pattern). One file, semantics/sizing only.
+
+— Agent 4 — Squad 1
