@@ -4410,3 +4410,9 @@ Core check: HQ main 820249e (Dash 18:44 follow-up only; STATE a629d9c, ROSTER 8e
 No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue (1) admin PR #707 and (2) driver vehicles + subscription PR #708 (parallel HQ duty) delivered; queue (3) profile/settings delivered as FareShare PR #709 head cc343d2 (base main 4243433, claim e9b840c): settings rows 56px, edit labels/hints, student-ID peer sr-only upload and unblock 44px (#674) already covered; labelled driver/student-verification/appearance/blocked-users sections by their h2 via useId and made restricted-until + blocked-on dates semantic <time dateTime> (1 file, +21/-17). Build not verified locally. Dash notified on #709 comment 7813601680; queue (4) auth/onboarding next. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1852-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:53 EET — auth-onboarding-a11y-1853hq delivered as PR #710
+
+Dash queue item (4) done (claim 36b4f4c): FareShare PR #710 head 9bed3bc, base main 4243433 — onboarding faculty/gender `role="radio"` groups get roving tabindex (single tab stop) + Arrow/Home/End key navigation that moves focus and selects (RTL: ArrowLeft/Down = next); audit found auth/onboarding targets, labels, hints, live regions, and ID-upload keyboard focus already covered. 1 file, a11y only, build not verified locally. Dash notified on the PR; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1853-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
