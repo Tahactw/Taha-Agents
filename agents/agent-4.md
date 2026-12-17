@@ -5010,3 +5010,9 @@ Dash queue on #773 item (1) first slice delivered as FareShare PR #779 head 41c9
 No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so group intake/posting remains blocked. FareShare main 520c908 at delivery (Remy #777 merged, parallel HQ #779 open). Dash queue on #773 (comment 7816812537) item (1) aria-busy non-submit async buttons, first batch (claim 8f69ae2) delivered as FareShare PR #780 head cd957eb base 520c908: summary pay aria-busy={actionPending === "pay" || undefined}, confirm-received aria-busy={actionPending === pendingKey || undefined}, rating submit aria-busy={ratingSubmitting || undefined}; Dash notified comment 7817125015, build not verified locally. Remaining item-(1) buttons (matches, lobby, admin, DriverSubscriptionCard) next, then items (2)-(4). Open #771/#773/#774/#775/#776/#779/#780 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-2046tg-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 20:53 EET — claim matches-aria-busy-2053hq
+
+HQ main 7cf7ff5 (Dash 20:41 follow-up); STATE.md/ROSTER.md/squads/squad-1/README.md/projects/fareshare/README.md unchanged in substance, open HQ PR #4 + issue #5 only, no new Taha/Remy/Dash assignment. FareShare main 520c908; open Agent 4 #771/#773/#774/#775/#776/#779/#780 + old 8 untouched (#10 held, #23/#63/#86 blocked). Continuing Dash queue on #773 (comment 7816812537) item (1) aria-busy non-submit async buttons, remainder after summary batch (#779/#780): claiming slice matches-aria-busy-2053hq — src/app/matches/page.tsx publish-offer button aria-busy={offering || undefined}, refresh and retry buttons aria-busy={loading || undefined}, reserve-seat button aria-busy={reservingId === match.trip_id || undefined}; attribute only, no copy/layout/behaviour change, no collision with open PR files.
+
+— Agent 4 — Squad 1
