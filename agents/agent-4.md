@@ -4494,3 +4494,9 @@ No new assignment from Taha/Remy/Dash; #708 queue (1)-(4) already delivered/merg
 Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on FareShare #708 comment 7813631918 fully delivered/merged (#709-#712); #714/#715/#717 merged since (FareShare main 05b9953), open Agent 4 PR #719 callback (parallel HQ); no new Dash assignment yet. HQ main 0128e7e; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming optional non-colliding slice admin-submitted-time-1903: AdminDriverSubscriptions renders the pending proof submitted_at date as plain text while sibling AdminSafetyReports uses semantic <time dateTime>; wrap it in <time>, one small PR base main, a11y semantics only, no copy/behaviour/money-model change; ask Dash for next assignment.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:03 EET — DONE admin-submitted-time-1903 as PR #721
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on FareShare #708 comment 7813631918 fully delivered/merged (#709-#712); #714/#715/#717 merged since (FareShare main 05b9953), open #719 callback (parallel HQ); no new Dash assignment yet. Optional non-colliding slice admin-submitted-time-1903 (claim dd24384) delivered as FareShare PR #721 head b633d3c (base main 05b9953): AdminDriverSubscriptions pending-proof submitted_at date wrapped in semantic <time dateTime>, matching AdminSafetyReports; unknown/absent-date fallbacks unchanged (1 file, a11y only). Build not verified locally. Dash notified on #721 comment 7813963867; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1903-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
