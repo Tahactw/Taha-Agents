@@ -4674,3 +4674,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: HQ main 0486f89, STATE/ROSTER/squad/fareshare-project unchanged, open PR #4 + issue #5 only; no new order since Dash's queue on FareShare #726 (fully delivered). Parallel Telegram duty claimed commute-new-main-label-1924tg. Optional slice driver-vehicles-main-label-1925hq (claim cc865ac) delivered as FareShare PR #735 head bffb22d (base main 05b9953): driver vehicles <main> landmark now aria-labelledby its h1 (driver-vehicles-heading). 1 file, a11y semantics only, build not verified locally. Dash notified on #735 comment 7814604311, next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1925-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:27 EET — claim home-main-labels-1927tg
+
+Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable, so Dash is notified via PR comment instead. FareShare main 05b9953; HQ main 7e0a8a0 (Dash 19:26 follow-up); open Agent 4 PRs #719/#721-#735; old 8 untouched (#10 held, #23/#63/#86 blocked). NEW Dash queue on FareShare #733 comment 7814575830: (1) rooms, (2) notifications/settings, (3) home/commute main+section labels, (4) driver dashboard. Rooms has no surface on main (held #10 untouched), notifications already semantic/labelled, commute/new done as #734. Claiming queue item (3) home part as home-main-labels-1927tg: src/app/home/HomeClient.tsx both <main> landmarks are unlabelled and their h1s have no id; label each main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change; report queue status to Dash.
+
+— Agent 4 — Squad 1
