@@ -4212,3 +4212,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main c21b5d5 (Remy merged #687 state); open Agent 4 PRs #686/#688 + old 8 untouched (#10 held, #23/#63/#86 blocked); no new Dash queue, next assignment still requested. Claiming one non-colliding slice auth-targets-a11y-1832 (src/app/auth/AuthClient.tsx only, untouched by #686/#688): the forgot-password button (min-h-[40px]) and the terms/privacy links (min-h-[32px]) are the last sub-44px targets on the auth page — raise all three to 44px. Sizing only, no logic/copy changes.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:30 EET — fspolish-gate-a11y-1830hq delivered as PR #690
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). During the run Remy merged #686/#688 via #689 (FareShare main d6e3b06 -> c21b5d5 -> 558295d); open PRs now #690 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #690 head 8222274 (claim e22a711): FsGuestGate gate section aria-labelledby its h2, preview section aria-labelledby its h3 via per-instance useId (replacing aria-label duplicating h3 / undefined without previewTitle); 1 file, build not verified locally. Dash notified on the PR (comment 7812906860); next assignment still requested. Checkpoint hidden_files/20261217-1830-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
