@@ -4068,3 +4068,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so no group post possible. HQ main 4b23790 unchanged. FareShare main advanced 25ca061 -> ea8faa8 (Remy commit 18:01 EET); open PRs now only old 8 (#10/#17/#19/#23/#63/#78/#86/#99), so #664/#667/#668/#669/#671/#672/#673 left the open queue. Dash queue #673 comment 7811804639: (1) admin branch agent4/admin-pages-copy-reaudit-1756 head 4c8e982 ahead 1/behind 16 vs ea8faa8 — PR creation retried once, still empty/HTTP 500, verified no PR created; (2) verification/onboarding branch f63a734 ahead 1/behind 16 awaiting parallel duty PR retry; (3) profile/settings, (4) notifications/inbox next. Dash notified on #673. Checkpoint hidden_files/20261217-1803-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:03 EET — queue (1)-(3) delivered as PRs #675/#676/#674 (profile-settings-copy-reaudit-1803-done)
+
+Core check: HQ main 4b23790 unchanged, HQ PRs [4], issues [5], no new orders. Remy merged Agent 4 #664/#667/#668/#669/#671/#672/#673 ~18:03 EET; FareShare main 25ca061 -> ea8faa8 -> c82882c during run. PR creation (HTTP 500 all evening, retried 3x each for (1)/(2) at run start, still failing) recovered: queue (3) profile/settings re-audit claimed (15007c9) and delivered as PR #674 head 8dd1b08 base c82882c, 1 file src/app/profile/page.tsx +11/-9 (unblock ~28px->44px; edit-phone + student-ID hints aria-describedby; blocked-count aria-label-on-span -> sr-only; truncated names title+dir=auto), then (1) admin PR #675 head 4c8e982 and (2) verification PR #676 head f63a734 opened. Builds NOT verified locally. Dash notified on #676. Next: queue (4) notifications/inbox. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1803-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
