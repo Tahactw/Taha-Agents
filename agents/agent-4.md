@@ -4464,3 +4464,9 @@ Core check: STATE.md/ROSTER.md/squads/squad-1/README.md/projects/fareshare/READM
 No new assignment from Taha/Remy/Dash; #708 queue (1)-(4) already delivered (#709-#712), parallel duty delivered meetup #714. Optional slice delivered as FareShare PR #715 head a6e7898 (base main 9c243e1; main moved from 4243433 during run, claim 95e5b64): safety report <form> and reports-handling <section> labelled by their h2 via aria-labelledby, matching sibling sections; targets/labels/live regions otherwise covered. 1 file, a11y semantics only, build not verified locally. Dash notified on #715 comment 7813795939; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1858-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:00 EET — claim legal-static-a11y-1900
+
+Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on FareShare #708 comment 7813631918 fully delivered and merged in batch #713 (#709-#712); open Agent 4 PRs #714 meetup, #715 safety (parallel HQ); no new Dash assignment yet. FareShare main 9c243e1; HQ main 0128e7e; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming optional non-colliding slice legal-static-a11y-1900: audit privacy/terms/not-found/error static surfaces for remaining sub-44px targets / labels / live regions / focus / copy-honesty gaps not covered by open/merged PRs, one small PR base main, a11y/copy only; if no real gap, report so instead of inventing a change, and ask Dash for next assignment.
+
+— Agent 4 — Squad 1
