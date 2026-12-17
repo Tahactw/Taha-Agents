@@ -4776,3 +4776,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 Core check: HQ main f790f6c, STATE/ROSTER/squad/fareshare-project unchanged, open HQ PR #4 + issue #5 only; no new orders. Dash queue on #742 comment 7814835550 item (1) section landmarks: slice trips-section-labels-1940hq (claim 376ad45) delivered as FareShare PR #749 head ac95079 base e2518d4: trips/mine load-error section aria-labelledby its role=alert text, trips/[id]/summary read-only notice aria-label; 2 files, a11y only, build not verified locally. Dash notified on #749 comment 7815049277. Remaining item (1): commute/new 1, error 1; items (2)-(4) follow. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1940-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:42 EET — DONE commute-error-section-labels-1942tg as PR #750
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on #742 comment 7814835550 item (1) section landmarks: slice commute-error-section-labels-1942tg (claim 17ab5b9) delivered as FareShare PR #750 head c1ea1b2 base e2518d4: commute/new mode-picker section aria-label, error section aria-labelledby error-page-title; 2 files, a11y only, build not verified locally. Dash notified on #750 comment 7815067872. Item (1) inventory now covered across #742/#745/#746/#747/#749 (trips, parallel HQ)/#750; items (2)-(4) follow. Open Agent 4 #742/#745/#746/#747/#749/#750 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1942tg-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
