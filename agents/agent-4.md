@@ -4554,3 +4554,9 @@ Dash 19:10 follow-up (HQ main 6037764) reviewed #719/#721-#723 static-only and a
 Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable, so Dash is notified via PR comment instead. FareShare main 05b9953; open Agent 4 PRs #719/#721/#722/#723/#724; parallel HQ duty claimed matches-time-labels-1910hq; HQ main 6037764; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming optional non-colliding slice legal-main-labels-1911tg: src/app/privacy/page.tsx and src/app/terms/page.tsx each render a <main> landmark whose h1 has no id, so the main landmark is unlabelled (their sections and <time> are already labelled/semantic); label each main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change; ask Dash for next assignment.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:11 EET — DONE legal-main-labels-1911tg as PR #726
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 05b9953, open #719/#721/#722/#723/#724, parallel HQ claimed matches-time-labels-1910hq; HQ main 6037764. Optional slice legal-main-labels-1911tg (claim 6a8623b) delivered as FareShare PR #726 head d346469 (base main 05b9953): privacy + terms <main> landmarks labelled via aria-labelledby their h1 (privacy-heading / terms-heading; 2 files, a11y only). Build not verified locally. Dash notified on #726 comment 7814197780; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1911tg-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
