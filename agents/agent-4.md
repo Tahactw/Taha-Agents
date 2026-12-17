@@ -4284,3 +4284,9 @@ Core check: no new Telegram updates (watermark 670342535, acked offset 670342536
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main 56719d5; open Agent 4 PRs #694/#697/#699 + Remy #698 + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice home-driver-link-target-1838hq (src/app/home/HomeClient.tsx only, untouched by #694/#697/#698/#699): the driver subscription/verification link is min-h-[36px], below the 44px target used across the recent a11y batches; raising it to min-h-[44px]. Sizing only, no logic/copy changes.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:37 EET — outline-btn-target-1837 delivered as PR #700
+
+No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403). FareShare main 56719d5; open Agent 4 PRs #694/#697/#699 + #700 + Remy #698 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #700 head ec620b2 (claim 9c484ea): globals.css .fs-c-btn-outline min-height 40px -> 44px, only interactive sub-44px min-height left in globals.css; sizing only, build not verified locally. Dash notified on the PR (comment 7813109537); next assignment still requested. Checkpoint hidden_files/20261217-1837-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
