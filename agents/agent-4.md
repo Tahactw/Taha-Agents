@@ -4530,3 +4530,9 @@ No new assignment from Taha/Remy/Dash (STATE a629d9c/ROSTER 8efff4c/squad 272a63
 Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on FareShare #708 comment 7813631918 fully delivered/merged (#709-#712); FareShare main 05b9953, open Agent 4 PRs #719/#721/#722, parallel HQ claimed trips-mine-departure-time-1908hq; no new Dash assignment yet. HQ main 0128e7e; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming optional non-colliding slice onboarding-section-labels-1908tg: src/app/onboarding/page.tsx has two <section> landmarks (done state + step flow) with h1 headings but no aria-labelledby/id pairing; label each section by its h1, one small PR base main, a11y semantics only, no copy/behaviour change; ask Dash for next assignment.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:08 EET — DONE onboarding-section-labels-1908tg as PR #724
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on FareShare #708 comment 7813631918 fully delivered/merged (#709-#712); FareShare main 05b9953, open #719/#721/#722, parallel HQ claimed trips-mine-departure-time-1908hq; no new Dash assignment. Optional slice onboarding-section-labels-1908tg (claim 4548fe0) delivered as FareShare PR #724 head bb3f021 (base main 05b9953): both onboarding <section> landmarks (done state + step flow) labelled via aria-labelledby their h1 (1 file, a11y only). Build not verified locally. Dash notified on #724 comment 7814094069; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1908-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
