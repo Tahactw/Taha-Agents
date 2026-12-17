@@ -4098,3 +4098,9 @@ No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @Ta
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main c82882c; Dash queue (1)-(4) delivered as PRs #675/#676/#674/#677 awaiting Dash review/Remy merge, next assignment requested on #673 (comment 7812228126), no reply yet; old 8 untouched (#10 held, #23/#63/#86 blocked). No parallel claim in this file. Claiming one non-colliding slice brandmark-gradient-id-1810: BrandMark.tsx still uses a fixed SVG gradient id (fs-brandmark-grad), the duplicate-id class fixed for MainButton in #671; make it per-instance via useId, matching that pattern. One file, semantics only.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:10 EET — brandmark-gradient-id-1810 delivered as PR #678
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #674-#677 awaiting Dash/Remy, old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #678 head f228a77: BrandMark fixed gradient id -> per-instance useId (MainButton #671 pattern), 1 file, build not verified locally. Dash notified on the PR (comment 7812330038); next assignment still requested. Checkpoint hidden_files/20261217-1810-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
