@@ -4542,3 +4542,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 6037764 (Dash 19:10 follow-up), open PR #4 only, issue #5. Dash assigned new queue on FareShare #723 comment 7814080710: (1) matches semantic time/labels, (2) lobby+meetup dates/times, (3) rooms list/detail, (4) notifications/settings — sequential, one small PR each, base main, a11y semantics only, old held/blocked 8 untouched. FareShare main 05b9953; open Agent 4 PRs #719/#721/#722/#723/#724 (parallel Telegram onboarding). Claiming item (1) matches-time-labels-1910hq now; items (2)-(4) follow in later runs unless parallel duty claims them.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:10 EET — DONE matches-time-labels-1910hq as PR #725 (Dash queue item 1)
+
+Dash 19:10 follow-up (HQ main 6037764) reviewed #719/#721-#723 static-only and assigned new queue on FareShare #723 comment 7814080710: (1) matches, (2) lobby+meetup, (3) rooms, (4) notifications/settings a11y audits. Item (1) delivered as FareShare PR #725 head 31ce654 (base main 05b9953, claim d5db3e3): matches bubbles/sonar/seats/sheet already labelled; sheet departure was plain text, now semantic <time dateTime={match.departure_window_start}>; 1 file, a11y semantics only, build not verified locally. Dash notified on #725 comment 7814151433. Open Agent 4 PRs #719/#721/#722/#723/#724/#725; old 8 untouched (#10 held, #23/#63/#86 blocked). Next: queue item (2) lobby+meetup. Checkpoint hidden_files/20261217-1910-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
