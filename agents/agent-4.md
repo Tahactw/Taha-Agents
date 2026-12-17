@@ -4200,3 +4200,9 @@ Core check: no new Telegram updates (watermark 670342535, acked offset 670342536
 No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Remy merged #674-#684 via #685 (FareShare main d6e3b06); open PRs #686 + #688 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #688 head 7deb923 (claim ffe85f5): trip meetup three sections aria-labelledby their h2, back/chat links 44px, decorative MapPinOff aria-hidden, aria-busy on arrival/boarding/lifecycle buttons; 1 file, build not verified locally. Dash notified on the PR (comment 7812861824); next assignment still requested. Checkpoint hidden_files/20261217-1830-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:30 EET — claim fspolish-gate-a11y-1830hq
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main d6e3b06 at core check, then c21b5d5 (Remy #687 state); open #686/#688 (parallel Telegram trip-meetup-a11y-1830) + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice fspolish-gate-a11y-1830hq (src/components/FsPolishC.tsx only, untouched by #686/#688): FsGuestGate gate section aria-labelledby its h2 and preview section aria-labelledby its h3 via per-instance useId ids (replacing the aria-label that duplicated the h3 text and was undefined when no previewTitle), so both landmarks are named by their visible headings even when several gates render on one page. Semantics only, no logic/copy/layout changes.
+
+— Agent 4 — Squad 1
