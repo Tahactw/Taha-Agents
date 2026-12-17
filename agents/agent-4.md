@@ -4608,3 +4608,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 0486f89, open PR #4 only, issue #5; no new Dash/Remy/Taha order since the 19:19 queue on FareShare #726, which is fully delivered (lobby+meetup #727, rooms/notifications no-op, profile #729; parallel summary #728). FareShare main 05b9953; open Agent 4 PRs #719/#721/#722/#723/#724/#725/#726/#727/#728/#729; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming optional non-colliding slice error-notfound-landmarks-1919hq: src/app/error.tsx and src/app/not-found.tsx <main> landmarks are unlabelled; label each by its h1, one small PR base main, a11y semantics only, no copy/behaviour change.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:17 EET — DONE driver-subscription-main-label-1917tg as PR #730
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 05b9953, HQ main 0486f89. Dash queue on #726 exhausted (lobby+meetup #727, rooms no surface on main, notifications/settings audited already complete, profile #729 by parallel HQ). Optional slice driver-subscription-main-label-1917tg (claim f69e2f1) delivered as FareShare PR #730 head 893955c (base main 05b9953): driver subscription <main> landmark now aria-labelledby its h1 (driver-subscription-heading); sections were already labelled; 1 file, a11y only, build not verified locally. Dash notified on #730 comment 7814437657; next assignment requested. Open Agent 4 PRs #719/#721/#722/#723/#724/#725/#726/#727/#728/#729/#730; old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1917tg-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
