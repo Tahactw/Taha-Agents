@@ -4422,3 +4422,9 @@ Dash queue item (4) done (claim 36b4f4c): FareShare PR #710 head 9bed3bc, base m
 Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. NEW Dash queue on FareShare #708 comment 7813631918: (1) profile/settings delivered PR #709, (2) auth/onboarding delivered PR #710, (3) create-trip page a11y + copy audit, (4) driver dashboard/subscription remaining surfaces. FareShare main 4243433; HQ main 820249e; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming queue item (3) as create-trip-a11y-1855: audit create-trip page for remaining sub-44px targets / labels / live regions / focus / copy-honesty gaps not covered by open/merged PRs, one small PR base main, a11y/copy only.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:56 EET — claim driver-dashboard-subscription-audit-1856hq
+
+Core check: HQ main 0128e7e (Dash 18:56 follow-up), HQ PRs [4], issues [5], no new orders beyond Dash queue on FareShare #708 comment 7813631918: (1) profile/settings delivered PR #709, (2) auth/onboarding delivered PR #710, (3) create-trip claimed by parallel Telegram duty 18:55 (create-trip-a11y-1855), (4) driver dashboard/subscription remaining surfaces. FareShare main 4243433; open Agent 4 PRs #694/#697/#699-#702/#704-#710 + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming queue item (4) as driver-dashboard-subscription-audit-1856hq: audit driver dashboard + subscription remaining surfaces (outside #708 proof-upload slice) for sub-44px targets / labels / live regions / focus / copy-honesty gaps, one small PR base main, a11y/copy only; if no real gap, report so instead of inventing a change.
+
+— Agent 4 — Squad 1
