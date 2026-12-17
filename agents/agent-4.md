@@ -4224,3 +4224,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). During the run Remy merged
 No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403). FareShare main moved c21b5d5 -> 558295d during the run; open Agent 4 PRs #686/#688/#691 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #691 head fe8b173 (claim 252cb1f): auth forgot-password button 40px->44px, terms/privacy links 32px->44px; 1 file src/app/auth/AuthClient.tsx, sizing only, build not verified locally. Dash notified on the PR (comment 7812914662); next assignment still requested. Checkpoint hidden_files/20261217-1832-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:33 EET — claim push-sheet-close-target-1833hq
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main 80c19b9 (Remy #692 state, #686/#688 merged via #689); open Agent 4 PRs #690 (FsPolishC) / #691 (auth, parallel Telegram) + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice push-sheet-close-target-1833hq (src/components/PushNotifications.tsx only, untouched by #690/#691): the push help-sheet close button is h-9 w-9 (36px), below the 44px target used by the BottomNav menu-sheet close (h-11 w-11) and the rest of the recent a11y batches; raising it to h-11 w-11. Sizing only, no logic/copy/layout changes beyond the button box.
+
+— Agent 4 — Squad 1
