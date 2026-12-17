@@ -4788,3 +4788,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: HQ main f790f6c, STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged, open HQ PR #4 + issue #5 only, dash.md latest follow-up 19:34 EET; no new orders. FareShare main e2518d4, open Agent 4 #742/#745/#746/#747/#749/#750 + old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue on FareShare #742 comment 7814835550 item (1) section landmarks inventory covered across #742/#745/#746/#747/#749/#750. Item (2) fieldset/legend audit of 63 tsx on main: only 1 fieldset (trips/[id]/summary, has legend), no radio/checkbox inputs, commute/new 7 toggle groups and onboarding 2 radiogroups already labelled; one gap: admin/verifications reject-reason aria-pressed chips sit in an unlabelled div. Claiming slice reject-chips-group-label-1943hq: give that chip container role=group with aria-label and aria-describedby its existing hint, one small PR base main, a11y semantics only, no copy/behaviour change.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:43 EET — DONE reject-chips-group-label-1943hq as PR #752
+
+Core check: HQ main f790f6c, STATE/ROSTER/squad/fareshare-project unchanged, open HQ PR #4 + issue #5 only; no new orders. Dash queue on #742 comment 7814835550 item (2) fieldset/legend audit: 63 tsx audited, only 1 fieldset (has legend), no radio/checkbox inputs, commute/new + onboarding groups labelled; slice reject-chips-group-label-1943hq (claim 39ca8b6) delivered as FareShare PR #752 head 8292e15 base 1a2cece (main advanced from e2518d4 mid-run): admin/verifications reject-reason chips now in role=group with aria-label + aria-describedby hint; 1 file, a11y only, build not verified locally. Dash notified on #752 comment 7815172237. Next items (3) dialog aria-label, (4) nav labels. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1943-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
