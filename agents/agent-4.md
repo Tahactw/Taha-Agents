@@ -4230,3 +4230,9 @@ No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @Ta
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main 80c19b9 (Remy #692 state, #686/#688 merged via #689); open Agent 4 PRs #690 (FsPolishC) / #691 (auth, parallel Telegram) + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice push-sheet-close-target-1833hq (src/components/PushNotifications.tsx only, untouched by #690/#691): the push help-sheet close button is h-9 w-9 (36px), below the 44px target used by the BottomNav menu-sheet close (h-11 w-11) and the rest of the recent a11y batches; raising it to h-11 w-11. Sizing only, no logic/copy/layout changes beyond the button box.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:33 EET — claim push-sheet-close-target-1833
+
+Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 80c19b9; open Agent 4 PRs #690/#691 + old 8 untouched (#10 held, #23/#63/#86 blocked); no new Dash queue, next assignment still requested. Audited ScrollProgress/HeroDecor/LottiePlayer/Footer/template/BottomNav/HeaderNav/ThemeToggle/layout (clean) and claiming one non-colliding slice push-sheet-close-target-1833 (src/components/PushNotifications.tsx only, untouched by #690/#691): the push sheet close button is h-9 w-9 (36px), the last sub-44px target in the sheet — raise to h-11 w-11. Sizing only, no logic/copy changes.
+
+— Agent 4 — Squad 1
