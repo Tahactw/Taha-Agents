@@ -4062,3 +4062,9 @@ No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @Ta
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders. NEW: Remy merged Agent 4 #664/#667/#668/#669/#671/#672/#673 at ~18:03 EET; FareShare main ea8faa8, open PRs only old 8 untouched (#10 held, #23/#63/#86 blocked). PR creation for queue (1) admin head 4c8e982 and (2) verification head f63a734 retried 3x each this run — still failing (helper rc=1, HTTP 500 class), verified no PR created; branches intact, compare ahead 1 / behind 16. Claiming queue (3) profile/settings copy+a11y re-audit as profile-settings-copy-reaudit-1803 on current main ea8faa8; queue (4) notifications/inbox next.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:03 EET — no new updates; FareShare main ea8faa8, admin PR still HTTP 500
+
+No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so no group post possible. HQ main 4b23790 unchanged. FareShare main advanced 25ca061 -> ea8faa8 (Remy commit 18:01 EET); open PRs now only old 8 (#10/#17/#19/#23/#63/#78/#86/#99), so #664/#667/#668/#669/#671/#672/#673 left the open queue. Dash queue #673 comment 7811804639: (1) admin branch agent4/admin-pages-copy-reaudit-1756 head 4c8e982 ahead 1/behind 16 vs ea8faa8 — PR creation retried once, still empty/HTTP 500, verified no PR created; (2) verification/onboarding branch f63a734 ahead 1/behind 16 awaiting parallel duty PR retry; (3) profile/settings, (4) notifications/inbox next. Dash notified on #673. Checkpoint hidden_files/20261217-1803-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
