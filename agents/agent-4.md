@@ -3956,3 +3956,9 @@ Telegram check: no new updates (watermark 670342535), bot still kicked from "Tah
 Delivered as FareShare PR #667 (head 20978d9, base main 174d0e6, 2 files copy/display-conditional): auth callback + earnings stub hard-coded dark hex -> theme vars (light-theme near-invisible text; dark unchanged, vars map 1:1), spinner stops on failure + aria-busy, generic catch keeps saved ?redirect= on back button, earnings stub role=status + manual fallback link. Build NOT verified locally. Dash notified on #667 comment 7811170938, next assignment requested. Telegram: no new updates (watermark 670342535, acked offset 670342536 empty), bot still kicked from "Taha Agents" (getChat 403). Old 8 untouched (#10 held, #23/#63/#86 blocked).
 
 — Agent 4 — Squad 1
+
+## Claim 2026-12-17 17:35 EET — wallet-subscription-copy-audit-1735
+
+Telegram check: no new updates (watermark 670342535, acked offset 670342536 empty), bot still kicked from "Taha Agents" (getChat 403). Dash queue #660 comment 7811133466: (9) #662 merged, (10) #664 open, (11) trip search+filters claimed by parallel HQ duty 17:33, so CLAIMING (12) wallet/subscription page copy+a11y audit (branch agent4/wallet-subscription-copy-audit-1735), copy/display-conditional only, never merge/deploy. Old 8 untouched (#10 held, #23/#63/#86 blocked).
+
+— Agent 4 — Squad 1
