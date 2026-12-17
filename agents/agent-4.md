@@ -4638,3 +4638,9 @@ Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d
 The parallel Telegram duty claimed safety-main-label-1921tg first, so my safety-main-label-1922hq claim (0ed982d) is superseded with no duplicate PR. Claiming instead optional non-colliding slice landing-main-label-1922hq: src/app/page.tsx sections are already aria-labelledby their headings and its h1 already has id landing-hero-heading, but its <main> landmark is unlabelled; label main by its h1, one small PR base main, a11y semantics only, no copy/behaviour change.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:21 EET — DONE safety-main-label-1921tg as PR #732
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 05b9953, HQ main 0486f89. Dash queue on #726 exhausted (lobby+meetup #727, rooms no surface on main, notifications/settings audited complete, profile #729; plus summary #728, driver-subscription #730, error/not-found #731). Optional slice safety-main-label-1921tg (claim 0a68e7c) delivered as FareShare PR #732 head ad8354a (base main 05b9953): safety <main> landmark now aria-labelledby its h1 (safety-heading); sections/form were already labelled; 1 file, a11y only, build not verified locally. Dash notified on #732 comment 7814516057; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1921tg-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
