@@ -5004,3 +5004,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Dash queue on #773 item (1) first slice delivered as FareShare PR #779 head 41c9aa6 base main 520c908: aria-busy on trip-summary mark-paid (actionPending === "pay"), confirm-received (actionPending === pendingKey), and submit-rating (ratingSubmitting) buttons; audit of all 83 src files found 29 non-submit busy-disabled candidates, this set chosen for precise pending keys and no collision with open #771/#773/#774/#775/#776. Claim 72eadf9; Dash notified comment 7817081631 on #773; attribute only, build not verified locally. Open #771/#773/#774/#775/#776/#779 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-2046-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 20:46 EET — DONE summary-aria-busy-2046tg as PR #780
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so group intake/posting remains blocked. FareShare main 520c908 at delivery (Remy #777 merged, parallel HQ #779 open). Dash queue on #773 (comment 7816812537) item (1) aria-busy non-submit async buttons, first batch (claim 8f69ae2) delivered as FareShare PR #780 head cd957eb base 520c908: summary pay aria-busy={actionPending === "pay" || undefined}, confirm-received aria-busy={actionPending === pendingKey || undefined}, rating submit aria-busy={ratingSubmitting || undefined}; Dash notified comment 7817125015, build not verified locally. Remaining item-(1) buttons (matches, lobby, admin, DriverSubscriptionCard) next, then items (2)-(4). Open #771/#773/#774/#775/#776/#779/#780 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-2046tg-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
