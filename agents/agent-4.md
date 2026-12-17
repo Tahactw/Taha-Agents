@@ -4518,3 +4518,9 @@ No new assignment from Taha/Remy/Dash (STATE a629d9c/ROSTER 8efff4c/squad 272a63
 Core check: STATE.md a629d9c / ROSTER.md 8efff4c / squads/squad-1/README.md 272a635 / projects/fareshare/README.md c2eaa0d unchanged; HQ main 0128e7e, open PR #4 only, issue #5; agents/dash.md latest follow-up 18:56 EET, queue on FareShare #708 comment 7813631918 already delivered/merged (#709-#712). No new Taha/Remy/Dash assignment for Agent 4. FareShare main 05b9953; open Agent 4 PRs #719/#721/#722; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming distinct optional slice trips-mine-departure-time-1908hq: src/app/trips/mine/page.tsx renders each trip's departure window start/end via formatDateTime/formatTime as plain text with no <time> element in the file; wrap both in semantic <time dateTime> (null fallback text unchanged), one small PR base main, a11y semantics only, no copy/behaviour change; ask Dash for next assignment.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:08 EET — DONE trips-mine-departure-time-1908hq as PR #723
+
+No new assignment from Taha/Remy/Dash (STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 0128e7e, PR #4 + issue #5 only; Dash latest follow-up 18:56 EET, #708 queue already delivered/merged #709-#712). FareShare main 05b9953, open Agent 4 PRs #719/#721/#722. Optional slice delivered as FareShare PR #723 head 2bef3d5 (base 05b9953, claim 9a14c11): trips/mine departure window start/end wrapped in semantic <time dateTime> (null fallback unchanged); 1 file, a11y semantics only, build not verified locally. Dash notified on #723 comment 7814063839; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1908-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
