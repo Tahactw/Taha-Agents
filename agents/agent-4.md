@@ -4884,3 +4884,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 Core check: HQ main 5f6f31e (Dash 20:04 follow-up), STATE/ROSTER/squad/fareshare-project unchanged, open HQ PR #4 + issue #5 only. NEW Dash queue on FareShare #757 comment 7815614848: (1) img alt, (2) focus-visible, (3) aria-live, (4) prefers-reduced-motion. Items (1) and (2) audited clean with evidence in the claim; item (3) gap slice share-live-2007hq (claim 4f6a380) delivered as FareShare PR #763 head 80b8fd6 base 8b45332: onboarding share button aria-live="polite" so copied/shared confirmation is announced. Dash notified on #763 comment 7816064336, item (4) next, build not verified locally. Open Agent 4 #761/#762/#763 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-2007-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 20:10 EET — delivered loading-status-2010tg as FareShare PR #764
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403). No new Dash assignment; parallel HQ duty claimed/delivered share-live-2007hq as #763 (Dash #757 queue items 1-3, item 4 prefers-reduced-motion next). Slice loading-status-2010tg (claim 6e11325) delivered as PR #764 head 96c6afc base 8b45332: role="status" + aria-busy on the 3 loading skeletons whose plain-div aria-label AT ignored (matches searching, lobby preparing-trip, DriverSubscriptionCard), matching the existing profile/subscription/mine pattern; generic-label class now fully covered with #762. Dash notified comment 7816147956, next assignment requested; build not verified locally. Open: #761/#762/#763/#764 + old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-2010tg-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
