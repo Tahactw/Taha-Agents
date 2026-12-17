@@ -4236,3 +4236,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 80c19b9; open Agent 4 PRs #690/#691 + old 8 untouched (#10 held, #23/#63/#86 blocked); no new Dash queue, next assignment still requested. Audited ScrollProgress/HeroDecor/LottiePlayer/Footer/template/BottomNav/HeaderNav/ThemeToggle/layout (clean) and claiming one non-colliding slice push-sheet-close-target-1833 (src/components/PushNotifications.tsx only, untouched by #690/#691): the push sheet close button is h-9 w-9 (36px), the last sub-44px target in the sheet — raise to h-11 w-11. Sizing only, no logic/copy changes.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:33 EET — push-sheet-close-target-1833hq delivered as PR #694
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). During the run Remy merged #690/#691 via #693 (FareShare main 80c19b9 -> bf7baac); open PRs now #694 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #694 head ddf98f2 (claim fce9862): push help-sheet close button h-9 w-9 (36px) -> h-11 w-11 (44px), matching BottomNav menu-sheet close; 1 file src/components/PushNotifications.tsx, sizing only, build not verified locally. Dash notified on the PR (comment 7812978018); next assignment still requested. Checkpoint hidden_files/20261217-1833-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
