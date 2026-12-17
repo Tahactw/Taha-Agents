@@ -4536,3 +4536,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue on FareShare #708 comment 7813631918 fully delivered/merged (#709-#712); FareShare main 05b9953, open #719/#721/#722, parallel HQ claimed trips-mine-departure-time-1908hq; no new Dash assignment. Optional slice onboarding-section-labels-1908tg (claim 4548fe0) delivered as FareShare PR #724 head bb3f021 (base main 05b9953): both onboarding <section> landmarks (done state + step flow) labelled via aria-labelledby their h1 (1 file, a11y only). Build not verified locally. Dash notified on #724 comment 7814094069; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1908-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:10 EET — claim matches-time-labels-1910hq (Dash queue item 1)
+
+Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 6037764 (Dash 19:10 follow-up), open PR #4 only, issue #5. Dash assigned new queue on FareShare #723 comment 7814080710: (1) matches semantic time/labels, (2) lobby+meetup dates/times, (3) rooms list/detail, (4) notifications/settings — sequential, one small PR each, base main, a11y semantics only, old held/blocked 8 untouched. FareShare main 05b9953; open Agent 4 PRs #719/#721/#722/#723/#724 (parallel Telegram onboarding). Claiming item (1) matches-time-labels-1910hq now; items (2)-(4) follow in later runs unless parallel duty claims them.
+
+— Agent 4 — Squad 1
