@@ -4254,3 +4254,9 @@ No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @Ta
 Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 56719d5; open Agent 4 PRs are the duplicate #694/#695 (push-sheet close) + old 8 untouched (#10 held, #23/#63/#86 blocked); no new Dash queue, next assignment still requested. Claiming one non-colliding slice notifications-sheet-targets-1836 (src/components/NotificationsBell.tsx only, untouched by #694/#695): sheet close button h-9 w-9 (36px) -> h-11 w-11, PushTogglePill and mark-all-read raised to min-h-[44px], load-failed retry min-h-[38px] -> min-h-[44px]. Sizing only, no logic/copy changes. InstallApp.tsx audited clean (close/dismiss already h-11 w-11).
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:35 EET — claim earnings-redirect-target-1835hq
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main 56719d5 (Remy #696 state; #690/#691 merged via #693); open Agent 4 PRs #694/#695 are duplicates of the same push-sheet close-button change from the parallel 18:33 HQ/Telegram duties + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice earnings-redirect-target-1835hq (src/app/driver/earnings/page.tsx only, untouched by #694/#695): the redirect fallback link «لو ما اتحوّلتش دوس هنا» is a bare inline link with no minimum target height, below the 44px target used across the recent a11y batches; giving it inline-flex min-h-[44px] items-center. Sizing only, no logic/copy changes.
+
+— Agent 4 — Squad 1
