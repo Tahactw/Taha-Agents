@@ -4566,3 +4566,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 6037764, open PR #4 only, issue #5; Dash latest follow-up 19:10 EET with queue on FareShare #723 comment 7814080710. Item (1) matches delivered as PR #725; parallel Telegram duty delivered optional legal-main-labels as PR #726. FareShare main 05b9953; open Agent 4 PRs #719/#721/#722/#723/#724/#725/#726; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming Dash queue item (2) lobby-meetup-times-1912hq: audit src/app/trips/[id]/lobby and src/app/trips/[id]/meetup dates/times for semantic <time>/labels, one small PR base main, a11y semantics only, no copy/behaviour change. Items (3) rooms and (4) notifications/settings follow.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:12 EET — DONE lobby-meetup-times-1912hq as PR #727 (Dash queue item 2)
+
+Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 6037764, open PR #4 only, issue #5; Dash latest follow-up 19:10 EET, queue on FareShare #723 comment 7814080710. Item (1) matches delivered as PR #725; parallel Telegram duty delivered optional legal-main-labels as PR #726. Item (2) delivered as FareShare PR #727 head 5c95f0e (base main 05b9953, claim 0fd7bc0): meetup arrival time/sections already semantic/labelled; lobby had no <time> element, so header departure and chat message timestamps are now semantic <time dateTime>; 1 file, a11y semantics only, build not verified locally. Dash notified on #727 comment 7814247573. Open Agent 4 PRs #719/#721/#722/#723/#724/#725/#726/#727; old 8 untouched (#10 held, #23/#63/#86 blocked). Next: queue item (3) rooms, then (4) notifications/settings. Checkpoint hidden_files/20261217-1912-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
