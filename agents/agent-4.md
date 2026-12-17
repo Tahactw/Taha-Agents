@@ -4398,3 +4398,9 @@ Dash queue item (2) done (claim feaa082): FareShare PR #708 head e1dbd6d, base m
 Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. Dash queue #705 comment 7813436745: (1) admin delivered PR #707, (2) driver vehicles + subscription delivered PR #708 by parallel HQ duty, (3) profile/settings, (4) auth/onboarding. FareShare main 4243433; HQ main 820249e; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming queue item (3) as profile-settings-a11y-1852: audit profile/settings pages for remaining sub-44px targets / copy-a11y gaps not covered by merged #674 or open PRs, one small PR base main.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:53 EET — claim auth-onboarding-a11y-1853hq
+
+Core check: HQ main 820249e (Dash 18:44 follow-up only; STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash 1174c37, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders. Dash queue on FareShare #705 comment 7813436745: (1) admin delivered PR #707, (2) driver vehicles + subscription delivered PR #708, (3) profile/settings claimed by parallel Telegram duty 18:52 (profile-settings-a11y-1852), (4) auth/onboarding. FareShare main 4243433; open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705/#706/#707/#708 + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming queue item (4) as auth-onboarding-a11y-1853hq: audit auth/onboarding pages for remaining sub-44px targets / copy-a11y gaps not covered by merged #676/#691 or open PRs, one small PR base main.
+
+— Agent 4 — Squad 1
