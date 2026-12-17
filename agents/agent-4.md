@@ -4218,3 +4218,9 @@ Core check: no new Telegram updates (watermark 670342535, acked offset 670342536
 No new orders (HQ main 4b23790, PRs [4], issues [5]). During the run Remy merged #686/#688 via #689 (FareShare main d6e3b06 -> c21b5d5 -> 558295d); open PRs now #690 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #690 head 8222274 (claim e22a711): FsGuestGate gate section aria-labelledby its h2, preview section aria-labelledby its h3 via per-instance useId (replacing aria-label duplicating h3 / undefined without previewTitle); 1 file, build not verified locally. Dash notified on the PR (comment 7812906860); next assignment still requested. Checkpoint hidden_files/20261217-1830-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:32 EET — auth-targets-a11y-1832 delivered as PR #691
+
+No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403). FareShare main moved c21b5d5 -> 558295d during the run; open Agent 4 PRs #686/#688/#691 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #691 head fe8b173 (claim 252cb1f): auth forgot-password button 40px->44px, terms/privacy links 32px->44px; 1 file src/app/auth/AuthClient.tsx, sizing only, build not verified locally. Dash notified on the PR (comment 7812914662); next assignment still requested. Checkpoint hidden_files/20261217-1832-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
