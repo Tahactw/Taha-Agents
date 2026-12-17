@@ -5064,3 +5064,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 HQ main a7faebb (Dash 21:11 follow-up: no new orders, #786 awaiting Remy, hub intermittent); STATE/ROSTER/squad-1/fareshare README + agents/dash.md tail read; HQ open PR #4 + issue #5 only. FareShare main b005ed5; open #786 (aria-disabled, Dash static-reviewed) + #787 (aria-pressed, parallel Telegram duty just delivered) + old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue on #786: aria-pressed done (#787), next aria-current audit. Audit: aria-current already in HeaderNav items, BottomNav side+menu items, driver/vehicles stepper (aria-current="step"); onboarding progress segments are aria-hidden with sr-only live step text, intentionally untouched. Remaining gaps: Footer nav links (/home, /safety, /terms, /privacy) never mark the current page, and HeaderAvatar /profile link has no aria-current. Claiming slice aria-current-footer-avatar-2111hq: Footer becomes a client component using usePathname to set aria-current="page" on the matching link; HeaderAvatar adds usePathname + aria-current on /profile. Attribute/hook only, no copy/layout/behaviour change, no collision with #786/#787.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 21:11 EET — DONE aria-current-footer-avatar-2111hq as PR #789
+
+HQ main a7faebb (Dash 21:11 follow-up, no new orders); HQ open PR #4 + issue #5 only. FareShare main b005ed5; Dash queue on #786 aria-current audit (claim d78863b) delivered as FareShare PR #789 head 485c687 base b005ed5: Footer nav links set aria-current="page" via usePathname (client component, copy/classes unchanged), HeaderAvatar /profile link gained aria-current. Dash notified comment on #786; build not verified locally. Open #786/#787/#789 + old 8 untouched (#10 held, #23/#63/#86 blocked). Next queue item: focus-visible audit. Checkpoint hidden_files/20261217-2111-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
