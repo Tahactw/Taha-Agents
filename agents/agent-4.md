@@ -4836,3 +4836,9 @@ Core check: HQ main ce0c8b3 (Dash 19:50 follow-up), STATE a629d9c/ROSTER 8efff4c
 No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents". Dash queue #742 comment 7814835550 item (4) nav labels audit on 63 tsx: 5 nav landmarks all aria-labelled, aria-current on active items, skip link present, no nested main; only nit was HeaderNav/BottomNav sharing landmark name «التنقل الرئيسي». PR #756 head 6e22c26 base d377dae (main moved during run) renames BottomNav landmark to «التنقل الرئيسي السفلي»; claim c414a86; Dash notified comment 7815507680, items (1)-(4) complete, next assignment requested; build not verified locally.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:55 EET — DONE heading-hierarchy-faq-1955hq as PR #757
+
+Core check: HQ main ce0c8b3 (Dash 19:50 follow-up), STATE/ROSTER/squad/fareshare-project unchanged, open HQ PR #4 + issue #5 only. Dash queue on FareShare #752 comment 7815288971 item (4) heading-hierarchy audit: all 63 tsx audited, no h1->h3 skips anywhere, multiple h1s are mutually exclusive states, first-in-source h2s render under the page h1; slice heading-hierarchy-faq-1955hq (claim f64c5c2) delivered as FareShare PR #757 head e30f5c6 base d377dae (main advanced from 1a2cece mid-run): landing FAQ accordion buttons now wrapped in h3 under the section h2 (APG pattern), aria wiring unchanged. Dash notified on #757 comment 7815541547, next assignment requested, build not verified locally. Queue: (1) dialog #754, (2) nav parallel Telegram duty, (3) fieldset #752/#753, (4) #757. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1955-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
