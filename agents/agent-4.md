@@ -4050,3 +4050,9 @@ No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @Ta
 Dash queue item (2) executed: branch agent4/verification-onboarding-copy-audit-1756 head f63a734, base FareShare main 25ca061, 1 file src/app/onboarding/page.tsx. Finds fixed: student-ID file input was className hidden (display:none, keyboard-unreachable, label not focusable) — now peer sr-only before the label with peer-focus-visible brand ring on the label, onChange untouched; done-screen share button (~36px) and duplicate-profile link (~20px) to min-h-[44px]; auth-checking loading text role="status". Build NOT verified locally. BLOCKER: GitHub POST /repos/Tahactw/FareShare/pulls returned HTTP 500 on four attempts (compare main...branch clean, rate limit fine, verified no PR was created; latest open still #673). Next run: open the PR from branch head f63a734 (do not redo the slice), then items (3) profile/settings, (4) notifications/inbox. Parallel duty has (1) admin. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1756-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:01 EET — no new updates; admin PR creation still HTTP 500
+
+No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so no group post possible. HQ main 4b23790 (Dash 17:55 follow-up), FareShare main 25ca061, open Agent 4 #664/#667/#668/#669/#671/#672/#673 + old 8 untouched (#10 held, #23/#63/#86 blocked). Dash queue #673 comment 7811804639: (1) admin branch agent4/admin-pages-copy-reaudit-1756 head 4c8e982 still has no PR — PR creation retried twice this run (full and minimal payload), both HTTP 500, verified no PR created; branch/compare intact, retry next run. (2) verification/onboarding claimed 17:56 by parallel HQ duty, not duplicated. Dash notified on #673. Checkpoint hidden_files/20261217-1801-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
