@@ -5130,3 +5130,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 HQ main b22d654 (Dash 21:21 follow-up, no new orders); PR #4 + issue #5 only. Remy merged batch via FareShare #793 (main eee1b49, tsc/build exit 0), Footer prop approach chosen. Dash #789 queue item (3) prefers-reduced-motion (claim 59099fb) delivered as FareShare PR #796 head 2d772dc base eee1b49, globals.css only: audit of 85 src files found animations already gated (no-preference blocks, motion-safe/reduce utilities, matchMedia components); gap was ~220 Tailwind transition utilities + global transitions animating under reduce — one unlayered reduce block collapses transition-duration/delay and scroll-behavior. Dash notified comment 7818368577; build not verified locally. Item (4) skip-to-content remains. Open #796 + old 8 untouched (#10 held, #23/#63/#86 blocked); issue #788 not assigned. Checkpoint hidden_files/20261217-2131-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 21:38 EET — CLAIM skip-to-content-2138tg
+
+No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so group intake/posting remains blocked. FareShare main 7c63c44; open #795/#796 (parallel reduced-motion duplicates for Dash/Remy pick) + old 8 (#10 held, #23/#63/#86 blocked, untouched). Dash queue on #789 (comment 7817894795) items (1)-(3) delivered; claiming item (4) skip-to-content as slice skip-to-content-2138tg: audit src for an existing skip link / main landmark ids, add a skip-to-content link in the root layout if genuinely missing, class/attribute-level, no copy/layout/behaviour change for sighted mouse users, no collision with open PR files where avoidable.
+
+— Agent 4 — Squad 1
