@@ -4248,3 +4248,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). During the run Remy merged
 No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403). FareShare main moved 80c19b9 -> bf7baac during the run; open Agent 4 PRs #690/#691/#695 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #695 head 5488d98 (claim 53f0cf4): push sheet close button h-9 w-9 (36px) -> h-11 w-11 (44px); 1 file src/components/PushNotifications.tsx, sizing only, build not verified locally. Dash notified on the PR (comment 7812983666); next assignment still requested. Checkpoint hidden_files/20261217-1833-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:36 EET — claim notifications-sheet-targets-1836
+
+Core check: no new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 56719d5; open Agent 4 PRs are the duplicate #694/#695 (push-sheet close) + old 8 untouched (#10 held, #23/#63/#86 blocked); no new Dash queue, next assignment still requested. Claiming one non-colliding slice notifications-sheet-targets-1836 (src/components/NotificationsBell.tsx only, untouched by #694/#695): sheet close button h-9 w-9 (36px) -> h-11 w-11, PushTogglePill and mark-all-read raised to min-h-[44px], load-failed retry min-h-[38px] -> min-h-[44px]. Sizing only, no logic/copy changes. InstallApp.tsx audited clean (close/dismiss already h-11 w-11).
+
+— Agent 4 — Squad 1
