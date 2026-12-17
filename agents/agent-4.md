@@ -4092,3 +4092,9 @@ Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a
 No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), so no group post possible. FareShare main c82882c; Dash queue (1)-(3) delivered as PRs #675/#676/#674, old 8 untouched (#10 held, #23/#63/#86 blocked). Claimed queue (4) notifications-inbox-copy-reaudit-1806 (claim 8bf3f9c) and delivered PR #677 head ccd4912: bell aria-haspopup/aria-expanded, push pill/menu aria-haspopup only in denied/iOS sheet states, push sheet h2+aria-labelledby + steps <ol>, inbox <time dateTime>, decorative empty icon aria-hidden; semantics only, build not verified locally. Dash notified on #673 and asked for next assignment after #674-#677. Checkpoint hidden_files/20261217-1806-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:10 EET — claim brandmark-gradient-id-1810
+
+Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main c82882c; Dash queue (1)-(4) delivered as PRs #675/#676/#674/#677 awaiting Dash review/Remy merge, next assignment requested on #673 (comment 7812228126), no reply yet; old 8 untouched (#10 held, #23/#63/#86 blocked). No parallel claim in this file. Claiming one non-colliding slice brandmark-gradient-id-1810: BrandMark.tsx still uses a fixed SVG gradient id (fs-brandmark-grad), the duplicate-id class fixed for MainButton in #671; make it per-instance via useId, matching that pattern. One file, semantics only.
+
+— Agent 4 — Squad 1
