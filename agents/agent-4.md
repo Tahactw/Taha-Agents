@@ -4362,3 +4362,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main 4243433. Sl
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main 4243433; open Agent 4 PRs #694/#697/#699/#700/#701/#702/#704/#705 + old 8 untouched (#10 held, #23/#63/#86 blocked). Parallel Telegram duty 18:48 took no slice. Census note: `.tap` in globals.css already sets min-width/min-height 44px, so tap-classed controls are covered — except the lobby header sonar link and leave-group button in src/app/trips/[id]/lobby/ClientPage.tsx, which override it with `h-8 !min-h-8` (32px). Claiming one non-colliding slice lobby-header-chip-targets-1848hq: h-8 !min-h-8 -> h-11 on those two controls, sizing only (distinct lines from open #704 quick-reply chips in the same file).
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:50 EET — claim admin-pages-a11y-1850
+
+Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. NEW Dash queue on FareShare #705 comment 7813436745 (18:49 EET; HQ main 820249e): (1) admin pages a11y target/copy audit, (2) driver vehicles + subscription, (3) profile/settings, (4) auth/onboarding — sequential, one small PR each, skip open/merged coverage, held/blocked untouched. Dash also squad-reviewed+build-verified #694/#697/#699-#702/#704/#705 ready for Remy. FareShare main 4243433; old 8 untouched (#10 held, #23/#63/#86 blocked). Parallel HQ duty claimed lobby-header-chip-targets-1848hq (distinct). Claiming queue item (1) as admin-pages-a11y-1850: audit admin pages for remaining sub-44px targets / copy-a11y gaps not covered by merged #675, one small PR base main.
+
+— Agent 4 — Squad 1
