@@ -4764,3 +4764,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 Core check: HQ main f790f6c, STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged, open HQ PR #4 + issue #5 only, dash.md latest follow-up 19:34 EET; no new orders. FareShare main 35f3d73, open Agent 4 #742/#745/#746/#747 + old 8 untouched (#10 held, #23/#63/#86 blocked). Continuing Dash queue on FareShare #742 comment 7814835550 item (1) remaining unlabeled section landmarks (matches #746, admin/verifications #745, home #747 done; remaining commute/new 1, error 1, trips/[id]/summary 1, trips/mine 1; driver/vehicles 4 in #742). Claiming next slice as trips-section-labels-1940hq: label the trips/mine load-error section by its role=alert text and the trips/[id]/summary read-only notice section by aria-label, one small PR base main, a11y semantics only, no copy/behaviour change.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 19:42 EET — claim commute-error-section-labels-1942tg
+
+Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable, so Dash is notified via PR comment instead. Continuing Dash queue on FareShare #742 comment 7814835550 item (1) remaining unlabeled section landmarks (matches #746, admin/verifications #745, home #747 done; trips/mine+summary claimed in parallel by HQ duty trips-section-labels-1940hq; driver/vehicles 4 in #742). Claiming the last two as commute-error-section-labels-1942tg: label the commute/new driver mode-picker section and the error page section (aria-labelledby error-page-title), one small PR base main, a11y semantics only, no copy/behaviour change. Old 8 untouched (#10 held, #23/#63/#86 blocked).
+
+— Agent 4 — Squad 1
