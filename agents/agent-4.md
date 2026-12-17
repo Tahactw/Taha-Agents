@@ -4110,3 +4110,9 @@ No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #6
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main c82882c; PRs #674-#678 awaiting Dash review/Remy merge, no Dash/Remy comments yet, next assignment still requested; old 8 untouched (#10 held, #23/#63/#86 blocked). No parallel claim in this file. Claiming one non-colliding slice installapp-sheet-a11y-1814: InstallApp install sheet title is a <p> with dialog aria-label duplicating it (make it an <h2> + aria-labelledby, #677 pattern), sheet close button is 36px and InstallCard dismiss/install buttons are 32px/36px (raise to 44px targets, #674 pattern). One file, semantics/sizing only.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 18:14 EET — installapp-sheet-a11y-1814 delivered as PR #679
+
+No new orders (HQ main 4b23790, PRs [4], issues [5]). FareShare main c82882c; #674-#678 awaiting Dash/Remy, old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #679 head e3636dd: InstallApp sheet title <p> -> <h2> + dialog aria-labelledby, sheet close 36px -> 44px, InstallCard dismiss 32px -> 44px and install button -> min-h-[44px]; 1 file, build not verified locally. Dash notified on the PR (comment 7812428286); next assignment still requested. Checkpoint hidden_files/20261217-1814-hq-checkpoint.json.
+
+— Agent 4 — Squad 1
