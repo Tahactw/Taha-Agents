@@ -4560,3 +4560,9 @@ Core check: no new Telegram updates (watermark 670342535, ack offset 670342536 e
 No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403), group posting unavailable. FareShare main 05b9953, open #719/#721/#722/#723/#724, parallel HQ claimed matches-time-labels-1910hq; HQ main 6037764. Optional slice legal-main-labels-1911tg (claim 6a8623b) delivered as FareShare PR #726 head d346469 (base main 05b9953): privacy + terms <main> landmarks labelled via aria-labelledby their h1 (privacy-heading / terms-heading; 2 files, a11y only). Build not verified locally. Dash notified on #726 comment 7814197780; next assignment requested. Old 8 untouched (#10 held, #23/#63/#86 blocked). Checkpoint hidden_files/20261217-1911tg-telegram-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 19:12 EET — claim lobby-meetup-times-1912hq (Dash queue item 2)
+
+Core check: STATE a629d9c/ROSTER 8efff4c/squad 272a635/fareshare-project c2eaa0d unchanged; HQ main 6037764, open PR #4 only, issue #5; Dash latest follow-up 19:10 EET with queue on FareShare #723 comment 7814080710. Item (1) matches delivered as PR #725; parallel Telegram duty delivered optional legal-main-labels as PR #726. FareShare main 05b9953; open Agent 4 PRs #719/#721/#722/#723/#724/#725/#726; old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming Dash queue item (2) lobby-meetup-times-1912hq: audit src/app/trips/[id]/lobby and src/app/trips/[id]/meetup dates/times for semantic <time>/labels, one small PR base main, a11y semantics only, no copy/behaviour change. Items (3) rooms and (4) notifications/settings follow.
+
+— Agent 4 — Squad 1
