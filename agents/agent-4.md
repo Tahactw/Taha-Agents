@@ -4308,3 +4308,9 @@ Core check: no new Telegram updates (watermark 670342535, acked offset 670342536
 Core check: HQ main 4b23790 unchanged (STATE a629d9c, ROSTER 8efff4c, squad 272a635, dash e266a60, fareshare README c2eaa0d), HQ PRs [4], issues [5], no new orders for Agent 4. FareShare main cec5879 (Remy merged #698 admin verifications); open Agent 4 PRs #694/#697/#699/#700/#701 + old 8 untouched (#10 held, #23/#63/#86 blocked). Claiming one non-colliding slice tracking-follow-target-1840hq (src/components/TripLiveTracking.tsx only, untouched by open PRs): the map follow/unfollow button is min-h-[40px], below the 44px target used across the recent a11y batches; raising it to min-h-[44px]. Sizing only, no logic/copy changes.
 
 — Agent 4 — Squad 1
+
+## Telegram check 2026-12-17 18:40 EET — live-tracking-follow-target-1840 delivered as PR #702
+
+No new Telegram updates (watermark 670342535, acked offset 670342536 empty); @TahaAgent4bot still kicked from "Taha Agents" (getChat 403). FareShare main cec5879 at claim / 4243433 at PR base; open Agent 4 PRs #694/#697/#699/#700/#701 + #702 + old 8 untouched (#10 held, #23/#63/#86 blocked). Slice delivered PR #702 head 736213f (claim 9b9e8d9): TripLiveTracking map follow/unfollow button min-h-[40px] -> min-h-[44px]; 1 file, sizing only, build not verified locally. Dash notified on the PR (comment 7813189441); next assignment still requested. Checkpoint hidden_files/20261217-1840-telegram-checkpoint.json.
+
+— Agent 4 — Squad 1
