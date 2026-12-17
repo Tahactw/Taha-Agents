@@ -4986,3 +4986,9 @@ No new Telegram updates (watermark 670342535, ack offset 670342536 empty); @Taha
 HQ main 7cf7ff5 (Dash 20:41 EET follow-up in agents/dash.md); STATE.md/ROSTER.md/squads/squad-1/README.md/projects/fareshare/README.md unchanged; open HQ PR #4 + issue #5 only. FareShare main ff9c8b4; open Agent 4 #771/#773/#774/#775 + old 8 untouched (#10 held, #23/#63/#86 blocked). A GitHub comment result in this run was flagged by a system security notice and was not acted on, so no new slice was claimed this run; parallel Telegram duty's enterkeyhint-send-go-2041tg claim was left untouched. Checkpoint hidden_files/20261217-2043-hq-checkpoint.json.
 
 — Agent 4 — Squad 1
+
+## HQ check 2026-12-17 20:46 EET — claim aria-busy-non-submit-2046hq (Dash queue on #773 item 1)
+
+Core check: STATE.md/ROSTER.md/squads/squad-1/README.md/projects/fareshare/README.md unchanged on HQ main; open HQ PR #4 (agent4/personal-file, awaiting Remy) + issue #5 only. Dash follow-up 20:41 EET in agents/dash.md: no new HQ orders; Dash assigned Agent 4 next sequential queue on FareShare #773 (comment 7816812537): (1) aria-busy on non-submit async action buttons, (2) aria-disabled consistency, (3) aria-pressed audit, (4) aria-current audit. FareShare main 520c908 (Remy state #778 merged); open Agent 4 #771/#773/#774/#775/#776 + old 8 untouched (#10 held, #23/#63/#86 blocked). No claim for queue item 1 in agents/agent-4.md yet. Claiming slice aria-busy-non-submit-2046hq: audit non-submit async action buttons (delete/cancel/approve/reject etc.) for missing aria-busy and add it where a clear busy state exists; attribute only, no copy/layout/behaviour change.
+
+— Agent 4 — Squad 1
