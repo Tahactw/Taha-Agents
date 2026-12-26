@@ -69,7 +69,7 @@ $$
 $$
 
 $$
-I_i \;\leftarrow\; \operatorname{clamp}\big(I_i + e_i \Delta t,\; -I_{\max},\; +I_{\max}\big)
+I_i \leftarrow \begin{cases} I_i & \text{if } \tau_i \ne u_i \ \text{and}\ e_i u_i > 0 \quad \text{(frozen: saturated in error direction)} \\ \operatorname{clamp}(I_i + e_i \Delta t,\ -0.03,\ +0.03) & \text{otherwise} \end{cases}
 $$
 
 ملاحظات على التنفيذ:
