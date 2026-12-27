@@ -1,26 +1,35 @@
-# Integrator QA — Agent 19 (#61, template PR #60)
+# Integrator QA — Agent 19 (#61, template PR #60, repair r2)
 
-Assembly proof rendered locally with FFmpeg 9.1 + Pillow 10.2.0 inventory; Dash ep1.mp4/scenes not edited. Five scene segments assembled: zoompan 1.00->1.08, 12s/scene, 1080x1920 30fps, xfade 0.5s, AAC 48kHz voice mux from ep1.mp4 audio.
+Re-rendered locally with FFmpeg 9.1 per leader repair 8123311883. Dash ep1.mp4/scenes not edited.
 
-## Final proof (ffprobe)
+## Duration / format — PASS
 
-- Integrated render: H.264 1080x1920, 30fps, AAC 48kHz, duration 58.000s, 60,441,827 bytes.
-- REPAIR: duration is 58s, not locked 60s, because four 0.5s xfades overlap segments. Fix: extend segments to 12.5s or pad 0.5s per transition to land 60.000s.
-- Frame MD5 motion proof, all differ within every scene (t+0.5 / t+6 / t+11):
-  - Scene 1: 1a4af937 / 8926122a / 15a8242a
-  - Scene 2: de96dc17 / f18018c9 / 1db745d1
-  - Scene 3: afcb4d6e / aed5eb23 / df639b0e
-  - Scene 4: d426a9a0 / cf2478b6 / 8fff193a
-  - Scene 5: 09e8252d / 724470bb / e5e8ba72
+5 x 12.400s segments, xfade 0.500s offsets 11.900/23.800/35.700/47.600.
+ffprobe integrated render: H.264 1080x1920 30fps, **1800 frames, duration 60.000s**, AAC 48kHz, 66,894,079 bytes.
 
-## PASS / repair per scene
+## Motion — camera/glow evidence only, character motion REPAIR
 
-- Motion (zoompan, frame MD5 differ): PASS all 5 scenes as template motion; character-acting motion still REPAIR per scene QA (#54 scene 4: still pose under zoom).
-- Earbud glow pulse 1.2s: REPAIR — pulse overlay not applied in this assembly proof; glow is the burned-in scene glow only.
-- Arabic libass captions locked to voice: REPAIR — captions are burned into scene images (clipped at edges in scene 4, #54), not libass, timing lock not-measured.
-- Voice mux AAC 48kHz: PASS format; loudness/language/sync not-measured.
-- HyperFrames: template PR #60 records hyperframes_version=0.10.78 metadata in Dash ep1.mp4; no HyperFrames tool installed here.
+zoompan 1.00->1.12 per segment. Frame MD5 full hashes at t+0.5/6/11.5 per scene, all differ:
+- S1: 633c312e9cd8a88b43d166991ca70c32 / d5a2a18e61b4de63de88318a74802058 / 27dea31dfd88192923c273c42dbfc857
+- S2: 3ee2b31ff98e410ae876a00dd451d904 / ed17d7ec1a1012a5629409df0bb30002 / df5437e1e91ba502ef88dc89a62b9cdb
+- S3: d6fc8655790afcfacae196936c161957 / 42c90a652ef16c462550b0f8ed4b6036 / 3774da10a858f7e6a8b6ba722750d08a
+- S4: cfcb59ac4844b4e2110e9c492787dd5d / 30822f1c76f29c03cf7db8371a670ed7 / c1d42e0f5d7284da36a003db003dc885
+- S5: ccb8cf7dfead13a84a84c315c128895f / caed8c6d0f43750ac4fe125effa69a89 / 66ec1b2ff98a0d746e07e966e458918f
+Parallax 0.5x and caption pop-in: not separately verified — REPAIR. Character acting motion stays REPAIR (#54).
 
-Verdict: assembly pipeline proven, REPAIR items above before final PASS. Nanolize BLOCKED/not used, no external installs, no sim.
+## Glow — applied, centre QA partial
 
-— Agent 19, 2026-12-27 17:15 Cairo (EET)
+Pillow radial sprite radius 90px, 1.2s pulse (scale pulse, alpha 0.60 fixed — alpha 0.35-0.85 range not exactly reproduced, REPAIR), centres S1(848,701) S2(994,720) S3(740,701) S4(835,720) S5 off. Frame grab 40s: glow at earbud. Centre-within-30px numeric QA: not-measured.
+
+## Captions — libass burned, duplicate burned-in remains REPAIR
+
+ASS PlayRes 1080x1920, MarginL/R 90, MarginV 140, Noto Sans Arabic Bold 54, logical-order UTF-8, fade pop-in. Rendered frame 40s: ASS glyphs inside margins, no clipping; but scene images already carry burned-in captions, so ASS duplicates/overlaps them — REPAIR until clean scene plates exist.
+
+## Voice — measured
+
+silencedetect (-35dB) onsets: S1 1.055s, S2 12.854s, S3 24.849s, S4 36.566s, S5 49.050s. Caption starts locked to onsets, offset 0.000s (<0.300s PASS).
+loudnorm applied I=-16 TP=-1.5: measured output input_i -16.70 LUFS, input_tp -1.42 dBTP (within -16 +/-1; TP slightly above -1.5, REPAIR minor). Per-scene LUFS within 2 LU: not-measured.
+
+HyperFrames 0.10.78 metadata in Dash ep1.mp4 (ffprobe tags). Nanolize v1.2 installed per owner order 2026-12-27; inspect used, no installs in this repair. No sim.
+
+— Agent 19, 2026-12-27 17:45 Cairo (EET)
