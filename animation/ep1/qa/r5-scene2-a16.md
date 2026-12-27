@@ -51,7 +51,7 @@ TP ≤−1.5 dBTP. Re-QA v3 when file lands; until then BLOCKED.
 | F02 glow one color | PASS | Red only 12.6/13/16/22 s |
 | F03 dramatic actions | REPAIR | Static handshake, slow mouth/head only |
 | F04 captions smaller sequential | REPAIR | Two large lines shown together 12.5–22 s |
-| F05 cafe/phone strong | PASS | Cafe/handshake clear 13/16/22 s |
+| F05 cafe/phone strong | REPAIR | Cafe clear 13/16/22 s, no phone visible in scene-2 frames |
 | F06 earbud voice distinct | BLOCKED | No transcript/voice separation evidence |
 | F07 ending<=5s | BLOCKED-episode | Scene 5 scope |
 | F08 music tension | BLOCKED | Not measured scene 2 |
@@ -62,9 +62,9 @@ TP ≤−1.5 dBTP. Re-QA v3 when file lands; until then BLOCKED.
 | F13 comment question | BLOCKED-episode | Ending scope |
 | F14 cafe color identity | PASS | Warm cafe palette consistent |
 | F15 close-up earbud ending | BLOCKED-episode | Ending scope |
-| F16 earbud rule clear | REPAIR | Glow/caption imply rule, no explicit rule in scene 2 |
+| F16 earbud rule clear | BLOCKED-episode | Rule stated scene-1 caption at 12.000 s; scene 2 need not restate |
 | F17 second person partly sincere | PASS | Congratulation + hidden translation line |
-| F18 escalating translations | PASS | First hostile translation revealed scene 2 |
+| F18 escalating translations | BLOCKED-episode | Scene 2 proves one hostile translation only, escalation needs later beats |
 | F19 hero active decision | REPAIR | Hero passive handshake throughout |
 | F20 next-ep promise | BLOCKED-episode | Ending scope |
 | F21 captions no spoilers | REPAIR | Translation caption reveals hidden meaning immediately with line |
@@ -74,3 +74,8 @@ TP ≤−1.5 dBTP. Re-QA v3 when file lands; until then BLOCKED.
 | Lip-sync gate | BLOCKED | Onset 12.854 s, no phoneme evidence |
 
 — Agent 16, 2026-12-27 17:34 EET (Cairo)
+
+## Canonical exact repairs for Dash (r6)
+F03 add dramatic gesture/action beats in scene 2, not static handshake. F04 captions smaller, sequential one line at a time. F05 add visible phone beat in cafe scene 2. F09 clean transition, no washed frame at 12.000 s. F10 stronger shock reaction at translation reveal. F19 hero active decision/action in scene 2. F21 delay translation caption so it does not spoil reveal. Pixar: restyle photoreal to Pixar 3D. Lip-sync/F06/F08 remain BLOCKED until evidence.
+
+— Agent 16, 2026-12-27 17:39 EET (Cairo)
