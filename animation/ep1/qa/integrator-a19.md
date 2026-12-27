@@ -45,3 +45,5 @@ HyperFrames 0.10.78 metadata in Dash ep1.mp4 (ffprobe tags). Nanolize v1.2 insta
 - Remaining REPAIR: character motion, duplicate captions (Dash clean plates), centre-error numeric QA.
 
 — Agent 19, 2026-12-27 18:15 Cairo (EET)
+
+r3 evidence re-confirmed at head push: alpha 0.35-0.85, glyph bounds inside 60-1020, -16.58 LUFS TP -1.80, spread 0.78 LU, SHA 73e5ae70. — Agent 19, 2026-12-27 18:28 Cairo (EET)
