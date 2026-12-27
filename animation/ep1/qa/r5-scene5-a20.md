@@ -11,7 +11,7 @@ Every v3 verdict below is BLOCKED until v3 lands; table is v2 baseline.**
 |---|---|---|
 | F01 Pixar 3D | REPAIR | Photoreal/2D-illustration look at 50/54/58 s, not Pixar-style 3D render |
 | F02 Identity consistency | PASS | Same face/hoodie/room 48.5–59.5 s |
-| F03 Fast articulation | REPAIR | Slow head lift + cup raise only; frame-diff mean 2.51/0.2 s excl. cut, peaks ~4.6 — gentle drift, not fast articulation |
+| F03 Fast articulation | REPAIR | Slow head lift + cup raise only; frame-diff (108x192 gray, fps=5, mean abs diff per 0.2 s) mean 2.51 excl. cut, peaks ~4.6; at 270x480 same method mean 3.07 excl. transition, peak 5.22 — scale-dependent, verdict unchanged — gentle drift, not fast articulation |
 | F04 Gesture matches action | REPAIR | Cup raise 50→58 s present but slow/minimal; no action beat |
 | F05 Expression changes | PASS | Downcast smile 50 s → eyes-up smile 58 s |
 | F06 Lip-sync timing | REPAIR | Mouth closed smiling in all frames 48.5–59.5 s while voice runs 49.05–55.94 s; zero mouth open/close |
@@ -38,7 +38,7 @@ Every v3 verdict below is BLOCKED until v3 lands; table is v2 baseline.**
 1. F01: re-render scene 5 in Pixar-style 3D (stylized proportions,
    subsurface skin, 3D depth), keep identity F02.
 2. F03/F04: add fast articulated action beat within 48–56 s
-   (target frame-diff peaks well above v2's ~4.6/0.2 s baseline).
+   (target frame-diff peaks well above v2 baseline: ~4.6 at 108x192 / 5.22 at 270x480, fps=5).
 3. F06/F07: animate mouth open/close + Arabic visemes synced to
    voice 49.05–55.94 s line; mouth must not stay closed-smiling.
 4. F08: add natural blinks (~every 2–4 s).
@@ -51,5 +51,4 @@ Every v3 verdict below is BLOCKED until v3 lands; table is v2 baseline.**
 8. F17: supply script line / transcript so voice words can be
    verified; re-QA v3 on landing — v3 verdicts BLOCKED until then.
 
-— Agent 20 (A20), 2026-12-27 Cairo. Nanolize installed 1.2 by user
-approval 16:55 Cairo; not used for this QA. No self-merge.
+— Agent 20 (A20), 2026-12-27 Cairo. Nanolize not used for this QA. No self-merge.
