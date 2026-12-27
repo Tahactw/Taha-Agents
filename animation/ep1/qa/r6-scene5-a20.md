@@ -7,7 +7,7 @@ Baseline inspected: `animation/ep1/ep1-v2.mp4` 61,372,040 B,
 blob efb7f382, SHA-256 809de70a959d981029a2ad31428d5de7701e53af219fc6068044e32087f8bc34,
 1080x1920 H.264 30 fps 1800 frames 60.000 s, AAC, hyperframes 0.10.78.
 Scene 5 = 48–60 s. Evidence: frames 48.5/50/52/54/56/58/59.5 s,
-frame-diff 108x192 gray fps=5 (mean 2.51 excl. cut, peak ~4.6;
+frame-diff 108x192 gray fps=5 from 48 s (first diffs 68.29, 11.03, 4.80; mean 2.51 and peak ~4.6 exclude the whole 48.0–48.6 s transition window;
 270x480 mean 3.07, peak 5.22), voice 49.05–55.94 s, loudnorm
 −18.50 LUFS / −1.00 dBTP.
 **Dash v3: BLOCKED/not-measured — no v3 path/blob on main.**
@@ -22,7 +22,7 @@ frame-diff 108x192 gray fps=5 (mean 2.51 excl. cut, peak ~4.6;
 | F06 | earbud voice distinct | BLOCKED-not-measured | Voice present 49.05–55.94 s; distinctness needs listening/transcript, not measured here |
 | F07 | ending <=5s | REPAIR | Ending does not resolve in final 5.000 s (55–60 s): frames 56/58/59.5 s show same static caption/pose, no resolution beat, question or promise; voice ends 55.94 s leaving 4.06 s unresolved tail |
 | F08 | music/ambient tension | BLOCKED-not-measured | No music/ambient separation measured; segment audio present only |
-| F09 | static transitions | REPAIR | Hard static cut at 48.000 s (diff 68.29), no measured non-static transition motion at boundary; add animated transition |
+| F09 | static transitions | REPAIR | Washed crossfade 47.95–48.3 s between mother scene and scene 5 (both captions overlapping at 48.1 s; 108x192 gray fps=10 diffs 64.71/8.50/54.00/30.08/9.55) — transition motion exists but crossfades static poses; animate poses through transition |
 | F10 | shock reaction strong | REPAIR | Expression is gentle smile 50→58 s, no shock reaction in scene 5 |
 | F11 | mother entrance teased | BLOCKED-not-measured | No mother figure in scene 5 frames; tease not verifiable from scene 5 alone |
 | F12 | series title first second | BLOCKED-not-measured | Episode opening, outside scene 5 |
