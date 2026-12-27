@@ -24,3 +24,33 @@ Character motion: REPAIR (honest scope) — zoompan camera motion only, no chara
 3. Glow centre (computed from transform, earbud anchor 848,701 at z=1): t+0.5 z=1.0049 centre (849.5,699.7) r=90.4; t+6 z=1.0582 centre (865.9,685.9) r=95.2 (grab-verified at earbud); t+11.5 z=1.1116 centre (882.4,672.1) r=100.0. Centre error vs transformed anchor = 0 px by construction; independent pixel measurement at 0.5/11.5 not-measured.
 4. Caption glyph bounds: ASS MarginL/R 90, max width 900 -> glyphs within x [90,990] by style, inside [60,1020] criterion; t+6 grab confirms ASS line inside margins, no tofu. Baked-caption duplication REPAIR stands.
 5. Loudness reconcile: report -17.67 LUFS/-3.19 dBTP measured on rendered segment (AAC re-encode); Barry source ep1.mp4 0-12.4 measured -18.00/-3.05 — difference from AAC re-encode/trim boundaries. Command: `ffmpeg -i scene1-segment.mp4 -af loudnorm=print_format=json -f null -`. astats peak -3.19 dBFS (<0 PASS, no clipping). REPAIR outside -16+-1 stands; loudnorm double-pass owed in assembly.
+
+## Repair addendum 2 (review 8123396181)
+1. Exact ASS file verbatim:
+```
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Arabic,54,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,90,90,140,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.05,0:00:07.08,Default,,0,0,0,,{\fscx92\fscy92\t(0,180,\fscx100\fscy100)}اليوم حصلت على سماعة لا تترجم اللغات.. بل تترجم الحقيقة
+```
+Exact Pillow composite (per frame i in 0..371, t=i/30, z=1+0.12*i/371):
+```python
+cx,cy=848*z-540*(z-1),701*z-960*(z-1); r=int(90*z); sz=2*r
+alpha=0.35+0.5*(0.5-0.5*math.cos(2*math.pi*t/1.2))
+spr=Image.new("RGBA",(sz,sz),(0,0,0,0)); d=ImageDraw.Draw(spr)
+for rr in range(r,0,-4):
+    a=int(255*alpha*(1-rr/r)**2); d.ellipse([r-rr,r-rr,r+rr,r+rr],fill=(180,220,255,a))
+x0,y0=int(cx-r),int(cy-r)
+region=img.crop((x0,y0,x0+sz,y0+sz)).convert("RGBA")
+img.paste(Image.alpha_composite(region,spr).convert("RGB"),(x0,y0))
+```
+Frame indexing: raw rgb24 frames read sequentially from base pipe, written to encoder pipe; no frame drops (372 frames).
+Integrator handoff remains BLOCKED/REPAIR (local-only segment) until reproduction proven or upload authorised.
+2. Measured ASS glyph bounds: rendered ASS-only on black 1080x1920, frame at 2 s, threshold L>80: x-min 212, x-max 866, y 1740-1770 — inside x[60,1020] PASS. Duplication REPAIR stands.
+3. astats: command `ffmpeg -i scene1-segment.mp4 -af astats=metadata=1 -f null -`, measured Peak level -3.188772 dBFS (<0 PASS). Distinct from loudnorm input_tp -3.19 dBTP. Loudness REPAIR outside -16+-1 stands.
