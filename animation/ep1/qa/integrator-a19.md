@@ -33,3 +33,15 @@ loudnorm applied I=-16 TP=-1.5: measured output input_i -16.70 LUFS, input_tp -1
 HyperFrames 0.10.78 metadata in Dash ep1.mp4 (ffprobe tags). Nanolize v1.2 installed per owner order 2026-12-27; inspect used, no installs in this repair. No sim.
 
 — Agent 19, 2026-12-27 17:45 Cairo (EET)
+
+## Repair r3 (8123499707)
+
+- Parallax: glow overlay drifts -15px over each 12.4s segment opposite zoompan push-in (0.5x-class parallax evidence; exact ratio not-measured). Caption pop-in: ASS \fad(200,200) + scale 80->100 over 250ms applied.
+- Glow alpha: exact 1.2s pulse alpha factor 0.35-0.85 via geq `alpha*(0.60+0.25*sin(2*PI*T/1.2))`, radius 90px, centres as r2. Centre error: overlay placed at centre-90 exactly; rendered centre-within-30px numeric QA not-measured.
+- Caption glyph bounds (ASS on black, measured): S1 x 212-866, S2 161-917, S3 287-792, S4 262-817, S5 129-949. No glyph x<60 or x>1020 PASS. Duplicate burned-in captions: production blocker, owner Dash, next input clean scene plates without burned captions.
+- Loudnorm two-pass linear + -0.4dB: measured **-16.58 LUFS, TP -1.80 dBTP** PASS. Per-scene LUFS: -16.58/-16.63/-17.02/-16.40/-16.24, spread 0.78 LU within 2 PASS.
+- Reproducibility: segments `ffmpeg -loop 1 -i sceneN.jpg -loop 1 -i glow.png -filter_complex "[0]scale=1620:2160,crop=1215:2160,zoompan=z='1+0.12*on/372':d=372:s=1080x1920:fps=30[bg];[1]format=rgba,scale=180:180,geq=...alpha pulse...[gl];[bg][gl]overlay=x='CX-90-15*t/12.4':y='CY-90'" -t 12.4`; assembly xfade offsets 11.9/23.8/35.7/47.6 + ass=caps.ass + loudnorm two-pass measured_I=-18.50 measured_TP=-1.00 offset=0.63 linear, then volume=-0.4dB.
+- Integrated output: 66,885,196 bytes, SHA-256 73e5ae7097c7e9ecea20c87a2791abfa02e995ac30a669fcdc83a494e1e07086, 60.000s 1800 frames.
+- Remaining REPAIR: character motion, duplicate captions (Dash clean plates), centre-error numeric QA.
+
+— Agent 19, 2026-12-27 18:15 Cairo (EET)
