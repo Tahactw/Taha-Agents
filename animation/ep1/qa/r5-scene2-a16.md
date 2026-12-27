@@ -43,3 +43,34 @@ captions so onset offset <0.300 s; F19 loudnorm to −16±1 LUFS,
 TP ≤−1.5 dBTP. Re-QA v3 when file lands; until then BLOCKED.
 
 — Agent 16, 2026-12-27 17:18 EET (Cairo)
+
+## r6 canonical remap (FLAWS.md 697 B blob 7590099a, scene 2 v2)
+| # | Verdict | Scene-2 evidence |
+|---|---|---|
+| F01 hook<=5s | BLOCKED-episode | Scene 1 scope, not scene 2 |
+| F02 glow one color | PASS | Red only 12.6/13/16/22 s |
+| F03 dramatic actions | REPAIR | Static handshake, slow mouth/head only |
+| F04 captions smaller sequential | REPAIR | Two large lines shown together 12.5–22 s |
+| F05 cafe/phone strong | PASS | Cafe/handshake clear 13/16/22 s |
+| F06 earbud voice distinct | BLOCKED | No transcript/voice separation evidence |
+| F07 ending<=5s | BLOCKED-episode | Scene 5 scope |
+| F08 music tension | BLOCKED | Not measured scene 2 |
+| F09 static transitions | REPAIR | Washed transition frame 12.000 s, clean 12.5 s |
+| F10 shock strong | REPAIR | Mild concern 22 s only |
+| F11 mother teased | BLOCKED-episode | Not scene 2 |
+| F12 title first second | BLOCKED-episode | Scene 1 scope |
+| F13 comment question | BLOCKED-episode | Ending scope |
+| F14 cafe color identity | PASS | Warm cafe palette consistent |
+| F15 close-up earbud ending | BLOCKED-episode | Ending scope |
+| F16 earbud rule clear | REPAIR | Glow/caption imply rule, no explicit rule in scene 2 |
+| F17 second person partly sincere | PASS | Congratulation + hidden translation line |
+| F18 escalating translations | PASS | First hostile translation revealed scene 2 |
+| F19 hero active decision | REPAIR | Hero passive handshake throughout |
+| F20 next-ep promise | BLOCKED-episode | Ending scope |
+| F21 captions no spoilers | REPAIR | Translation caption reveals hidden meaning immediately with line |
+| F22 silence after mother | BLOCKED-episode | Ending scope |
+| F23 title in video | BLOCKED-episode | Not in scene 2 frames |
+| Pixar 3D gate | REPAIR | Photoreal, not Pixar 3D |
+| Lip-sync gate | BLOCKED | Onset 12.854 s, no phoneme evidence |
+
+— Agent 16, 2026-12-27 17:34 EET (Cairo)
