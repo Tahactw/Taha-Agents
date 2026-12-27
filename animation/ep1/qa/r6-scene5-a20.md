@@ -20,9 +20,9 @@ frame-diff 108x192 gray fps=5 (mean 2.51 excl. cut, peak ~4.6;
 | F04 | captions smaller sequential | REPAIR | One large static caption block whole 48–60 s; split smaller, sequential with voice |
 | F05 | cafe/phone strong | BLOCKED-not-measured | Cafe/phone beat not in scene 5 frames; QA its scene |
 | F06 | earbud voice distinct | BLOCKED-not-measured | Voice present 49.05–55.94 s; distinctness needs listening/transcript, not measured here |
-| F07 | ending <=5s | REPAIR | Voice ends 55.94 s, ~4.1 s silent tail to 60 s with static caption; tighten ending beat to <=5 s total |
+| F07 | ending <=5s | REPAIR | Ending does not resolve in final 5.000 s (55–60 s): frames 56/58/59.5 s show same static caption/pose, no resolution beat, question or promise; voice ends 55.94 s leaving 4.06 s unresolved tail |
 | F08 | music/ambient tension | BLOCKED-not-measured | No music/ambient separation measured; segment audio present only |
-| F09 | static transitions | PASS | Clean cut at 48 s (diff 68.29), no black/ghost frames sampled |
+| F09 | static transitions | REPAIR | Hard static cut at 48.000 s (diff 68.29), no measured non-static transition motion at boundary; add animated transition |
 | F10 | shock reaction strong | REPAIR | Expression is gentle smile 50→58 s, no shock reaction in scene 5 |
 | F11 | mother entrance teased | BLOCKED-not-measured | No mother figure in scene 5 frames; tease not verifiable from scene 5 alone |
 | F12 | series title first second | BLOCKED-not-measured | Episode opening, outside scene 5 |
@@ -34,7 +34,7 @@ frame-diff 108x192 gray fps=5 (mean 2.51 excl. cut, peak ~4.6;
 | F18 | escalating translations | REPAIR | No glow/translation moments in scene 5, no escalation visible |
 | F19 | hero active decision | REPAIR | Hero passive smile/cup raise, no active decision beat |
 | F20 | next-episode promise | REPAIR | No next-episode promise in ending caption/frames |
-| F21 | captions no spoilers | PASS | Caption is thematic statement, no plot spoiler visible |
+| F21 | captions no spoilers | REPAIR | Caption timing: full thematic caption already present at 48.5 s, before voice onset 49.05 s, unchanged through voice end 55.94 s to 59.5 s — reveals ending message before the line is spoken; sequence captions with voice |
 | F22 | silence after mother | BLOCKED-not-measured | Silence 55.94–60 s measured, but mother line not verified (no transcript) |
 | F23 | title in video | REPAIR | No title visible in scene 5/ending frames |
 
